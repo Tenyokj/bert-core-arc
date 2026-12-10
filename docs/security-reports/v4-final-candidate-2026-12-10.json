@@ -1,0 +1,4252 @@
+{
+  "date": "2026-12-10",
+  "status": "functional-local-candidate; dependency-security-open",
+  "scope": "Production browser builds on owned local chain 31337; compiled V4 and snapshot contracts, mock token/verification/infrastructure, injected TEST wallet. Not native Arc, real MetaMask or independent audit.",
+  "tests": {
+    "core": 459,
+    "coverage": 459,
+    "frontend": 321,
+    "graphGenerator": 8,
+    "console": 27,
+    "offlineGuards": 22
+  },
+  "coverage": {
+    "lines": 92.19,
+    "statements": 89.65
+  },
+  "slither": {
+    "counts": {
+      "High": 33,
+      "Medium": 23,
+      "Low": 100,
+      "Informational": 113
+    },
+    "reviewedHigh": 33,
+    "errors": [],
+    "scope": "High-only reviewed baseline gate, not clearance of all findings"
+  },
+  "browser": {
+    "snapshotSetup": {
+      "scope": "Local 31337/MockUSDC/injected TEST wallet, production-browser setup",
+      "setupReceipts": [
+        {
+          "step": "reserve",
+          "hash": "0x99426a4899f64b97e850814dc61e5cd065da784f7ce7979b2758ccfff5d206b2"
+        },
+        {
+          "step": "hub",
+          "hash": "0xd74fec834bed9494e8aa5709f06b1a92092e640757a6a33661f6a8fc442c68af"
+        },
+        {
+          "step": "activate",
+          "hash": "0x251006a4cb53f198bf715df90623eaa3b85f2b9dfba4e96b5dbe793812ef0569"
+        }
+      ],
+      "factory": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+      "origin": "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+      "hub": "0x7e2d5FCC5E02cBF2b9f860052C0226104E23F9c7",
+      "communityId": "2",
+      "checks": [
+        "Invalid Hub config rejected before reservation",
+        "Three distinct UI transactions",
+        "Lost Hub response/reload/wrong hash/exact read-only recovery",
+        "No duplicate Hub send",
+        "Canonical Factory activation and origin membership",
+        "Mobile without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "membership": {
+      "scope": "Local 31337/MockUSDC/injected TEST wallet, production-browser Member entry and exit",
+      "receipts": [
+        {
+          "kind": "revoke",
+          "hash": "0xfa5090ae085a8580dce5e6affc33b6e35253256d26e52e7951c87d815a724b74"
+        },
+        {
+          "kind": "approve",
+          "hash": "0xbb8af8bf01f6425ea89d503217305659def8a454e38a2907aaa31e9ff5a78fa7"
+        },
+        {
+          "kind": "join",
+          "hash": "0x4bfbe027200c9a5843249266d3fb3f0c5b0ab96f75535654ef1d1159410ed143"
+        },
+        {
+          "kind": "approve",
+          "hash": "0xfeaa53dd569fa7c992ad27d4b323bcc5dc5c7e3a1b4e8d9d2732aa2a07a99e8c"
+        },
+        {
+          "kind": "join",
+          "hash": "0x405443d3000c0d373afded835ffef6c35b9eac606338a82d89b6963dca60bc7b"
+        },
+        {
+          "kind": "approve",
+          "hash": "0x632dfa3d7cbe62de649c38d063773e21c5a8e695b6fc5ac3bc4f859102e9c79b"
+        },
+        {
+          "kind": "join",
+          "hash": "0x60a706a1bfb8252b8eda66c63041b351b2ca23e93b35bd1dee2b19bda60f8965"
+        },
+        {
+          "kind": "approve",
+          "hash": "0x55fc70dbc5613f5b820acb6edfc649426e3f9078f5fb0f865da19b331abac92d"
+        },
+        {
+          "kind": "join",
+          "hash": "0xcba6e0d7a78fe3255649d89c2dafc9d6c97e8af8fe55162206b4067f0c056820"
+        },
+        {
+          "kind": "approve",
+          "hash": "0xddddba1154509cd45c396128cbdfa746a31ad9fb40d1b9de6f4db5f86a2072bf"
+        },
+        {
+          "kind": "join",
+          "hash": "0x5aebed77fa4eb51fb53bb7eff1a286261d96ed1c09a7bc78dbe2975e4ed24bd2"
+        },
+        {
+          "kind": "approve",
+          "hash": "0x4409f6b6566d76318837869e81408919d8ecda985661048ee4564781b6ea99d9"
+        },
+        {
+          "kind": "join",
+          "hash": "0xc2dfc6b39f2e6be9c31cefecf76b56f6805517fb9497316c0b29ce47b522af1e"
+        },
+        {
+          "kind": "approve",
+          "hash": "0x516332f2b7f3d9b5b691be8aca6cfdfeca2ea4c3ffa733902729876599832d61"
+        },
+        {
+          "kind": "join",
+          "hash": "0xac388089e04fe6ecd7a3c4b0013813bc757237bf256024c3195c0dff07b5a086"
+        },
+        {
+          "kind": "approve",
+          "hash": "0x21466757576cfd4949267a9df4276bf26b787627e9e1b9fd6959fb94c8d78f7c"
+        },
+        {
+          "kind": "join",
+          "hash": "0x2d6d21a604687424121e7b0f6a5d271738945c438ed10a39a10c880fa00b61c2"
+        },
+        {
+          "kind": "approve",
+          "hash": "0x35db1afcaf723fefe9c669def0e773b2d537a0f13bd1c94579dabdaf87802387"
+        },
+        {
+          "kind": "join",
+          "hash": "0xbbb9746bf8f5150061bc2a2a04688dac4e7ae44490c9bb4ac972e9151f757c60"
+        },
+        {
+          "kind": "requestExit",
+          "hash": "0x519f48776bb3e882320b631c6bd88e986fe58be774588e7c6295f2ff3d127600"
+        },
+        {
+          "kind": "finalizeExit",
+          "hash": "0xf167ffc30c94838bcb2c4e01aaedcedd758100c81c560ab50fa937cb1c755a05"
+        }
+      ],
+      "hub": "0x7e2d5FCC5E02cBF2b9f860052C0226104E23F9c7",
+      "membersJoinedThroughUI": 8,
+      "snapshotSetupReceipts": 3,
+      "checks": [
+        "Forged Hub and governance role rejected before approval",
+        "Explicit revoke of wrong allowance",
+        "Separate exact approval and join for eight independent Members",
+        "Lost join response/reload/wrong hash/exact read-only recovery, no resend",
+        "Approval never auto-joins and no residual allowance after joins",
+        "Separate probe exit request, early return blocked, active-time cooldown then actual stake return",
+        "Lost stake-return response recovered without duplicate sends",
+        "New Treasury retains eight Member stakes and old Treasury custody is untouched",
+        "Mobile without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "communityOrder": {
+      "scope": "Owned local 31337: real compiled Factory/proxy/Hub/origin/snapshot/V4/consent/router/Treasury; mock token/verifier/V2 reserve; injected TEST wallet, not real MetaMask. No public transactions.",
+      "fixtureSetup": "Infrastructure, token minting/verification and the older protected Community are owned-node fixtures. NEW Community setup, eight Member joins and V4 order lifecycle use the browser UI; see snapshot creation/membership reports.",
+      "receipts": [
+        {
+          "action": "community-creation-with-read-only-recovery",
+          "hash": "0xab7a7fbe3a9bd27013d38441e5044efb573d2653376c5b5aa4009ee823871469"
+        },
+        {
+          "action": "admin-one-consent",
+          "hash": "0x645a84e53c6899e09411f0a514cc45670ec97fea6b8663ec0cea350fe4c8b7fe"
+        },
+        {
+          "action": "admin-two-consent",
+          "hash": "0x1f168f240c89ab373247ba2fd721d9ae65ca778666ac9166a8f73a5682fd7ea9"
+        },
+        {
+          "action": "policy-token-approval",
+          "hash": "0xb19af4dbbeac459c222220c59bc7ce0190fc4f61feac102be06697e1cfd0aab3"
+        },
+        {
+          "action": "consented-funding",
+          "hash": "0xe2662351b571d8ba16b7e28861659566807844216219887b802c40e5d30b84c2"
+        },
+        {
+          "action": "member-application",
+          "hash": "0x462532d64a5e30174dcb3605d21b25797a321ca6b197bd06b4ef08711c9fd837"
+        },
+        {
+          "action": "member-withdrawal",
+          "hash": "0x500e8f6753f8928f77ee3eb76f7ad50b10af0f2c912130f7e3c6c5389839c891"
+        },
+        {
+          "action": "nonmember-application",
+          "hash": "0xb2b29c14e48acd9c253811fcf8899ef2dcf4849748591746050bd2c19d00e733"
+        },
+        {
+          "action": "exclude-first-withdrawn",
+          "hash": "0x7d41ae2c360ad465dfea901a10d1607179cbec86e48c6481f0fb3938a794f33c"
+        },
+        {
+          "action": "exclude-final-and-seal",
+          "hash": "0xb81b848cc3676c31ccc9f8bae45307157c6592f66ead4def10f2eca081ae2fb8"
+        },
+        {
+          "action": "member-selection-1",
+          "hash": "0xabf5584b7f12732d7ca619303fc54ce2754108c60f237d827f879b50e6ac51fa"
+        },
+        {
+          "action": "member-selection-2",
+          "hash": "0x758adc103f1141ead42b499ea692a12a8c9fb608a0a524948831f92a89666f22"
+        },
+        {
+          "action": "member-selection-3",
+          "hash": "0x7b81b924ed941179471150099e86879ba054b73d509a930da904a0d1249b31e4"
+        },
+        {
+          "action": "member-selection-4",
+          "hash": "0xb6057715e10e812bb4c3e500b4803f9106e531a185f7099d2a3821534ddda3d5"
+        },
+        {
+          "action": "member-quorum-award",
+          "hash": "0xfdc8b902310c08eb2be05b752d70868ea3e24b4cb94506bf89bcf3c8163192a5"
+        },
+        {
+          "action": "community-executor-acceptance",
+          "hash": "0x7de42d591b982276116d4685f0c738de13523b8f51e5b5d0a0cb1fc818bb1f7d"
+        },
+        {
+          "action": "community-proof-initial",
+          "hash": "0x5e4fe53396d5ac7decb103a3f69c07c74593cd17e38dbad27660a4b4866d44b2"
+        },
+        {
+          "action": "correction-member-1",
+          "hash": "0x8bcca43f2690b01110266b78fd579e476ca2d2f38db6629c5a1f02b05b75b13b"
+        },
+        {
+          "action": "correction-member-2",
+          "hash": "0x69e9737382bbe2c829add227e6d78d7102107e9ee40484248e2893136da64cee"
+        },
+        {
+          "action": "correction-member-3",
+          "hash": "0x8c289c3aaa53ac5332a00cc4e3d50e6b878d376f1366b3c9b0d5d7effdb9bd42"
+        },
+        {
+          "action": "correction-member-4",
+          "hash": "0xd91787fbf4f5fd170809bc5e84168326ada5a5e9e412953f15c6a53cd5e6de3f"
+        },
+        {
+          "action": "correction-execute",
+          "hash": "0x7958dca13b672d71179f647ddcb7988dc24168d116f57d94e9a7af7465ebff41"
+        },
+        {
+          "action": "community-proof-corrected",
+          "hash": "0xd7b01fd64b596249a12e0d364a7055dca3c82669fb59148095ce7db68953cf3a"
+        },
+        {
+          "action": "corrected-approval-member-1",
+          "hash": "0x875bd98e9240483006498b48b0366f44159fe43b35d0c985807b5ca8ea1aebc1"
+        },
+        {
+          "action": "corrected-approval-member-2",
+          "hash": "0xab925ad529bbf7c02c17d7daf2089367a9b08047b3126bdb3b8672c7e6a25b04"
+        },
+        {
+          "action": "corrected-approval-member-3",
+          "hash": "0x2bc44a70868b1dada7daac2347d051542919cb6b703f2091b84130c9eb74c208"
+        },
+        {
+          "action": "corrected-approval-member-4",
+          "hash": "0xac7b362f92e443b132be6fa39bcfa1f7f11fba59d0dddbbcb0c5a15508b8fde4"
+        },
+        {
+          "action": "corrected-approval-execute",
+          "hash": "0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add"
+        },
+        {
+          "action": "community-first-withdrawal",
+          "hash": "0x4edd569cb96e9787f384f03e9f1b717edad1613498f810ef509e01a33630be89"
+        },
+        {
+          "action": "community-first-fee",
+          "hash": "0xdd52591ba32bf82b79ae531547354ec61381186c22b74154f96772f61d919409"
+        },
+        {
+          "action": "community-first-forward",
+          "hash": "0x6bbe678ecdf56cd06ea60fecbe96caf3f7b70fd1021e0dc432a287db1081b536"
+        },
+        {
+          "action": "community-sponsor-savings",
+          "hash": "0x076103b9959f51ea960849242866bc82cf12e17a4711473b0dcedb33ffd5d091"
+        },
+        {
+          "action": "community-final-start",
+          "hash": "0x30af050c21fcc3e425bf4aad62ee40eea00639b3b8320de482fca21b4f335eca"
+        },
+        {
+          "action": "community-proof-final",
+          "hash": "0x9c6bb792e562e80b2d523ac30a8b15d91f5bfcb2d4e073ed9dada8ea282c906d"
+        },
+        {
+          "action": "final-approval-member-1",
+          "hash": "0xd40b04c57f89c295633609418334f32b8da6193da8ee00957390352f53e147c5"
+        },
+        {
+          "action": "final-approval-member-2",
+          "hash": "0x3d21d47afef72e83041f9544c75b0bbc5839f85541fd4301e4aab12bacd7a923"
+        },
+        {
+          "action": "final-approval-member-3",
+          "hash": "0xd9fc8a018cdd951d0ea68933ff36bce485ae4293333baa31b4bd2550cff02cd9"
+        },
+        {
+          "action": "final-approval-member-4",
+          "hash": "0x2229bbbed54a925ed72ffe0e0a89f81b34bcada7548e94b58b099f4c5ba85fc3"
+        },
+        {
+          "action": "final-approval-execute",
+          "hash": "0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73"
+        },
+        {
+          "action": "community-final-withdrawal",
+          "hash": "0x4de9f52b374068cb9aea2928550d13be116d1322883f018c3f3af580eb0fe2b8"
+        },
+        {
+          "action": "community-final-fee",
+          "hash": "0x08636cf2bd581def93965b1f87b345e0fa6ba790ab732fbd49d5575892d4a969"
+        },
+        {
+          "action": "community-final-forward",
+          "hash": "0x3f2c3370c1415c1bd2cbe427b6073c03a7211e3ebf1c2b2c8de231236c52dc70"
+        }
+      ],
+      "checks": [
+        "Community draft creation: exact historical cutoff, wallet rejection, lost response/reload/wrong-hash/read-only recovery, no duplicate, token approval or transfer",
+        "Two current Admin approvals; approval has no token transfer",
+        "Lost Admin approval response/reload/wrong-hash/read-only recovery",
+        "Incomplete witness blocks funding before wallet",
+        "Exact sorted witness, policy spender and separate approval/funding",
+        "Lost funding response/reload/exact recovery; both actual USDC transfers",
+        "Member and non-member submit two-stage applications; overbudget blocked, no token approval/payment",
+        "Lost application and withdrawal responses/reload/exact recovery; one slot remains used, no duplicate",
+        "No Community Treasury/Member stake spending, no residual policy allowances",
+        "Bounded exclusion of withdrawn Member and non-member applicants",
+        "No sealed denominator until every slot processed; final 7-member threshold is 4",
+        "Excluded applicant cannot vote; four independent Member ballots, no award before separate execution",
+        "Insufficient quorum rejected before wallet; lost ballot/award/acceptance responses recovered read-only after reload without duplicates",
+        "800 MockUSDC escrow award, 200 savings credit, no executor payout; exact Community authority and executor agreement acceptance",
+        "Mobile layout has no horizontal overflow",
+        "Two-stage Community delivery: one correction, new monotonic proof ID, stale proof rejected before signing",
+        "Four historical Members per proof decision, separate quorum execution, no payment on ballots or approval",
+        "Lost proof/review/execution/executor withdrawal and policy refund responses recover after reload without duplicate sends",
+        "Actual fixed-payee executor withdrawals, cumulative human sponsor savings refund and earned-only fee collect/forward",
+        "Completed order: 800 gross = 776 MockUSDC executor +24 Treasury; 200 savings to sponsor, zero escrow balance/credits, original Member stake custody untouched"
+      ],
+      "errors": [],
+      "settlement": {
+        "gross": "800000000",
+        "executor": "776000000",
+        "treasury": "24000000",
+        "sponsorRefund": "200000000",
+        "escrowBalance": "0",
+        "escrowCredits": "0",
+        "existingMemberStakeCustody": "80"
+      }
+    },
+    "creation": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "registry": "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+      "runtimeHash": "0x91c7d9c0dac8499cd7b373776ed91ec080c5a9850c66e0eb133ccc61653c2ab5",
+      "receipts": [
+        {
+          "mode": "Organizer",
+          "hash": "0xb8e37045359f81aa9f129a25e7a1df94e19a4d16d83c767402e2f8605192207e",
+          "status": 1
+        },
+        {
+          "mode": "Jury",
+          "hash": "0x27f7a2938e8a049da9f89995c58d1edf39189a99b7a8211de6d9cf207c1a4972",
+          "status": 1
+        }
+      ],
+      "checks": [
+        "Organizer and Jury draft creation",
+        "Wallet rejection without creation",
+        "Lost broadcast result, reload, wrong-hash rejection and exact-intent recovery",
+        "No duplicate creation, USDC transfer or allowance",
+        "Real detail read of the confirmed Jury child"
+      ],
+      "errors": []
+    },
+    "fundingApplications": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "request": "0xBA12646CC07ADBe43F8bD25D83FB628D29C8A762",
+      "actionReceipts": [
+        {
+          "action": "approve",
+          "hash": "0x2f4606942accd681371f256bb30a2877c1011ba851643849a88d8cbf756a1321"
+        },
+        {
+          "action": "fund",
+          "hash": "0x96a66e6178fd1c030888efbfef59a32f2877c5981326eb9bf96a39bbf36c5c8a"
+        },
+        {
+          "action": "apply",
+          "hash": "0x6acd32b0bbdf40b63ca603cf1af0ee2a8e8141f91553b9fe74b4434ea9bc4a12"
+        }
+      ],
+      "checks": [
+        "Nonzero unequal allowance reset before exact approval",
+        "Approval is separate from funding",
+        "Lost approval result, reload, wrong hash and read-only recovery",
+        "Funding rejection then explicit retry",
+        "Actual budget transfer and exhausted exact allowance",
+        "Over-budget proposal rejected before signing",
+        "Two-stage application with lost-result/reload recovery and no duplicate",
+        "No applicant token transfer/allowance or earned fee at submission",
+        "Mobile 390px form, submission and recovery without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "contest": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "fixtureSetup": "The additional Organizer request was funded/applied through owned-node fixture calls; its award and decline were browser actions. Jury creation/funding/application/ballots/award/acceptance used the UI.",
+      "contestReceipts": [
+        {
+          "action": "jury-vote",
+          "hash": "0x38f84481c10595d59ee8e0abaf3b9b3438317d83ca94b57285ecb4fa50e274af"
+        },
+        {
+          "action": "jury-award",
+          "hash": "0xe94cf641c14b8140067bca633062ccf991a257803ac56e00a37edb87250f6509"
+        },
+        {
+          "action": "executor-accept",
+          "hash": "0x2f4ef09ce2f7b9d84057e75beeba6e68d8ec5e9f7ab24ca1618fc735dff370ad"
+        },
+        {
+          "action": "organizer-award",
+          "hash": "0x6d2b0de175523e18b9ebbdc00a541d41cb25aee56d844467d0176d9543b6b292"
+        },
+        {
+          "action": "executor-decline",
+          "hash": "0x33a68ec8f13385d51e22359bc4b17073911cd98658dd9229576bb3dba35e7391"
+        }
+      ],
+      "checks": [
+        "Fixed Jury two-of-three, one vote does not award",
+        "Quorum failure stops before wallet",
+        "Lost ballot result/reload/wrong-hash recovery",
+        "Separate quorum execution with actual escrow funding and price savings",
+        "Tampered application blocks executor acceptance",
+        "Lost acceptance result/reload/exact recovery starts first milestone once",
+        "Organizer selection and executor decline create sponsor refund credit",
+        "No executor wallet payment before accepted milestone",
+        "Mobile contest form and recovery without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "juryDelivery": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "deliveryReceipts": [
+        {
+          "action": "declined-refund-collect",
+          "hash": "0xa20fb7fa3a59b9b052a496f5b77c91b595064ec75c87cbf9e0d22ecba44a031a"
+        },
+        {
+          "action": "declined-refund-withdraw",
+          "hash": "0x3a5316af7d77565924cb49c40234c55b6c775c6ba5434410777d5b80205b9133"
+        },
+        {
+          "action": "milestone-proof-first",
+          "hash": "0x959112fa363d052c1ccd2d67db631e53dc3457bd103b3eb29e6473e11c62d5cc"
+        },
+        {
+          "action": "first-correction-vote-1",
+          "hash": "0x8f5ca187f6ae8e82a637abdd35513d983ce8f3cf2a45466bfd96ad5ae5bf2521"
+        },
+        {
+          "action": "first-correction-vote-2",
+          "hash": "0xf050a146936491e29321cff5f433fb3dc6061df24ffffd14ddcd169a1f5cb6b7"
+        },
+        {
+          "action": "first-correction-execute",
+          "hash": "0x54d0cffe43e5920f22bbc8e41934e140bdaa46c09a7b42b758b2c90de9b87b41"
+        },
+        {
+          "action": "milestone-proof-corrected",
+          "hash": "0xea8c5060aad0df85127ace1d135c83712cbd07c7242a8e2183ff26b2590a8de8"
+        },
+        {
+          "action": "corrected-approval-vote-1",
+          "hash": "0xb76ad695d13ea095d28bdf0188dd8afb42a23df90aad48f833b3912955f21c56"
+        },
+        {
+          "action": "corrected-approval-vote-2",
+          "hash": "0xc2c30d7714fa33e2d699b81e72e8ae644c4905a7b972f3ea5508bdb25aa8f126"
+        },
+        {
+          "action": "corrected-approval-execute",
+          "hash": "0x29cd2fdc5b2a2100b244f81dc816d70df066f241f378254a4ae32d2bb6af90f1"
+        },
+        {
+          "action": "first-executor-withdraw",
+          "hash": "0x789e48785222ed6a868fc54cac667c0adff373c4cb894b33325b05c3fdea0071"
+        },
+        {
+          "action": "first-fee-collect",
+          "hash": "0x248b8ae993378a1e36c390721b704c4a2e9474c262c1f526eb905d7316f3de6e"
+        },
+        {
+          "action": "first-fee-forward",
+          "hash": "0x6048704c5c70e55b1fe29397b64b1c22b5d346efcd6f81d3fe5f2aee96f53102"
+        },
+        {
+          "action": "second-milestone-start",
+          "hash": "0xac2fc94d523ea5ef2aa7a829b6dce2ddc2308f9d3160dfbc4a84e2b94e2733f0"
+        },
+        {
+          "action": "milestone-proof-final",
+          "hash": "0x373a268c303c73c89864c1b5a83015c476e92ef308186f6f4c006d355bcdab81"
+        },
+        {
+          "action": "final-approval-vote-1",
+          "hash": "0x2c857da72eb226546d738f1e1ae29e0d9ffbbdb95f8afd479041b28c457468ae"
+        },
+        {
+          "action": "final-approval-vote-2",
+          "hash": "0xfb40e470585a7ceb3ccf80e18b96d58979b22433e21a4170cc48dda20e3721ee"
+        },
+        {
+          "action": "final-approval-execute",
+          "hash": "0x134bde8bd28bea1c4f57b1215ebe79cd63e090c814144f2d68496676a17ab79f"
+        },
+        {
+          "action": "final-executor-withdraw",
+          "hash": "0x4581674ac4763820b5921caa96bc411a639e853f45373b2822a09fa4f9e94204"
+        },
+        {
+          "action": "final-fee-collect",
+          "hash": "0x39c66174180de366a432b17a74ce5c997b033d360cc1386988a11f946edc7506"
+        },
+        {
+          "action": "final-fee-forward",
+          "hash": "0x3b0046dfa7f2f0552e2ad4135e12486c6f4146f26b0d2c96d4a99022fee17258"
+        }
+      ],
+      "checks": [
+        "Declined delivery refund recognized and withdrawn by relayer to fixed organizer",
+        "Real proof broadcast with lost response/reload/read-only recovery",
+        "Two Jury rejections open one correction without earning fees",
+        "Corrected proof increments review ID; obsolete proof is refused before signing",
+        "Full quorum execution vests 388 net and 12 fee for first 400 gross without wallet transfer",
+        "Next stage disabled until executor credit withdrawn",
+        "Actual executor transfer with lost response and exact recovery",
+        "Separate fee collection and actual fixed Treasury forwarding",
+        "Second stage completion: 900 gross, 873 executor and 27 Treasury",
+        "Mobile delivery form without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "organizerDelivery": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "buildMode": "production-webpack",
+      "fixtureSetup": "Additional Organizer creation/funding/application use owned-node calls. Selection, acceptance, proof, Organizer review, withdrawals, earned fees and savings refund use the real browser controls.",
+      "deliveryReceipts": [
+        {
+          "action": "positive-organizer-proof",
+          "hash": "0x2aab3a4ff79a65aa12fb7cec61a6f014e57d276df0659fd5f097af4b27481e20"
+        },
+        {
+          "action": "positive-organizer-review",
+          "hash": "0x04408503ac0110d46b3c3e5e2f7c11722039f3cfff441878520a6be231d88370"
+        },
+        {
+          "action": "positive-organizer-withdraw",
+          "hash": "0x9cef0c693724ae2fdf8f9725a9e35640b88da16001a733542cb395dea00c2e4b"
+        },
+        {
+          "action": "positive-organizer-fee",
+          "hash": "0x53dc096d95f61db9c24668d5b721f3033087a8d538ab0421ad5cd72d103ec803"
+        },
+        {
+          "action": "positive-organizer-forward",
+          "hash": "0x098fa6b302b2750e0ff58335ddff5a822a04b1099ea342ce2125861b70ae159c"
+        },
+        {
+          "action": "positive-organizer-savings",
+          "hash": "0x89c70a1352210c1bb60928777b691ea93a7c6e803077cf5f4aa0a83673c8c7c1"
+        }
+      ],
+      "checks": [
+        "Organizer approves its exact current proof with lost result/reload/exact recovery",
+        "Approval vests credit without automatic transfer",
+        "400 MockUSDC gross =388 executor +12 Treasury; 600 original sponsor savings returned",
+        "Permissionless relayer cannot redirect executor/refund/Treasury funds",
+        "Completed escrow has zero balance and outstanding credits"
+      ],
+      "errors": []
+    }
+  },
+  "graph": {
+    "scope": "Owned local 31337 Graph Node + real compiled V4 + mock USDC. Not public Arc or an audit.",
+    "fixtureMode": "browser settlement",
+    "publicTransactionsSent": false,
+    "checks": [
+      "Actual Graph deployment, same-block child/consent/escrow discovery, both applications, correction, Member review and final credit/refund/fee state agree with RPC",
+      "All 63 emitted V4 logs reconcile by chain/transaction/log ID; no duplicate constructor/template events",
+      "Actual snapshot/revert/replacement blocks remove orphan request/event and restore observed counters",
+      "Independent clean replay equals reorg-corrected entity and event state",
+      "Actual Console block-pinned reader verifies Graph identity/hash and each displayed request against RPC"
+    ],
+    "status": "passed",
+    "events": 63,
+    "snapshot": {
+      "chainId": 31337,
+      "registry": "0xf5059a5D33d5853360D16C683c16e67980206f36",
+      "block": 139,
+      "blockHash": "0x30d997677c72a4de89c24a5ddcc953c2d4333a4265f8c248cc0e89e497449385",
+      "rpcHead": "139",
+      "status": "verified",
+      "scope": "Observed events from configured start blocks only; page sizes are not totals. RPC reconciliation covers the displayed request page. Completed means approved stages, not all credits withdrawn. Treasury beneficiary payouts are not attributed to V4 here.",
+      "page": 0,
+      "hasMore": false,
+      "observed": {
+        "observedRequests": "1",
+        "observedCompleted": "1",
+        "observedApprovedGross": "800000000",
+        "observedExecutorWithdrawn": "776000000",
+        "observedFeesCollected": "24000000",
+        "observedFeesForwarded": "24000000"
+      },
+      "requests": [
+        {
+          "id": "31337:0x55652ff92dc17a21ad6810cce2f4703fa2339cae",
+          "address": "0x55652ff92dc17a21ad6810cce2f4703fa2339cae",
+          "kind": "SponsoredRequest",
+          "directoryId": "1",
+          "organizer": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "humanOrganizer": "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+          "communityPolicy": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "status": 2,
+          "applicationCount": "2",
+          "selectedApplication": "2",
+          "deliveryEscrow": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "refundCredit": "0",
+          "complete": true,
+          "updatedAtBlock": "127"
+        }
+      ],
+      "events": [
+        {
+          "id": "31337:0x3f2c3370c1415c1bd2cbe427b6073c03a7211e3ebf1c2b2c8de231236c52dc70:1",
+          "name": "SponsoredRevenueForwarded",
+          "contract": "0x851356ae760d987e095750cceb3bc6014560891c",
+          "contractKind": "SponsoredFeeRouter",
+          "transactionHash": "0x3f2c3370c1415c1bd2cbe427b6073c03a7211e3ebf1c2b2c8de231236c52dc70",
+          "logIndex": "1",
+          "blockNumber": "137",
+          "timestamp": "1797027526",
+          "parameterNames": [
+            "treasury",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x9e545e3c0baab3e08cdfd552c960a1050f373042",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0x08636cf2bd581def93965b1f87b345e0fa6ba790ab732fbd49d5575892d4a969:2",
+          "name": "SponsoredFeeCollected",
+          "contract": "0x851356ae760d987e095750cceb3bc6014560891c",
+          "contractKind": "SponsoredFeeRouter",
+          "transactionHash": "0x08636cf2bd581def93965b1f87b345e0fa6ba790ab732fbd49d5575892d4a969",
+          "logIndex": "2",
+          "blockNumber": "136",
+          "timestamp": "1797027524",
+          "parameterNames": [
+            "requestId",
+            "request",
+            "escrow",
+            "amount"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "address",
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "1",
+            "0x55652ff92dc17a21ad6810cce2f4703fa2339cae",
+            "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0x08636cf2bd581def93965b1f87b345e0fa6ba790ab732fbd49d5575892d4a969:1",
+          "name": "CreditWithdrawn",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0x08636cf2bd581def93965b1f87b345e0fa6ba790ab732fbd49d5575892d4a969",
+          "logIndex": "1",
+          "blockNumber": "136",
+          "timestamp": "1797027524",
+          "parameterNames": [
+            "payee",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x851356ae760d987e095750cceb3bc6014560891c",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0x4de9f52b374068cb9aea2928550d13be116d1322883f018c3f3af580eb0fe2b8:1",
+          "name": "CreditWithdrawn",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0x4de9f52b374068cb9aea2928550d13be116d1322883f018c3f3af580eb0fe2b8",
+          "logIndex": "1",
+          "blockNumber": "135",
+          "timestamp": "1797027522",
+          "parameterNames": [
+            "payee",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x2546bcd3c84621e976d8185a91a922ae77ecec30",
+            "388000000"
+          ]
+        },
+        {
+          "id": "31337:0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73:3",
+          "name": "CommunityMilestoneExecuted",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73",
+          "logIndex": "3",
+          "blockNumber": "134",
+          "timestamp": "1797027519",
+          "parameterNames": [
+            "reviewId",
+            "decision",
+            "decisionHash"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "3",
+            "0",
+            "0x651ff5ebb83e6432a2d42f12fb4209ec1ed8119e4204e6c2c20f08847bf71430"
+          ]
+        },
+        {
+          "id": "31337:0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73:2",
+          "name": "OrderCompleted",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73",
+          "logIndex": "2",
+          "blockNumber": "134",
+          "timestamp": "1797027519",
+          "parameterNames": [],
+          "parameterTypes": [],
+          "parameterValues": []
+        },
+        {
+          "id": "31337:0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73:1",
+          "name": "MilestoneApproved",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73",
+          "logIndex": "1",
+          "blockNumber": "134",
+          "timestamp": "1797027519",
+          "parameterNames": [
+            "milestone",
+            "reviewId",
+            "gross",
+            "executorCredit",
+            "feeCredit"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint256",
+            "uint256",
+            "uint256",
+            "uint256"
+          ],
+          "parameterValues": [
+            "1",
+            "3",
+            "400000000",
+            "388000000",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73:0",
+          "name": "ReviewDecided",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73",
+          "logIndex": "0",
+          "blockNumber": "134",
+          "timestamp": "1797027519",
+          "parameterNames": [
+            "milestone",
+            "reviewId",
+            "authority",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint256",
+            "address",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "1",
+            "3",
+            "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+            "0",
+            "0x651ff5ebb83e6432a2d42f12fb4209ec1ed8119e4204e6c2c20f08847bf71430"
+          ]
+        },
+        {
+          "id": "31337:0x2229bbbed54a925ed72ffe0e0a89f81b34bcada7548e94b58b099f4c5ba85fc3:0",
+          "name": "CommunityMilestoneVote",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0x2229bbbed54a925ed72ffe0e0a89f81b34bcada7548e94b58b099f4c5ba85fc3",
+          "logIndex": "0",
+          "blockNumber": "133",
+          "timestamp": "1797027516",
+          "parameterNames": [
+            "voter",
+            "reviewId",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "0xfabb0ac9d68b0b445fb7357272ff202c5651694a",
+            "3",
+            "0",
+            "0x4c4a3856a5e908c1d71df85759cf5db03abff9569417ce33a7aca6716abc35f9"
+          ]
+        },
+        {
+          "id": "31337:0xd9fc8a018cdd951d0ea68933ff36bce485ae4293333baa31b4bd2550cff02cd9:0",
+          "name": "CommunityMilestoneVote",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0xd9fc8a018cdd951d0ea68933ff36bce485ae4293333baa31b4bd2550cff02cd9",
+          "logIndex": "0",
+          "blockNumber": "132",
+          "timestamp": "1797027513",
+          "parameterNames": [
+            "voter",
+            "reviewId",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "0x71be63f3384f5fb98995898a86b02fb2426c5788",
+            "3",
+            "0",
+            "0x4c4a3856a5e908c1d71df85759cf5db03abff9569417ce33a7aca6716abc35f9"
+          ]
+        },
+        {
+          "id": "31337:0x3d21d47afef72e83041f9544c75b0bbc5839f85541fd4301e4aab12bacd7a923:0",
+          "name": "CommunityMilestoneVote",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0x3d21d47afef72e83041f9544c75b0bbc5839f85541fd4301e4aab12bacd7a923",
+          "logIndex": "0",
+          "blockNumber": "131",
+          "timestamp": "1797027511",
+          "parameterNames": [
+            "voter",
+            "reviewId",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "0xbcd4042de499d14e55001ccbb24a551f3b954096",
+            "3",
+            "0",
+            "0x4c4a3856a5e908c1d71df85759cf5db03abff9569417ce33a7aca6716abc35f9"
+          ]
+        },
+        {
+          "id": "31337:0xd40b04c57f89c295633609418334f32b8da6193da8ee00957390352f53e147c5:0",
+          "name": "CommunityMilestoneVote",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0xd40b04c57f89c295633609418334f32b8da6193da8ee00957390352f53e147c5",
+          "logIndex": "0",
+          "blockNumber": "130",
+          "timestamp": "1797027507",
+          "parameterNames": [
+            "voter",
+            "reviewId",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "0xa0ee7a142d267c1f36714e4a8f75612f20a79720",
+            "3",
+            "0",
+            "0x4c4a3856a5e908c1d71df85759cf5db03abff9569417ce33a7aca6716abc35f9"
+          ]
+        },
+        {
+          "id": "31337:0x9c6bb792e562e80b2d523ac30a8b15d91f5bfcb2d4e073ed9dada8ea282c906d:0",
+          "name": "ProofSubmitted",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0x9c6bb792e562e80b2d523ac30a8b15d91f5bfcb2d4e073ed9dada8ea282c906d",
+          "logIndex": "0",
+          "blockNumber": "129",
+          "timestamp": "1797027503",
+          "parameterNames": [
+            "milestone",
+            "reviewId",
+            "proofHash",
+            "reviewDueAt",
+            "reviewDeadline"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint256",
+            "bytes32",
+            "uint256",
+            "uint256"
+          ],
+          "parameterValues": [
+            "1",
+            "3",
+            "0x7f0612c5ab475d7bc5278a9737f8d97de672b37dec3f06b3ee19c75e7cc8062c",
+            "1797031103",
+            "1797034703"
+          ]
+        },
+        {
+          "id": "31337:0x30af050c21fcc3e425bf4aad62ee40eea00639b3b8320de482fca21b4f335eca:0",
+          "name": "MilestoneStarted",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0x30af050c21fcc3e425bf4aad62ee40eea00639b3b8320de482fca21b4f335eca",
+          "logIndex": "0",
+          "blockNumber": "128",
+          "timestamp": "1797027500",
+          "parameterNames": [
+            "milestone",
+            "deliveryDeadline"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint256"
+          ],
+          "parameterValues": [
+            "1",
+            "1797286700"
+          ]
+        },
+        {
+          "id": "31337:0x076103b9959f51ea960849242866bc82cf12e17a4711473b0dcedb33ffd5d091:3",
+          "name": "OrganizerRefundWithdrawn",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0x076103b9959f51ea960849242866bc82cf12e17a4711473b0dcedb33ffd5d091",
+          "logIndex": "3",
+          "blockNumber": "127",
+          "timestamp": "1797027495",
+          "parameterNames": [
+            "organizer",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+            "200000000"
+          ]
+        },
+        {
+          "id": "31337:0x076103b9959f51ea960849242866bc82cf12e17a4711473b0dcedb33ffd5d091:1",
+          "name": "RefundWithdrawn",
+          "contract": "0x55652ff92dc17a21ad6810cce2f4703fa2339cae",
+          "contractKind": "SponsoredRequest",
+          "transactionHash": "0x076103b9959f51ea960849242866bc82cf12e17a4711473b0dcedb33ffd5d091",
+          "logIndex": "1",
+          "blockNumber": "127",
+          "timestamp": "1797027495",
+          "parameterNames": [
+            "organizer",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+            "200000000"
+          ]
+        },
+        {
+          "id": "31337:0x6bbe678ecdf56cd06ea60fecbe96caf3f7b70fd1021e0dc432a287db1081b536:1",
+          "name": "SponsoredRevenueForwarded",
+          "contract": "0x851356ae760d987e095750cceb3bc6014560891c",
+          "contractKind": "SponsoredFeeRouter",
+          "transactionHash": "0x6bbe678ecdf56cd06ea60fecbe96caf3f7b70fd1021e0dc432a287db1081b536",
+          "logIndex": "1",
+          "blockNumber": "126",
+          "timestamp": "1797027491",
+          "parameterNames": [
+            "treasury",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x9e545e3c0baab3e08cdfd552c960a1050f373042",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0xdd52591ba32bf82b79ae531547354ec61381186c22b74154f96772f61d919409:2",
+          "name": "SponsoredFeeCollected",
+          "contract": "0x851356ae760d987e095750cceb3bc6014560891c",
+          "contractKind": "SponsoredFeeRouter",
+          "transactionHash": "0xdd52591ba32bf82b79ae531547354ec61381186c22b74154f96772f61d919409",
+          "logIndex": "2",
+          "blockNumber": "125",
+          "timestamp": "1797027490",
+          "parameterNames": [
+            "requestId",
+            "request",
+            "escrow",
+            "amount"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "address",
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "1",
+            "0x55652ff92dc17a21ad6810cce2f4703fa2339cae",
+            "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0xdd52591ba32bf82b79ae531547354ec61381186c22b74154f96772f61d919409:1",
+          "name": "CreditWithdrawn",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0xdd52591ba32bf82b79ae531547354ec61381186c22b74154f96772f61d919409",
+          "logIndex": "1",
+          "blockNumber": "125",
+          "timestamp": "1797027490",
+          "parameterNames": [
+            "payee",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x851356ae760d987e095750cceb3bc6014560891c",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0x4edd569cb96e9787f384f03e9f1b717edad1613498f810ef509e01a33630be89:1",
+          "name": "CreditWithdrawn",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0x4edd569cb96e9787f384f03e9f1b717edad1613498f810ef509e01a33630be89",
+          "logIndex": "1",
+          "blockNumber": "124",
+          "timestamp": "1797027485",
+          "parameterNames": [
+            "payee",
+            "amount"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0x2546bcd3c84621e976d8185a91a922ae77ecec30",
+            "388000000"
+          ]
+        },
+        {
+          "id": "31337:0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add:2",
+          "name": "CommunityMilestoneExecuted",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add",
+          "logIndex": "2",
+          "blockNumber": "123",
+          "timestamp": "1797027478",
+          "parameterNames": [
+            "reviewId",
+            "decision",
+            "decisionHash"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "2",
+            "0",
+            "0x4868fca054506b5e9519067f92377c0281bde3d451dd763bd73bf5241a9a46ff"
+          ]
+        },
+        {
+          "id": "31337:0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add:1",
+          "name": "MilestoneApproved",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add",
+          "logIndex": "1",
+          "blockNumber": "123",
+          "timestamp": "1797027478",
+          "parameterNames": [
+            "milestone",
+            "reviewId",
+            "gross",
+            "executorCredit",
+            "feeCredit"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint256",
+            "uint256",
+            "uint256",
+            "uint256"
+          ],
+          "parameterValues": [
+            "0",
+            "2",
+            "400000000",
+            "388000000",
+            "12000000"
+          ]
+        },
+        {
+          "id": "31337:0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add:0",
+          "name": "ReviewDecided",
+          "contract": "0x6a358fd7b7700887b0cd974202cdf93208f793e2",
+          "contractKind": "SponsoredMilestoneEscrow",
+          "transactionHash": "0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add",
+          "logIndex": "0",
+          "blockNumber": "123",
+          "timestamp": "1797027478",
+          "parameterNames": [
+            "milestone",
+            "reviewId",
+            "authority",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "uint256",
+            "uint256",
+            "address",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "0",
+            "2",
+            "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+            "0",
+            "0x4868fca054506b5e9519067f92377c0281bde3d451dd763bd73bf5241a9a46ff"
+          ]
+        },
+        {
+          "id": "31337:0xac7b362f92e443b132be6fa39bcfa1f7f11fba59d0dddbbcb0c5a15508b8fde4:0",
+          "name": "CommunityMilestoneVote",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0xac7b362f92e443b132be6fa39bcfa1f7f11fba59d0dddbbcb0c5a15508b8fde4",
+          "logIndex": "0",
+          "blockNumber": "122",
+          "timestamp": "1797027475",
+          "parameterNames": [
+            "voter",
+            "reviewId",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "0xfabb0ac9d68b0b445fb7357272ff202c5651694a",
+            "2",
+            "0",
+            "0x4584944888c836ab636f5977c1d5158f9eecc9463b33200ae3e1f28b1c4ccb8a"
+          ]
+        },
+        {
+          "id": "31337:0x2bc44a70868b1dada7daac2347d051542919cb6b703f2091b84130c9eb74c208:0",
+          "name": "CommunityMilestoneVote",
+          "contract": "0x3fa4e6e03fbd434a577387924af39efd3b4b50f2",
+          "contractKind": "SponsoredCommunityRequest",
+          "transactionHash": "0x2bc44a70868b1dada7daac2347d051542919cb6b703f2091b84130c9eb74c208",
+          "logIndex": "0",
+          "blockNumber": "121",
+          "timestamp": "1797027470",
+          "parameterNames": [
+            "voter",
+            "reviewId",
+            "decision",
+            "reasonHash"
+          ],
+          "parameterTypes": [
+            "address",
+            "uint256",
+            "uint8",
+            "bytes32"
+          ],
+          "parameterValues": [
+            "0x71be63f3384f5fb98995898a86b02fb2426c5788",
+            "2",
+            "0",
+            "0x4584944888c836ab636f5977c1d5158f9eecc9463b33200ae3e1f28b1c4ccb8a"
+          ]
+        }
+      ]
+    },
+    "deployments": {
+      "primary": "QmQk1dEKW38iRrzpuGTkXdhpW4fZb94qcMwxcJQNN7Vz9p",
+      "replay": "QmPpWgyWG5t5JaJ9RC79kVXFQS2hZhzmgEbQjiRcEJoceK"
+    }
+  },
+  "consoleUnavailableSmoke": {
+    "scope": "V4 unavailable-state browser smoke; not a live/public V4 data or V2/V3 regression claim",
+    "checks": [
+      "1440px: actual unconfigured API, unavailable state, refresh and no overflow",
+      "390px: actual unconfigured API, unavailable state, refresh and no overflow"
+    ],
+    "errors": []
+  },
+  "dependencyAudit": {
+    "core": {
+      "counts": {
+        "info": 0,
+        "low": 1,
+        "moderate": 5,
+        "high": 18,
+        "critical": 1,
+        "total": 25
+      },
+      "findings": {
+        "@nomicfoundation/hardhat-ethers": {
+          "severity": "high",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "ethers",
+            "hardhat",
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ethers"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-ethers-chai-matchers": {
+          "severity": "high",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "ethers",
+            "hardhat"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ethers-chai-matchers"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-ignition": {
+          "severity": "high",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "@nomicfoundation/hardhat-verify",
+            "@nomicfoundation/ignition-core",
+            "hardhat"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ignition"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ignition",
+            "version": "0.15.16",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-ignition-ethers": {
+          "severity": "high",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "@nomicfoundation/hardhat-ignition",
+            "@nomicfoundation/hardhat-verify",
+            "@nomicfoundation/ignition-core",
+            "ethers",
+            "hardhat"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ignition-ethers"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-keystore": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat",
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-keystore"
+          ],
+          "fixAvailable": true
+        },
+        "@nomicfoundation/hardhat-mocha": {
+          "severity": "high",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat",
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-mocha"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-network-helpers": {
+          "severity": "high",
+          "direct": true,
+          "range": ">=3.0.0-next.0",
+          "via": [
+            "hardhat"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-network-helpers"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-network-helpers",
+            "version": "1.1.2",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-toolbox-mocha-ethers": {
+          "severity": "high",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "@nomicfoundation/hardhat-ethers-chai-matchers",
+            "@nomicfoundation/hardhat-ignition",
+            "@nomicfoundation/hardhat-ignition-ethers",
+            "@nomicfoundation/hardhat-keystore",
+            "@nomicfoundation/hardhat-mocha",
+            "@nomicfoundation/hardhat-network-helpers",
+            "@nomicfoundation/hardhat-typechain",
+            "@nomicfoundation/hardhat-verify",
+            "@nomicfoundation/ignition-core",
+            "ethers",
+            "hardhat"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-toolbox-mocha-ethers"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-typechain": {
+          "severity": "high",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "@typechain/ethers-v6",
+            "ethers",
+            "hardhat",
+            "typechain",
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-typechain"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-verify": {
+          "severity": "high",
+          "direct": true,
+          "range": ">=3.0.0-next.13",
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat",
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-verify"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-verify",
+            "version": "2.1.4",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-zod-utils": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-zod-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@nomicfoundation/ignition-core": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "ethers"
+          ],
+          "nodes": [
+            "node_modules/@nomicfoundation/ignition-core"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ignition",
+            "version": "0.15.16",
+            "isSemVerMajor": true
+          }
+        },
+        "@typechain/ethers-v6": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "typechain"
+          ],
+          "nodes": [
+            "node_modules/@typechain/ethers-v6"
+          ],
+          "fixAvailable": true
+        },
+        "cross-spawn": {
+          "severity": "critical",
+          "direct": false,
+          "range": "7.0.0 - 7.1.0",
+          "via": [
+            {
+              "source": 1250823,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when spawning batch files",
+              "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+              "severity": "critical",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <7.1.0"
+            },
+            {
+              "source": 1251546,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+              "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+              "severity": "high",
+              "cwe": [
+                "CWE-88"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.4 <7.1.0"
+            },
+            {
+              "source": 1251581,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+              "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+              "severity": "high",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 8.1,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+              },
+              "range": ">=7.0.0 <7.1.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/cross-spawn"
+          ],
+          "fixAvailable": true
+        },
+        "diff": {
+          "severity": "low",
+          "direct": false,
+          "range": "6.0.0 - 8.0.2",
+          "via": [
+            {
+              "source": 1112706,
+              "name": "diff",
+              "dependency": "diff",
+              "title": "jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch",
+              "url": "https://github.com/advisories/GHSA-73rr-hh4g-fpgx",
+              "severity": "low",
+              "cwe": [
+                "CWE-400",
+                "CWE-1333"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=6.0.0 <8.0.3"
+            }
+          ],
+          "nodes": [
+            "node_modules/diff"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "ethers": {
+          "severity": "high",
+          "direct": true,
+          "range": ">=6.0.0-beta.1",
+          "via": [
+            "ws"
+          ],
+          "nodes": [
+            "node_modules/ethers"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        },
+        "glob": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=14.0.5",
+          "via": [
+            {
+              "source": 1250742,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+              "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=9.0.0 <13.0.7"
+            },
+            {
+              "source": 1251594,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+              "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-20",
+                "CWE-693"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=14.0.5"
+            },
+            "minimatch"
+          ],
+          "nodes": [
+            "node_modules/glob",
+            "node_modules/typechain/node_modules/glob"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "hardhat": {
+          "severity": "high",
+          "direct": true,
+          "range": ">=3.0.0-next.0",
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/hardhat"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        },
+        "minimatch": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "7.0.0 - 11.0.7",
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "nodes": [
+            "node_modules/minimatch"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "mocha": {
+          "severity": "moderate",
+          "direct": true,
+          "range": ">=8.2.0",
+          "via": [
+            "diff",
+            "glob",
+            "minimatch",
+            "serialize-javascript"
+          ],
+          "nodes": [
+            "node_modules/mocha"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "serialize-javascript": {
+          "severity": "high",
+          "direct": false,
+          "range": "<=7.1.2",
+          "via": [
+            {
+              "source": 1113686,
+              "name": "serialize-javascript",
+              "dependency": "serialize-javascript",
+              "title": "Serialize JavaScript is Vulnerable to RCE via RegExp.flags and Date.prototype.toISOString()",
+              "url": "https://github.com/advisories/GHSA-5c6j-r48x-rmvq",
+              "severity": "high",
+              "cwe": [
+                "CWE-96"
+              ],
+              "cvss": {
+                "score": 8.1,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+              },
+              "range": "<=7.0.2"
+            },
+            {
+              "source": 1119440,
+              "name": "serialize-javascript",
+              "dependency": "serialize-javascript",
+              "title": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
+              "url": "https://github.com/advisories/GHSA-qj8w-gfj5-8c6v",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400",
+                "CWE-834"
+              ],
+              "cvss": {
+                "score": 5.9,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=5.0.0 <7.0.5"
+            },
+            {
+              "source": 1243082,
+              "name": "serialize-javascript",
+              "dependency": "serialize-javascript",
+              "title": "Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script at the end of a serialized function body",
+              "url": "https://github.com/advisories/GHSA-m5mm-p8h7-m29v",
+              "severity": "low",
+              "cwe": [
+                "CWE-79"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<7.1.3"
+            }
+          ],
+          "nodes": [
+            "node_modules/serialize-javascript"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "typechain": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.2.7 || >=5.0.0",
+          "via": [
+            "glob"
+          ],
+          "nodes": [
+            "node_modules/typechain"
+          ],
+          "fixAvailable": true
+        },
+        "viem": {
+          "severity": "high",
+          "direct": true,
+          "range": "<=0.0.0-wagmiv2-20230628182101 || 0.2.2 - 2.58.8",
+          "via": [
+            "ws"
+          ],
+          "nodes": [
+            "node_modules/viem"
+          ],
+          "fixAvailable": {
+            "name": "viem",
+            "version": "2.58.11",
+            "isSemVerMajor": false
+          }
+        },
+        "ws": {
+          "severity": "high",
+          "direct": false,
+          "range": "8.0.0 - 8.22.2",
+          "via": [
+            {
+              "source": 1251030,
+              "name": "ws",
+              "dependency": "ws",
+              "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+              "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=8.0.0 <8.23.0"
+            }
+          ],
+          "nodes": [
+            "node_modules/hardhat/node_modules/ws",
+            "node_modules/ws"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        },
+        "zod": {
+          "severity": "high",
+          "direct": false,
+          "range": "<4.6.6",
+          "via": [
+            {
+              "source": 1243066,
+              "name": "zod",
+              "dependency": "zod",
+              "title": "Zod can exhaust memory while validating oversized constrained collections",
+              "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+              "severity": "high",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<4.6.6"
+            }
+          ],
+          "nodes": [
+            "node_modules/zod"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        }
+      }
+    },
+    "front": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 18,
+        "high": 26,
+        "critical": 1,
+        "total": 45
+      },
+      "findings": {
+        "@coinbase/cdp-sdk": {
+          "severity": "high",
+          "direct": false,
+          "range": "1.0.0 - 1.62.0",
+          "via": [
+            "@solana/web3.js",
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@coinbase/cdp-sdk"
+          ],
+          "fixAvailable": true
+        },
+        "@gemini-wallet/core": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@metamask/rpc-errors"
+          ],
+          "nodes": [
+            "node_modules/@gemini-wallet/core"
+          ],
+          "fixAvailable": true
+        },
+        "@metamask/rpc-errors": {
+          "severity": "moderate",
+          "direct": false,
+          "range": ">=6.3.1",
+          "via": [
+            "@metamask/utils"
+          ],
+          "nodes": [
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/@metamask/rpc-errors",
+            "node_modules/@metamask/json-rpc-engine/node_modules/@metamask/rpc-errors",
+            "node_modules/@metamask/providers/node_modules/@metamask/rpc-errors",
+            "node_modules/@metamask/rpc-errors"
+          ],
+          "fixAvailable": true
+        },
+        "@metamask/sdk": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@metamask/sdk-communication-layer",
+            "socket.io-client",
+            "uuid"
+          ],
+          "nodes": [
+            "node_modules/@metamask/sdk"
+          ],
+          "fixAvailable": true
+        },
+        "@metamask/sdk-communication-layer": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "socket.io-client",
+            "uuid"
+          ],
+          "nodes": [
+            "node_modules/@metamask/sdk-communication-layer"
+          ],
+          "fixAvailable": true
+        },
+        "@metamask/utils": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "8.4.0 - 12.0.0",
+          "via": [
+            "uuid"
+          ],
+          "nodes": [
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/@metamask/json-rpc-engine/node_modules/@metamask/utils",
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/@metamask/rpc-errors/node_modules/@metamask/utils",
+            "node_modules/@metamask/json-rpc-engine/node_modules/@metamask/rpc-errors/node_modules/@metamask/utils",
+            "node_modules/@metamask/json-rpc-engine/node_modules/@metamask/utils",
+            "node_modules/@metamask/json-rpc-middleware-stream/node_modules/@metamask/utils",
+            "node_modules/@metamask/providers/node_modules/@metamask/rpc-errors/node_modules/@metamask/utils",
+            "node_modules/@metamask/providers/node_modules/@metamask/utils",
+            "node_modules/@metamask/utils"
+          ],
+          "fixAvailable": true
+        },
+        "@rainbow-me/rainbowkit": {
+          "severity": "moderate",
+          "direct": true,
+          "range": "*",
+          "via": [
+            "@vanilla-extract/css"
+          ],
+          "nodes": [
+            "node_modules/@rainbow-me/rainbowkit"
+          ],
+          "fixAvailable": false
+        },
+        "@reown/appkit": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-pay",
+            "@reown/appkit-scaffold-ui",
+            "@reown/appkit-ui",
+            "@reown/appkit-utils",
+            "@reown/appkit-wallet",
+            "@walletconnect/universal-provider"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-controllers": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@reown/appkit-wallet",
+            "@walletconnect/universal-provider"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-controllers"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-pay": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-ui",
+            "@reown/appkit-utils"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-pay"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-scaffold-ui": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-ui",
+            "@reown/appkit-utils",
+            "@reown/appkit-wallet"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-scaffold-ui"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-ui": {
+          "severity": "high",
+          "direct": false,
+          "range": ">=1.7.1-449657bc8f95adcfd295a2e883c4bcd439045044.0",
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-wallet"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-ui"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-utils": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-wallet",
+            "@walletconnect/universal-provider"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-wallet": {
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "via": [
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-wallet"
+          ],
+          "fixAvailable": true
+        },
+        "@solana/web3.js": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.0.0-pr-29130 || 0.0.4 - 1.99.0",
+          "via": [
+            "jayson"
+          ],
+          "nodes": [
+            "node_modules/@solana/web3.js"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/eslint-plugin": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/type-utils",
+            "@typescript-eslint/utils"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/eslint-plugin"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/parser": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/parser"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/type-utils": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/type-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/typescript-estree": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "minimatch"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/utils": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/utils"
+          ],
+          "fixAvailable": true
+        },
+        "@vanilla-extract/css": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.0.0-vite-plugin-new-20240116010153 || >=1.0.1",
+          "via": [
+            "css-what"
+          ],
+          "nodes": [
+            "node_modules/@vanilla-extract/css"
+          ],
+          "fixAvailable": false
+        },
+        "@wagmi/connectors": {
+          "severity": "high",
+          "direct": false,
+          "range": "<=0.0.0-wc-links-20240926225814 || 1.0.0-cjs - 2.1.0 || 4.0.0-alpha.0 - 4.0.0-rc.3 || >=4.0.1",
+          "via": [
+            "@gemini-wallet/core",
+            "@metamask/sdk",
+            "@wagmi/core",
+            "@walletconnect/ethereum-provider",
+            "viem"
+          ],
+          "nodes": [
+            "node_modules/@wagmi/connectors"
+          ],
+          "fixAvailable": true
+        },
+        "@wagmi/core": {
+          "severity": "high",
+          "direct": false,
+          "range": "<=0.0.0-20230602023817 || 1.0.0-cjs - 1.1.0 || 2.0.0-alpha.0 - 2.0.0-rc.3",
+          "via": [
+            "viem"
+          ],
+          "nodes": [
+            "node_modules/@wagmi/core"
+          ],
+          "fixAvailable": true
+        },
+        "@walletconnect/core": {
+          "severity": "high",
+          "direct": false,
+          "range": "2.18.1-canary-exp-1 - 2.18.1-rc-1 || 2.19.0-canary-ak-1 - 2.21.9",
+          "via": [
+            "@walletconnect/utils"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/core",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/core",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/core",
+            "node_modules/@walletconnect/core"
+          ],
+          "fixAvailable": true
+        },
+        "@walletconnect/ethereum-provider": {
+          "severity": "high",
+          "direct": false,
+          "range": "0.0.0-canary-rollup.0 || 2.17.1-canary-0 - 2.17.1-canary-appkit.0 || 2.17.4-canary-ak-1 - 2.17.4-canary-ak-4 || 2.18.0-canary-ak-1 - 2.18.0-rc-1 || 2.18.1-canary-exp-1 - 2.18.1-rc-1 || >=2.19.0-canary-ak-1",
+          "via": [
+            "@reown/appkit",
+            "@walletconnect/sign-client",
+            "@walletconnect/universal-provider",
+            "@walletconnect/utils"
+          ],
+          "nodes": [
+            "node_modules/@walletconnect/ethereum-provider"
+          ],
+          "fixAvailable": true
+        },
+        "@walletconnect/sign-client": {
+          "severity": "high",
+          "direct": false,
+          "range": "2.18.1-canary-exp-1 - 2.18.1-rc-1 || 2.19.0-canary-ak-1 - 2.21.9",
+          "via": [
+            "@walletconnect/core",
+            "@walletconnect/utils"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/sign-client",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/sign-client",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/sign-client",
+            "node_modules/@walletconnect/sign-client"
+          ],
+          "fixAvailable": true
+        },
+        "@walletconnect/universal-provider": {
+          "severity": "high",
+          "direct": false,
+          "range": "2.18.1-canary-exp-1 - 2.18.1-rc-1 || 2.19.0-canary-ak-1 - 2.21.9",
+          "via": [
+            "@walletconnect/sign-client",
+            "@walletconnect/utils"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/universal-provider",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/universal-provider",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/universal-provider",
+            "node_modules/@walletconnect/universal-provider"
+          ],
+          "fixAvailable": true
+        },
+        "@walletconnect/utils": {
+          "severity": "high",
+          "direct": false,
+          "range": "1.2.3-1.3.0-rc.0.0 - 2.17.5-rc-1 || 2.18.0-canary-ell-1 - 2.21.9",
+          "via": [
+            "query-string",
+            "viem"
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/utils",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/utils",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/utils",
+            "node_modules/@walletconnect/utils"
+          ],
+          "fixAvailable": true
+        },
+        "cross-spawn": {
+          "severity": "critical",
+          "direct": false,
+          "range": "7.0.0 - 7.1.0",
+          "via": [
+            {
+              "source": 1250823,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when spawning batch files",
+              "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+              "severity": "critical",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <7.1.0"
+            },
+            {
+              "source": 1251546,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+              "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+              "severity": "high",
+              "cwe": [
+                "CWE-88"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.4 <7.1.0"
+            },
+            {
+              "source": 1251581,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+              "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+              "severity": "high",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 8.1,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+              },
+              "range": ">=7.0.0 <7.1.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/cross-spawn"
+          ],
+          "fixAvailable": true
+        },
+        "css-what": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "2.0.0 - 8.0.0",
+          "via": [
+            {
+              "source": 1252497,
+              "name": "css-what",
+              "dependency": "css-what",
+              "title": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+              "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+              },
+              "range": ">=3.0.0 <8.1.0"
+            },
+            {
+              "source": 1252498,
+              "name": "css-what",
+              "dependency": "css-what",
+              "title": "css-what: Deeply nested selectors overflow the parser call stack",
+              "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-674"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": ">=2.0.0 <8.1.0"
+            },
+            {
+              "source": 1252499,
+              "name": "css-what",
+              "dependency": "css-what",
+              "title": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+              "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-674"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": ">=3.0.0 <8.1.0"
+            }
+          ],
+          "nodes": [
+            "node_modules/css-what"
+          ],
+          "fixAvailable": false
+        },
+        "decode-uri-component": {
+          "severity": "high",
+          "direct": false,
+          "range": "<=0.5.0",
+          "via": [
+            {
+              "source": 1147955,
+              "name": "decode-uri-component",
+              "dependency": "decode-uri-component",
+              "title": "decode-uri-component: Denial of service via exponential decoding of malformed percent-encoded input",
+              "url": "https://github.com/advisories/GHSA-vcc3-ghjq-m6fr",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400",
+                "CWE-405",
+                "CWE-407",
+                "CWE-1176"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=0.4.2"
+            },
+            {
+              "source": 1243857,
+              "name": "decode-uri-component",
+              "dependency": "decode-uri-component",
+              "title": "decode-uri-component vulnerable to denial of service via quadratic replacement of percent-encoded runs",
+              "url": "https://github.com/advisories/GHSA-qr28-fpjm-wq7f",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=0.5.0"
+            }
+          ],
+          "nodes": [
+            "node_modules/decode-uri-component"
+          ],
+          "fixAvailable": true
+        },
+        "engine.io-client": {
+          "severity": "high",
+          "direct": false,
+          "range": "0.7.0 || 0.7.8 - 0.7.9 || >=6.0.0",
+          "via": [
+            "ws"
+          ],
+          "nodes": [
+            "node_modules/engine.io-client"
+          ],
+          "fixAvailable": true
+        },
+        "follow-redirects": {
+          "severity": "high",
+          "direct": false,
+          "range": "1.16.0 - 1.16.1",
+          "via": [
+            {
+              "source": 1244003,
+              "name": "follow-redirects",
+              "dependency": "follow-redirects",
+              "title": "follow-redirects: Cross-realm sensitiveHeaders arrays are discarded and custom credentials can follow redirects",
+              "url": "https://github.com/advisories/GHSA-mrwp-f3q8-3g9p",
+              "severity": "high",
+              "cwe": [
+                "CWE-201"
+              ],
+              "cvss": {
+                "score": 5.9,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+              },
+              "range": ">=1.16.0 <=1.16.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/follow-redirects"
+          ],
+          "fixAvailable": true
+        },
+        "hono": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=4.13.15",
+          "via": [
+            {
+              "source": 1246368,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped inside the mount prefix",
+              "url": "https://github.com/advisories/GHSA-4m76-xfj5-7975",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-288"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+              },
+              "range": "<4.13.16"
+            },
+            {
+              "source": 1246369,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: RegExpRouter skips wildcard middleware for some route sets and for paths with an encoded line terminator",
+              "url": "https://github.com/advisories/GHSA-h7mg-cq63-vhpq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-863"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+              },
+              "range": ">=4.1.4 <=4.13.15"
+            },
+            {
+              "source": 1246373,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `csrf()` does not check requests sent by hyperlink auditing (`text/ping`)",
+              "url": "https://github.com/advisories/GHSA-46wx-v44x-9hh2",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-352"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N"
+              },
+              "range": "<4.13.16"
+            },
+            {
+              "source": 1246374,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `validator('form')` skips validation for `multipart/form-data` requests with extra parameters",
+              "url": "https://github.com/advisories/GHSA-4h7h-rv7c-7m2v",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-20",
+                "CWE-1471"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+              },
+              "range": ">=4.5.1 <=4.13.15"
+            },
+            {
+              "source": 1250776,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `css` helper does not escape a closing tag split between the template and an interpolated value, allowing HTML injection",
+              "url": "https://github.com/advisories/GHSA-3gg2-335m-rxc6",
+              "severity": "low",
+              "cwe": [
+                "CWE-79"
+              ],
+              "cvss": {
+                "score": 3.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N"
+              },
+              "range": ">=3.12.0 <=4.13.15"
+            }
+          ],
+          "nodes": [
+            "node_modules/hono"
+          ],
+          "fixAvailable": true
+        },
+        "jayson": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "2.0.6 - 4.3.0",
+          "via": [
+            "stream-json",
+            "uuid"
+          ],
+          "nodes": [
+            "node_modules/jayson"
+          ],
+          "fixAvailable": true
+        },
+        "minimatch": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "7.0.0 - 11.0.7",
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch"
+          ],
+          "fixAvailable": true
+        },
+        "query-string": {
+          "severity": "high",
+          "direct": false,
+          "range": "5.0.0 - 9.4.1",
+          "via": [
+            "decode-uri-component"
+          ],
+          "nodes": [
+            "node_modules/query-string"
+          ],
+          "fixAvailable": true
+        },
+        "socket.io-client": {
+          "severity": "high",
+          "direct": false,
+          "range": ">=4.3.0",
+          "via": [
+            "engine.io-client"
+          ],
+          "nodes": [
+            "node_modules/socket.io-client"
+          ],
+          "fixAvailable": true
+        },
+        "stream-json": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=3.5.0",
+          "via": [
+            {
+              "source": 1164823,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: pick/ignore/filter/replace filters are O(depth²) on nested input — small crafted JSON blocks the event loop for seconds→minutes (DoS)",
+              "url": "https://github.com/advisories/GHSA-528h-pc64-c93x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.4.0"
+            },
+            {
+              "source": 1241262,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: JSONC parser and verifier re-scan the whole accumulated comment on every input chunk",
+              "url": "https://github.com/advisories/GHSA-hqr4-qq8f-hg3x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.5.0"
+            },
+            {
+              "source": 1241263,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json has a prototype pollution issue: Assembler writes this.current[this.key] on plain objects",
+              "url": "https://github.com/advisories/GHSA-mjw6-4jj6-33hc",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 5.1,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+              },
+              "range": "<3.6.0"
+            }
+          ],
+          "nodes": [
+            "node_modules/stream-json"
+          ],
+          "fixAvailable": true
+        },
+        "typescript-eslint": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=8.72.2",
+          "via": [
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "nodes": [
+            "node_modules/typescript-eslint"
+          ],
+          "fixAvailable": true
+        },
+        "uuid": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<11.1.1",
+          "via": [
+            {
+              "source": 1119441,
+              "name": "uuid",
+              "dependency": "uuid",
+              "title": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+              "url": "https://github.com/advisories/GHSA-w5hq-g745-h8pq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-787",
+                "CWE-1285"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+              },
+              "range": "<11.1.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/uuid",
+            "node_modules/@metamask/json-rpc-engine/node_modules/uuid",
+            "node_modules/@metamask/json-rpc-middleware-stream/node_modules/uuid",
+            "node_modules/@metamask/providers/node_modules/uuid",
+            "node_modules/@metamask/utils/node_modules/uuid",
+            "node_modules/uuid"
+          ],
+          "fixAvailable": true
+        },
+        "viem": {
+          "severity": "high",
+          "direct": true,
+          "range": "<=0.0.0-wagmiv2-20230628182101 || 0.2.2 - 2.58.8",
+          "via": [
+            "ws"
+          ],
+          "nodes": [
+            "node_modules/viem"
+          ],
+          "fixAvailable": {
+            "name": "viem",
+            "version": "2.58.11",
+            "isSemVerMajor": false
+          }
+        },
+        "wagmi": {
+          "severity": "high",
+          "direct": true,
+          "range": "<=0.0.0-wc-links-20240926225814 || 0.2.14 || 1.0.0-cjs - 1.1.0 || 2.0.0-alpha.0 - 2.0.0-rc.3 || 2.0.1 - 3.5.0",
+          "via": [
+            "@wagmi/connectors",
+            "@wagmi/core",
+            "viem"
+          ],
+          "nodes": [
+            "node_modules/wagmi"
+          ],
+          "fixAvailable": true
+        },
+        "ws": {
+          "severity": "high",
+          "direct": false,
+          "range": "7.0.0 - 7.5.13 || 8.0.0 - 8.22.2",
+          "via": [
+            {
+              "source": 1251030,
+              "name": "ws",
+              "dependency": "ws",
+              "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+              "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=8.0.0 <8.23.0"
+            },
+            {
+              "source": 1251031,
+              "name": "ws",
+              "dependency": "ws",
+              "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+              "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=7.0.0 <7.5.14"
+            }
+          ],
+          "nodes": [
+            "node_modules/@solana/rpc-subscriptions-channel-websocket/node_modules/ws",
+            "node_modules/@walletconnect/jsonrpc-ws-connection/node_modules/ws",
+            "node_modules/jayson/node_modules/ws",
+            "node_modules/viem/node_modules/ws",
+            "node_modules/ws"
+          ],
+          "fixAvailable": {
+            "name": "viem",
+            "version": "2.58.11",
+            "isSemVerMajor": false
+          }
+        },
+        "zod": {
+          "severity": "high",
+          "direct": false,
+          "range": "<4.6.6",
+          "via": [
+            {
+              "source": 1243066,
+              "name": "zod",
+              "dependency": "zod",
+              "title": "Zod can exhaust memory while validating oversized constrained collections",
+              "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+              "severity": "high",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<4.6.6"
+            }
+          ],
+          "nodes": [
+            "node_modules/@reown/appkit-wallet/node_modules/zod",
+            "node_modules/zod"
+          ],
+          "fixAvailable": true
+        }
+      }
+    },
+    "console": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 7,
+        "high": 2,
+        "critical": 1,
+        "total": 10
+      },
+      "findings": {
+        "@typescript-eslint/eslint-plugin": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/type-utils",
+            "@typescript-eslint/utils"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/eslint-plugin"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/parser": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/parser"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/type-utils": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/type-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/typescript-estree": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "minimatch"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/utils": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "6.16.0 - 8.72.2",
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/utils"
+          ],
+          "fixAvailable": true
+        },
+        "cross-spawn": {
+          "severity": "critical",
+          "direct": false,
+          "range": "7.0.0 - 7.1.0",
+          "via": [
+            {
+              "source": 1250823,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when spawning batch files",
+              "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+              "severity": "critical",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <7.1.0"
+            },
+            {
+              "source": 1251546,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+              "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+              "severity": "high",
+              "cwe": [
+                "CWE-88"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.4 <7.1.0"
+            },
+            {
+              "source": 1251581,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+              "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+              "severity": "high",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 8.1,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+              },
+              "range": ">=7.0.0 <7.1.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/cross-spawn"
+          ],
+          "fixAvailable": true
+        },
+        "minimatch": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "7.0.0 - 11.0.7",
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch"
+          ],
+          "fixAvailable": true
+        },
+        "typescript-eslint": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=8.72.2",
+          "via": [
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "nodes": [
+            "node_modules/typescript-eslint"
+          ],
+          "fixAvailable": true
+        },
+        "viem": {
+          "severity": "high",
+          "direct": true,
+          "range": "<=0.0.0-wagmiv2-20230628182101 || 0.2.2 - 2.58.8",
+          "via": [
+            "ws"
+          ],
+          "nodes": [
+            "node_modules/viem"
+          ],
+          "fixAvailable": {
+            "name": "viem",
+            "version": "2.58.11",
+            "isSemVerMajor": false
+          }
+        },
+        "ws": {
+          "severity": "high",
+          "direct": false,
+          "range": "8.0.0 - 8.22.2",
+          "via": [
+            {
+              "source": 1251030,
+              "name": "ws",
+              "dependency": "ws",
+              "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+              "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=8.0.0 <8.23.0"
+            }
+          ],
+          "nodes": [
+            "node_modules/ws"
+          ],
+          "fixAvailable": {
+            "name": "viem",
+            "version": "2.58.11",
+            "isSemVerMajor": false
+          }
+        }
+      }
+    },
+    "graph": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 11,
+        "high": 9,
+        "critical": 3,
+        "total": 23
+      },
+      "findings": {
+        "@graphprotocol/graph-cli": {
+          "severity": "critical",
+          "direct": true,
+          "range": ">=0.25.2",
+          "via": [
+            "@oclif/core",
+            "@oclif/plugin-autocomplete",
+            "@oclif/plugin-not-found",
+            "@oclif/plugin-warn-if-update-available",
+            "glob",
+            "gluegun",
+            "jayson",
+            "web3-eth-abi"
+          ],
+          "nodes": [
+            "node_modules/@graphprotocol/graph-cli"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "@oclif/core": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "3.22.0 - 5.1.11",
+          "via": [
+            "minimatch"
+          ],
+          "nodes": [
+            "node_modules/@oclif/core",
+            "node_modules/@oclif/plugin-not-found/node_modules/@oclif/core"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "@oclif/plugin-autocomplete": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "3.0.13 - 3.3.0",
+          "via": [
+            "@oclif/core"
+          ],
+          "nodes": [
+            "node_modules/@oclif/plugin-autocomplete"
+          ],
+          "fixAvailable": true
+        },
+        "@oclif/plugin-not-found": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "3.1.1 - 3.3.0",
+          "via": [
+            "@oclif/core"
+          ],
+          "nodes": [
+            "node_modules/@oclif/plugin-not-found"
+          ],
+          "fixAvailable": true
+        },
+        "@oclif/plugin-warn-if-update-available": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "3.0.14 - 3.2.0",
+          "via": [
+            "@oclif/core"
+          ],
+          "nodes": [
+            "node_modules/@oclif/plugin-warn-if-update-available"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "abitype": {
+          "severity": "high",
+          "direct": false,
+          "range": "<=0.0.0-main-20230430000127 || 0.7.0-canary.20230307T162852 - 1.0.9",
+          "via": [
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/abitype"
+          ],
+          "fixAvailable": true
+        },
+        "apisauce": {
+          "severity": "high",
+          "direct": false,
+          "range": "<=3.0.0",
+          "via": [
+            "axios"
+          ],
+          "nodes": [
+            "node_modules/apisauce"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "axios": {
+          "severity": "high",
+          "direct": false,
+          "range": "<=0.32.0",
+          "via": [
+            {
+              "source": 1097679,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios Cross-Site Request Forgery Vulnerability",
+              "url": "https://github.com/advisories/GHSA-wf5p-g6vw-rhxx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-352"
+              ],
+              "cvss": {
+                "score": 6.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+              },
+              "range": ">=0.8.1 <0.28.0"
+            },
+            {
+              "source": 1111034,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+              "url": "https://github.com/advisories/GHSA-jr5f-v2jv-69x6",
+              "severity": "high",
+              "cwe": [
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<0.30.0"
+            },
+            {
+              "source": 1116672,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF",
+              "url": "https://github.com/advisories/GHSA-3p68-rc4w-qgx5",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-441",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": "<0.31.0"
+            },
+            {
+              "source": 1117573,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy",
+              "url": "https://github.com/advisories/GHSA-w9j2-pvgh-6h63",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-287",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117575,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0",
+              "url": "https://github.com/advisories/GHSA-pmwg-cvhr-8vh7",
+              "severity": "high",
+              "cwe": [
+                "CWE-183",
+                "CWE-441",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 7.2,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117579,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams",
+              "url": "https://github.com/advisories/GHSA-xhjh-pmcv-23jw",
+              "severity": "low",
+              "cwe": [
+                "CWE-116",
+                "CWE-626"
+              ],
+              "cvss": {
+                "score": 3.7,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117582,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: no_proxy bypass via IP alias allows SSRF",
+              "url": "https://github.com/advisories/GHSA-m7pr-hjqh-92cm",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 6.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117586,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+              "url": "https://github.com/advisories/GHSA-5c9x-8gcm-mpgx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117588,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: HTTP adapter streamed responses bypass maxContentLength",
+              "url": "https://github.com/advisories/GHSA-vf2m-468p-8v99",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117590,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking",
+              "url": "https://github.com/advisories/GHSA-pf86-5x62-jrwf",
+              "severity": "high",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117592,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Header Injection via Prototype Pollution",
+              "url": "https://github.com/advisories/GHSA-6chq-wfr3-2hj9",
+              "severity": "high",
+              "cwe": [
+                "CWE-113",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117594,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion",
+              "url": "https://github.com/advisories/GHSA-xx6v-rp6x-q39c",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-183",
+                "CWE-201"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117857,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig",
+              "url": "https://github.com/advisories/GHSA-43fc-jf86-j433",
+              "severity": "high",
+              "cwe": [
+                "CWE-754",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=0.30.2"
+            },
+            {
+              "source": 1119403,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain",
+              "url": "https://github.com/advisories/GHSA-fvcv-3m26-pcqx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-113",
+                "CWE-444",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": "<0.31.0"
+            },
+            {
+              "source": 1120124,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data",
+              "url": "https://github.com/advisories/GHSA-62hf-57xw-28j9",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-674"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1120546,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+              "url": "https://github.com/advisories/GHSA-hfxv-24rg-xrqf",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-1333"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1120644,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+              "url": "https://github.com/advisories/GHSA-p92q-9vqr-4j8v",
+              "severity": "high",
+              "cwe": [
+                "CWE-201"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1120646,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+              "url": "https://github.com/advisories/GHSA-j5f8-grm9-p9fc",
+              "severity": "high",
+              "cwe": [
+                "CWE-200"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1120648,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge",
+              "url": "https://github.com/advisories/GHSA-3g43-6gmg-66jw",
+              "severity": "high",
+              "cwe": [
+                "CWE-94",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:L"
+              },
+              "range": ">=0.19.0 <0.31.1"
+            },
+            {
+              "source": 1120651,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions",
+              "url": "https://github.com/advisories/GHSA-898c-q2cr-xwhg",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1123825,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios's shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718)",
+              "url": "https://github.com/advisories/GHSA-pjwm-pj3p-43mv",
+              "severity": "high",
+              "cwe": [
+                "CWE-289",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 8.6,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1147948,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Prototype pollution gadgets can alter axios request construction",
+              "url": "https://github.com/advisories/GHSA-mmx7-hfxf-jppx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<0.33.0"
+            },
+            {
+              "source": 1153181,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Nested axios option objects can consume polluted prototype values",
+              "url": "https://github.com/advisories/GHSA-7q8q-rj6j-mhjq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=0.8.0 <0.33.0"
+            }
+          ],
+          "nodes": [
+            "node_modules/axios"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "cross-spawn": {
+          "severity": "critical",
+          "direct": false,
+          "range": "7.0.0 - 7.1.0",
+          "via": [
+            {
+              "source": 1250823,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when spawning batch files",
+              "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+              "severity": "critical",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <7.1.0"
+            },
+            {
+              "source": 1251546,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+              "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+              "severity": "high",
+              "cwe": [
+                "CWE-88"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.4 <7.1.0"
+            },
+            {
+              "source": 1251581,
+              "name": "cross-spawn",
+              "dependency": "cross-spawn",
+              "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+              "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+              "severity": "high",
+              "cwe": [
+                "CWE-78"
+              ],
+              "cvss": {
+                "score": 8.1,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+              },
+              "range": ">=7.0.0 <7.1.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/cross-spawn"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "follow-redirects": {
+          "severity": "high",
+          "direct": false,
+          "range": "1.16.0 - 1.16.1",
+          "via": [
+            {
+              "source": 1244003,
+              "name": "follow-redirects",
+              "dependency": "follow-redirects",
+              "title": "follow-redirects: Cross-realm sensitiveHeaders arrays are discarded and custom credentials can follow redirects",
+              "url": "https://github.com/advisories/GHSA-mrwp-f3q8-3g9p",
+              "severity": "high",
+              "cwe": [
+                "CWE-201"
+              ],
+              "cvss": {
+                "score": 5.9,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+              },
+              "range": ">=1.16.0 <=1.16.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/follow-redirects"
+          ],
+          "fixAvailable": true
+        },
+        "fs-jetpack": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "2.2.2 - 4.3.1",
+          "via": [
+            "rimraf"
+          ],
+          "nodes": [
+            "node_modules/fs-jetpack"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "glob": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=14.0.5",
+          "via": [
+            {
+              "source": 1250742,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+              "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=9.0.0 <13.0.7"
+            },
+            {
+              "source": 1251594,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+              "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-20",
+                "CWE-693"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=14.0.5"
+            },
+            "minimatch"
+          ],
+          "nodes": [
+            "node_modules/glob",
+            "node_modules/rimraf/node_modules/glob"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "gluegun": {
+          "severity": "critical",
+          "direct": false,
+          "range": ">=0.3.0",
+          "via": [
+            "apisauce",
+            "cross-spawn",
+            "fs-jetpack"
+          ],
+          "nodes": [
+            "node_modules/gluegun"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "jayson": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "2.0.6 - 4.3.0",
+          "via": [
+            "stream-json",
+            "uuid"
+          ],
+          "nodes": [
+            "node_modules/jayson"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "minimatch": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "7.0.0 - 11.0.7",
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "nodes": [
+            "node_modules/@oclif/plugin-not-found/node_modules/minimatch",
+            "node_modules/glob/node_modules/minimatch",
+            "node_modules/minimatch"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "rimraf": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "2.3.0 - 3.0.2 || 4.2.0 - 6.1.3",
+          "via": [
+            "glob"
+          ],
+          "nodes": [
+            "node_modules/rimraf"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "stream-json": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=3.5.0",
+          "via": [
+            {
+              "source": 1164823,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: pick/ignore/filter/replace filters are O(depth²) on nested input — small crafted JSON blocks the event loop for seconds→minutes (DoS)",
+              "url": "https://github.com/advisories/GHSA-528h-pc64-c93x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.4.0"
+            },
+            {
+              "source": 1241262,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: JSONC parser and verifier re-scan the whole accumulated comment on every input chunk",
+              "url": "https://github.com/advisories/GHSA-hqr4-qq8f-hg3x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.5.0"
+            },
+            {
+              "source": 1241263,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json has a prototype pollution issue: Assembler writes this.current[this.key] on plain objects",
+              "url": "https://github.com/advisories/GHSA-mjw6-4jj6-33hc",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 5.1,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+              },
+              "range": "<3.6.0"
+            }
+          ],
+          "nodes": [
+            "node_modules/stream-json"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "uuid": {
+          "severity": "moderate",
+          "direct": false,
+          "range": "<11.1.1",
+          "via": [
+            {
+              "source": 1119441,
+              "name": "uuid",
+              "dependency": "uuid",
+              "title": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+              "url": "https://github.com/advisories/GHSA-w5hq-g745-h8pq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-787",
+                "CWE-1285"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+              },
+              "range": "<11.1.1"
+            }
+          ],
+          "nodes": [
+            "node_modules/uuid"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "web3-eth-abi": {
+          "severity": "high",
+          "direct": false,
+          "range": ">=4.0.4-dev.1361787.0",
+          "via": [
+            "abitype",
+            "web3-utils",
+            "web3-validator"
+          ],
+          "nodes": [
+            "node_modules/web3-eth-abi"
+          ],
+          "fixAvailable": true
+        },
+        "web3-utils": {
+          "severity": "high",
+          "direct": false,
+          "range": ">=4.0.4-dev.1361787.0",
+          "via": [
+            "web3-validator"
+          ],
+          "nodes": [
+            "node_modules/web3-utils"
+          ],
+          "fixAvailable": true
+        },
+        "web3-validator": {
+          "severity": "high",
+          "direct": false,
+          "range": ">=1.0.3-dev.1361787.0",
+          "via": [
+            "zod"
+          ],
+          "nodes": [
+            "node_modules/web3-validator"
+          ],
+          "fixAvailable": true
+        },
+        "ws": {
+          "severity": "high",
+          "direct": false,
+          "range": "7.0.0 - 7.5.13",
+          "via": [
+            {
+              "source": 1251031,
+              "name": "ws",
+              "dependency": "ws",
+              "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+              "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=7.0.0 <7.5.14"
+            }
+          ],
+          "nodes": [
+            "node_modules/ws"
+          ],
+          "fixAvailable": true
+        },
+        "zod": {
+          "severity": "high",
+          "direct": false,
+          "range": "<4.6.6",
+          "via": [
+            {
+              "source": 1243066,
+              "name": "zod",
+              "dependency": "zod",
+              "title": "Zod can exhaust memory while validating oversized constrained collections",
+              "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+              "severity": "high",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<4.6.6"
+            }
+          ],
+          "nodes": [
+            "node_modules/zod"
+          ],
+          "fixAvailable": true
+        }
+      }
+    }
+  },
+  "inputs": {
+    "core": {
+      "sha256": "ed651904c846c7451971cba2c44522585d82279707e60cef0ac3df00f6b3e418",
+      "modifiedAt": "2026-12-10T20:53:29.678Z"
+    },
+    "coverage": {
+      "sha256": "1e6bc79eb5d8c8ec9baf5995b4225a26be6db4f233346eb587c14b7c50ac1667",
+      "modifiedAt": "2026-12-10T20:57:47.148Z"
+    },
+    "slither": {
+      "sha256": "faa45102a8e61775b18beff6b890af11649bb3905d2f7b29ece547e1c9bd549e",
+      "modifiedAt": "2026-12-10T20:59:30.469Z"
+    },
+    "raw-slither": {
+      "sha256": "4f103fa1fd6e1636ec7417c2b331b692b89e7435d988ab5f8fc73c8294b31010",
+      "modifiedAt": "2026-12-10T20:59:27.677Z"
+    },
+    "front": {
+      "sha256": "47d2e3821ce6e32e8be1655e832885827d06b08b5b448acbe82d6ea1475f27bd",
+      "modifiedAt": "2026-12-10T20:52:32.062Z"
+    },
+    "generator": {
+      "sha256": "36210243b4c16dd89ca842c9913084b78c79eca30d0b33cfeaf9dc49e4490a3e",
+      "modifiedAt": "2026-12-10T20:53:48.375Z"
+    },
+    "console": {
+      "sha256": "58287ad86e822f80e6cb5dfab89a505700294df6b0193684f7ad73eb2c5d9685",
+      "modifiedAt": "2026-12-10T20:52:27.475Z"
+    },
+    "guards": {
+      "sha256": "8782c9229afdb2c4beb4694d95c35700fb15c877eb32d002f0219dc48dfa482f",
+      "modifiedAt": "2026-12-10T20:52:43.689Z"
+    },
+    "snapshotSetup": {
+      "sha256": "aefc148fbb413935a94d3040607458187a58111b1b33efe031b8be360f41b641",
+      "modifiedAt": "2026-12-10T21:15:11.126Z"
+    },
+    "membership": {
+      "sha256": "ea7520c07d3090e6c5d39c19825c878b0123027e8ecb7315a31b94a5957ae534",
+      "modifiedAt": "2026-12-10T21:15:26.576Z"
+    },
+    "communityOrder": {
+      "sha256": "25c8c94c2b041517c4f64f73c915e5f9cbc7c3093377c5c3c23be46031d92bf6",
+      "modifiedAt": "2026-12-10T21:18:13.426Z"
+    },
+    "creation": {
+      "sha256": "a9b10a47f3575ea5813bef480b45d37b4f9a0dcf50fa4cc8edd102ecd70777b3",
+      "modifiedAt": "2026-12-10T21:20:55.349Z"
+    },
+    "fundingApplications": {
+      "sha256": "72866461f5f763ebc524060c8ef314fe819273c2bdbfe5293e47af532f9f81e9",
+      "modifiedAt": "2026-12-10T21:21:03.740Z"
+    },
+    "contest": {
+      "sha256": "b8ba32574301062e6db85756a2f2b46a6fa369e6b2915611e3155b97c61fa01e",
+      "modifiedAt": "2026-12-10T21:21:22.856Z"
+    },
+    "juryDelivery": {
+      "sha256": "3e829f4a06aeb0cf68588d84708781391a188f3e23f3e67e10f522a534af88e9",
+      "modifiedAt": "2026-12-10T21:22:20.089Z"
+    },
+    "organizerDelivery": {
+      "sha256": "b0fc69dbe98577c34114a4fc9a3cb97e8ea5e7454bdaf798ec384fea136de7e6",
+      "modifiedAt": "2026-12-10T21:22:42.077Z"
+    },
+    "graph-replay-console": {
+      "sha256": "3bfc27f04e5351e14aede4fa5b963bb4ed62a6c3c0229a41e230e24e698dfb8b",
+      "modifiedAt": "2026-12-10T21:19:58.684Z"
+    },
+    "console-smoke": {
+      "sha256": "826f9d6572795cecbd32bc78e75b2fcbf5f2e8a04e7f3ec9e724a8b405ff6d5f",
+      "modifiedAt": "2026-12-10T20:58:57.195Z"
+    },
+    "docs": {
+      "sha256": "6f5700a3523d008e6505d5e36eb0bfdb54bd4b2754e970c403a148ea591a3cfa",
+      "modifiedAt": "2026-12-10T20:59:49.039Z"
+    },
+    "front-lint": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modifiedAt": "2026-12-10T20:58:32.191Z"
+    },
+    "console-lint": {
+      "sha256": "cb307fcca345861e18121c2eb968dd4296f062a8036fec90862c0b575c5b83d8",
+      "modifiedAt": "2026-12-10T20:54:41.307Z"
+    },
+    "console-types": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modifiedAt": "2026-12-10T20:54:42.045Z"
+    },
+    "console-build": {
+      "sha256": "3918c0c683ae4671449957ea51e56c14ede9f6113a06433edcc37a7c35ce0733",
+      "modifiedAt": "2026-12-10T20:57:12.440Z"
+    },
+    "npm-audit-core": {
+      "sha256": "a0e6cf12e306cb3dabe3d15cd32dcd99662d0bc8f664372fef829c135b515f21",
+      "modifiedAt": "2026-12-10T20:52:49.522Z"
+    },
+    "npm-audit-front": {
+      "sha256": "d6c639e75b89ea6f91dd7a4e0c9c758ac4e4a0f2907268dd782dbd6ffde1c893",
+      "modifiedAt": "2026-12-10T20:54:08.421Z"
+    },
+    "npm-audit-console": {
+      "sha256": "078c3b95685dd06a59560dec018cbf1f6eac7cd6e10f843aa04ce10a22646c29",
+      "modifiedAt": "2026-12-10T20:53:57.585Z"
+    },
+    "npm-audit-graph": {
+      "sha256": "04547c1bcb47578ce5292d6f2981c9653cb6cf8a0fe2521b9734ea460a362c29",
+      "modifiedAt": "2026-12-10T21:00:39.984Z"
+    }
+  },
+  "correctionsDuringAcceptance": [
+    "Early attempts typed required Community setup/brief fields before hydration; native form validation prevented submit. Both runners now wait for enabled UI and assert the name/title before submitting; complete scenarios were repeated."
+  ],
+  "publication": {
+    "commitsCreated": false,
+    "pushes": false,
+    "pullRequestsCreated": false,
+    "publicManifestInstalled": false,
+    "publicTransactionsSent": false
+  },
+  "remaining": [
+    "Review/resolve dependency advisories or explicitly approve a bounded testnet exception after reviewing exposure; no clean security acceptance is asserted.",
+    "Authorized public deployment and receipt/runtime manifest review",
+    "Public Graph/Console synchronization and explorer source verification",
+    "Native Arc USDC pilot and final release"
+  ],
+  "limitations": [
+    "Local injected wallet and mock setup do not prove native Arc/MetaMask operation.",
+    "npm audits cover separate lockfiles: counts are not distinct protocol exploits and must not be added as unique vulnerabilities.",
+    "Core diff whitespace warnings in owner NOTICE headers are preserved, not silently formatted after metadata/bytecode review.",
+    "Evidence log hashes preserve this run, not future executions or a guarantee of absence of bugs."
+  ]
+}

@@ -1,0 +1,3146 @@
+{
+  "date": "2026-12-10",
+  "status": "compatible-patches-tested; critical-zero; residual-advisories-open",
+  "tests": {
+    "front": 322,
+    "console": 28,
+    "transport": 3,
+    "guards": 22,
+    "generator": 8,
+    "graph-tests": 8,
+    "core": 459
+  },
+  "audit": {
+    "core": {
+      "before": {
+        "info": 0,
+        "low": 1,
+        "moderate": 5,
+        "high": 18,
+        "critical": 1,
+        "total": 25
+      },
+      "after": {
+        "info": 0,
+        "low": 1,
+        "moderate": 5,
+        "high": 14,
+        "critical": 0,
+        "total": 20
+      },
+      "open": {
+        "@nomicfoundation/hardhat-ethers": {
+          "name": "@nomicfoundation/hardhat-ethers",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat",
+            "zod"
+          ],
+          "effects": [],
+          "range": ">=4.0.0-next.0",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ethers"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-ethers-chai-matchers": {
+          "name": "@nomicfoundation/hardhat-ethers-chai-matchers",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "hardhat"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ethers-chai-matchers"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-ignition": {
+          "name": "@nomicfoundation/hardhat-ignition",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-verify",
+            "hardhat"
+          ],
+          "effects": [],
+          "range": ">=3.0.0-next.0",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ignition"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ignition",
+            "version": "0.15.16",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-ignition-ethers": {
+          "name": "@nomicfoundation/hardhat-ignition-ethers",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-ignition",
+            "@nomicfoundation/hardhat-verify",
+            "hardhat"
+          ],
+          "effects": [],
+          "range": ">=3.0.0-next.0",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-ignition-ethers"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ignition-ethers",
+            "version": "0.15.17",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-keystore": {
+          "name": "@nomicfoundation/hardhat-keystore",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat",
+            "zod"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-keystore"
+          ],
+          "fixAvailable": true
+        },
+        "@nomicfoundation/hardhat-mocha": {
+          "name": "@nomicfoundation/hardhat-mocha",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat",
+            "zod"
+          ],
+          "effects": [
+            "@nomicfoundation/hardhat-toolbox-mocha-ethers"
+          ],
+          "range": "*",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-mocha"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-network-helpers": {
+          "name": "@nomicfoundation/hardhat-network-helpers",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "hardhat"
+          ],
+          "effects": [],
+          "range": ">=3.0.0-next.0",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-network-helpers"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-network-helpers",
+            "version": "1.1.2",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-toolbox-mocha-ethers": {
+          "name": "@nomicfoundation/hardhat-toolbox-mocha-ethers",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-ethers-chai-matchers",
+            "@nomicfoundation/hardhat-ignition",
+            "@nomicfoundation/hardhat-ignition-ethers",
+            "@nomicfoundation/hardhat-keystore",
+            "@nomicfoundation/hardhat-mocha",
+            "@nomicfoundation/hardhat-network-helpers",
+            "@nomicfoundation/hardhat-typechain",
+            "@nomicfoundation/hardhat-verify",
+            "hardhat"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-toolbox-mocha-ethers"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-typechain": {
+          "name": "@nomicfoundation/hardhat-typechain",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "@typechain/ethers-v6",
+            "hardhat",
+            "typechain",
+            "zod"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-typechain"
+          ],
+          "fixAvailable": false
+        },
+        "@nomicfoundation/hardhat-verify": {
+          "name": "@nomicfoundation/hardhat-verify",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat",
+            "zod"
+          ],
+          "effects": [
+            "@nomicfoundation/hardhat-ignition",
+            "@nomicfoundation/hardhat-ignition-ethers"
+          ],
+          "range": ">=3.0.0-next.13",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-verify"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-verify",
+            "version": "2.1.4",
+            "isSemVerMajor": true
+          }
+        },
+        "@nomicfoundation/hardhat-zod-utils": {
+          "name": "@nomicfoundation/hardhat-zod-utils",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "zod"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@nomicfoundation/hardhat-zod-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@typechain/ethers-v6": {
+          "name": "@typechain/ethers-v6",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "typechain"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@typechain/ethers-v6"
+          ],
+          "fixAvailable": true
+        },
+        "diff": {
+          "name": "diff",
+          "severity": "low",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1112706,
+              "name": "diff",
+              "dependency": "diff",
+              "title": "jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch",
+              "url": "https://github.com/advisories/GHSA-73rr-hh4g-fpgx",
+              "severity": "low",
+              "cwe": [
+                "CWE-400",
+                "CWE-1333"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=6.0.0 <8.0.3"
+            }
+          ],
+          "effects": [
+            "mocha"
+          ],
+          "range": "6.0.0 - 8.0.2",
+          "nodes": [
+            "node_modules/diff"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "glob": {
+          "name": "glob",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1250742,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+              "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=9.0.0 <13.0.7"
+            },
+            {
+              "source": 1251594,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+              "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-20",
+                "CWE-693"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=14.0.5"
+            },
+            "minimatch"
+          ],
+          "effects": [
+            "mocha",
+            "typechain"
+          ],
+          "range": "<=14.0.5",
+          "nodes": [
+            "node_modules/glob",
+            "node_modules/typechain/node_modules/glob"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "hardhat": {
+          "name": "hardhat",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@nomicfoundation/hardhat-zod-utils",
+            "zod"
+          ],
+          "effects": [
+            "@nomicfoundation/hardhat-ethers",
+            "@nomicfoundation/hardhat-ethers-chai-matchers",
+            "@nomicfoundation/hardhat-network-helpers"
+          ],
+          "range": ">=3.0.0-next.0",
+          "nodes": [
+            "node_modules/hardhat"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        },
+        "minimatch": {
+          "name": "minimatch",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "effects": [
+            "glob",
+            "mocha"
+          ],
+          "range": "7.0.0 - 11.0.7",
+          "nodes": [
+            "node_modules/minimatch"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "mocha": {
+          "name": "mocha",
+          "severity": "moderate",
+          "isDirect": true,
+          "via": [
+            "diff",
+            "glob",
+            "minimatch",
+            "serialize-javascript"
+          ],
+          "effects": [],
+          "range": ">=8.2.0",
+          "nodes": [
+            "node_modules/mocha"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "serialize-javascript": {
+          "name": "serialize-javascript",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1113686,
+              "name": "serialize-javascript",
+              "dependency": "serialize-javascript",
+              "title": "Serialize JavaScript is Vulnerable to RCE via RegExp.flags and Date.prototype.toISOString()",
+              "url": "https://github.com/advisories/GHSA-5c6j-r48x-rmvq",
+              "severity": "high",
+              "cwe": [
+                "CWE-96"
+              ],
+              "cvss": {
+                "score": 8.1,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+              },
+              "range": "<=7.0.2"
+            },
+            {
+              "source": 1119440,
+              "name": "serialize-javascript",
+              "dependency": "serialize-javascript",
+              "title": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
+              "url": "https://github.com/advisories/GHSA-qj8w-gfj5-8c6v",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400",
+                "CWE-834"
+              ],
+              "cvss": {
+                "score": 5.9,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=5.0.0 <7.0.5"
+            },
+            {
+              "source": 1243082,
+              "name": "serialize-javascript",
+              "dependency": "serialize-javascript",
+              "title": "Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script at the end of a serialized function body",
+              "url": "https://github.com/advisories/GHSA-m5mm-p8h7-m29v",
+              "severity": "low",
+              "cwe": [
+                "CWE-79"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<7.1.3"
+            }
+          ],
+          "effects": [
+            "mocha"
+          ],
+          "range": "<=7.1.2",
+          "nodes": [
+            "node_modules/serialize-javascript"
+          ],
+          "fixAvailable": {
+            "name": "mocha",
+            "version": "12.0.3",
+            "isSemVerMajor": true
+          }
+        },
+        "typechain": {
+          "name": "typechain",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "glob"
+          ],
+          "effects": [
+            "@typechain/ethers-v6"
+          ],
+          "range": "<=0.2.7 || >=5.0.0",
+          "nodes": [
+            "node_modules/typechain"
+          ],
+          "fixAvailable": true
+        },
+        "zod": {
+          "name": "zod",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1243066,
+              "name": "zod",
+              "dependency": "zod",
+              "title": "Zod can exhaust memory while validating oversized constrained collections",
+              "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+              "severity": "high",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<4.6.6"
+            }
+          ],
+          "effects": [
+            "@nomicfoundation/hardhat-ethers",
+            "@nomicfoundation/hardhat-keystore",
+            "@nomicfoundation/hardhat-mocha",
+            "@nomicfoundation/hardhat-typechain",
+            "@nomicfoundation/hardhat-verify",
+            "@nomicfoundation/hardhat-zod-utils",
+            "hardhat"
+          ],
+          "range": "<4.6.6",
+          "nodes": [
+            "node_modules/zod"
+          ],
+          "fixAvailable": {
+            "name": "@nomicfoundation/hardhat-ethers",
+            "version": "4.0.13",
+            "isSemVerMajor": true
+          }
+        }
+      }
+    },
+    "front": {
+      "before": {
+        "info": 0,
+        "low": 0,
+        "moderate": 18,
+        "high": 26,
+        "critical": 1,
+        "total": 45
+      },
+      "after": {
+        "info": 0,
+        "low": 0,
+        "moderate": 21,
+        "high": 17,
+        "critical": 0,
+        "total": 38
+      },
+      "open": {
+        "@coinbase/cdp-sdk": {
+          "name": "@coinbase/cdp-sdk",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@solana/web3.js",
+            "zod"
+          ],
+          "effects": [],
+          "range": "1.0.0 - 1.62.0",
+          "nodes": [
+            "node_modules/@coinbase/cdp-sdk"
+          ],
+          "fixAvailable": true
+        },
+        "@gemini-wallet/core": {
+          "name": "@gemini-wallet/core",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@metamask/rpc-errors"
+          ],
+          "effects": [
+            "@wagmi/connectors"
+          ],
+          "range": "*",
+          "nodes": [
+            "node_modules/@gemini-wallet/core"
+          ],
+          "fixAvailable": false
+        },
+        "@metamask/rpc-errors": {
+          "name": "@metamask/rpc-errors",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@metamask/utils"
+          ],
+          "effects": [
+            "@gemini-wallet/core"
+          ],
+          "range": ">=6.3.1",
+          "nodes": [
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/@metamask/rpc-errors",
+            "node_modules/@metamask/json-rpc-engine/node_modules/@metamask/rpc-errors",
+            "node_modules/@metamask/providers/node_modules/@metamask/rpc-errors",
+            "node_modules/@metamask/rpc-errors"
+          ],
+          "fixAvailable": false
+        },
+        "@metamask/sdk": {
+          "name": "@metamask/sdk",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@metamask/sdk-communication-layer",
+            "uuid"
+          ],
+          "effects": [
+            "@wagmi/connectors"
+          ],
+          "range": "*",
+          "nodes": [
+            "node_modules/@metamask/sdk"
+          ],
+          "fixAvailable": false
+        },
+        "@metamask/sdk-communication-layer": {
+          "name": "@metamask/sdk-communication-layer",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "uuid"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@metamask/sdk-communication-layer"
+          ],
+          "fixAvailable": true
+        },
+        "@metamask/utils": {
+          "name": "@metamask/utils",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "uuid"
+          ],
+          "effects": [
+            "@metamask/rpc-errors"
+          ],
+          "range": "8.4.0 - 12.0.0",
+          "nodes": [
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/@metamask/json-rpc-engine/node_modules/@metamask/utils",
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/@metamask/rpc-errors/node_modules/@metamask/utils",
+            "node_modules/@metamask/json-rpc-engine/node_modules/@metamask/rpc-errors/node_modules/@metamask/utils",
+            "node_modules/@metamask/json-rpc-engine/node_modules/@metamask/utils",
+            "node_modules/@metamask/json-rpc-middleware-stream/node_modules/@metamask/utils",
+            "node_modules/@metamask/providers/node_modules/@metamask/rpc-errors/node_modules/@metamask/utils",
+            "node_modules/@metamask/providers/node_modules/@metamask/utils",
+            "node_modules/@metamask/utils"
+          ],
+          "fixAvailable": false
+        },
+        "@rainbow-me/rainbowkit": {
+          "name": "@rainbow-me/rainbowkit",
+          "severity": "moderate",
+          "isDirect": true,
+          "via": [
+            "@vanilla-extract/css",
+            "wagmi"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@rainbow-me/rainbowkit"
+          ],
+          "fixAvailable": false
+        },
+        "@reown/appkit": {
+          "name": "@reown/appkit",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-pay",
+            "@reown/appkit-scaffold-ui",
+            "@reown/appkit-ui",
+            "@reown/appkit-utils",
+            "@reown/appkit-wallet",
+            "@walletconnect/universal-provider"
+          ],
+          "effects": [
+            "@walletconnect/ethereum-provider"
+          ],
+          "range": "*",
+          "nodes": [
+            "node_modules/@reown/appkit"
+          ],
+          "fixAvailable": false
+        },
+        "@reown/appkit-controllers": {
+          "name": "@reown/appkit-controllers",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@reown/appkit-wallet",
+            "@walletconnect/universal-provider"
+          ],
+          "effects": [
+            "@reown/appkit",
+            "@reown/appkit-scaffold-ui",
+            "@reown/appkit-utils"
+          ],
+          "range": "*",
+          "nodes": [
+            "node_modules/@reown/appkit-controllers"
+          ],
+          "fixAvailable": false
+        },
+        "@reown/appkit-pay": {
+          "name": "@reown/appkit-pay",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-ui",
+            "@reown/appkit-utils"
+          ],
+          "effects": [
+            "@reown/appkit"
+          ],
+          "range": "*",
+          "nodes": [
+            "node_modules/@reown/appkit-pay"
+          ],
+          "fixAvailable": false
+        },
+        "@reown/appkit-scaffold-ui": {
+          "name": "@reown/appkit-scaffold-ui",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-ui",
+            "@reown/appkit-utils",
+            "@reown/appkit-wallet"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@reown/appkit-scaffold-ui"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-ui": {
+          "name": "@reown/appkit-ui",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-wallet"
+          ],
+          "effects": [
+            "@reown/appkit",
+            "@reown/appkit-pay",
+            "@reown/appkit-scaffold-ui"
+          ],
+          "range": ">=1.7.1-449657bc8f95adcfd295a2e883c4bcd439045044.0",
+          "nodes": [
+            "node_modules/@reown/appkit-ui"
+          ],
+          "fixAvailable": false
+        },
+        "@reown/appkit-utils": {
+          "name": "@reown/appkit-utils",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@reown/appkit-controllers",
+            "@reown/appkit-wallet",
+            "@walletconnect/universal-provider"
+          ],
+          "effects": [],
+          "range": "*",
+          "nodes": [
+            "node_modules/@reown/appkit-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@reown/appkit-wallet": {
+          "name": "@reown/appkit-wallet",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "zod"
+          ],
+          "effects": [
+            "@reown/appkit",
+            "@reown/appkit-controllers",
+            "@reown/appkit-scaffold-ui",
+            "@reown/appkit-ui",
+            "@reown/appkit-utils"
+          ],
+          "range": "*",
+          "nodes": [
+            "node_modules/@reown/appkit-wallet"
+          ],
+          "fixAvailable": false
+        },
+        "@solana/web3.js": {
+          "name": "@solana/web3.js",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "jayson"
+          ],
+          "effects": [
+            "@coinbase/cdp-sdk"
+          ],
+          "range": "<=0.0.0-pr-29130 || 0.0.4 - 1.99.0",
+          "nodes": [
+            "node_modules/@solana/web3.js"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/eslint-plugin": {
+          "name": "@typescript-eslint/eslint-plugin",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/type-utils",
+            "@typescript-eslint/utils"
+          ],
+          "effects": [],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/eslint-plugin"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/parser": {
+          "name": "@typescript-eslint/parser",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "effects": [
+            "typescript-eslint"
+          ],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/parser"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/type-utils": {
+          "name": "@typescript-eslint/type-utils",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "effects": [],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/type-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/typescript-estree": {
+          "name": "@typescript-eslint/typescript-estree",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "minimatch"
+          ],
+          "effects": [
+            "@typescript-eslint/parser",
+            "@typescript-eslint/type-utils",
+            "@typescript-eslint/utils",
+            "typescript-eslint"
+          ],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/utils": {
+          "name": "@typescript-eslint/utils",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "effects": [
+            "@typescript-eslint/eslint-plugin",
+            "typescript-eslint"
+          ],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/utils"
+          ],
+          "fixAvailable": true
+        },
+        "@vanilla-extract/css": {
+          "name": "@vanilla-extract/css",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "css-what"
+          ],
+          "effects": [
+            "@rainbow-me/rainbowkit"
+          ],
+          "range": "<=0.0.0-vite-plugin-new-20240116010153 || >=1.0.1",
+          "nodes": [
+            "node_modules/@vanilla-extract/css"
+          ],
+          "fixAvailable": false
+        },
+        "@wagmi/connectors": {
+          "name": "@wagmi/connectors",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@gemini-wallet/core",
+            "@metamask/sdk",
+            "@walletconnect/ethereum-provider"
+          ],
+          "effects": [
+            "wagmi"
+          ],
+          "range": "<=0.0.0-wc-links-20240926225814 || 4.0.0-alpha.0 - 4.0.0-rc.3 || >=4.0.1",
+          "nodes": [
+            "node_modules/@wagmi/connectors"
+          ],
+          "fixAvailable": false
+        },
+        "@walletconnect/core": {
+          "name": "@walletconnect/core",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@walletconnect/utils"
+          ],
+          "effects": [],
+          "range": "1.2.3-1.3.0-rc.0.0 - 2.17.5-rc-1 || 2.18.0-canary-tvf-1 - 2.21.8",
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/core",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/core",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/core",
+            "node_modules/@walletconnect/core"
+          ],
+          "fixAvailable": true
+        },
+        "@walletconnect/ethereum-provider": {
+          "name": "@walletconnect/ethereum-provider",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@reown/appkit",
+            "@walletconnect/sign-client",
+            "@walletconnect/universal-provider",
+            "@walletconnect/utils"
+          ],
+          "effects": [
+            "@wagmi/connectors"
+          ],
+          "range": "<=2.17.5-rc-1 || >=2.18.0-canary-ak-1",
+          "nodes": [
+            "node_modules/@walletconnect/ethereum-provider"
+          ],
+          "fixAvailable": false
+        },
+        "@walletconnect/sign-client": {
+          "name": "@walletconnect/sign-client",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@walletconnect/core",
+            "@walletconnect/utils"
+          ],
+          "effects": [
+            "@walletconnect/ethereum-provider"
+          ],
+          "range": "<=2.17.5-rc-1 || 2.18.0-canary-tvf-1 - 2.21.8",
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/sign-client",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/sign-client",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/sign-client",
+            "node_modules/@walletconnect/sign-client"
+          ],
+          "fixAvailable": false
+        },
+        "@walletconnect/universal-provider": {
+          "name": "@walletconnect/universal-provider",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "@walletconnect/sign-client",
+            "@walletconnect/utils"
+          ],
+          "effects": [
+            "@reown/appkit",
+            "@reown/appkit-controllers",
+            "@reown/appkit-utils",
+            "@walletconnect/ethereum-provider"
+          ],
+          "range": "<=2.17.5-rc-1 || 2.18.0-canary-tvf-1 - 2.21.8",
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/universal-provider",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/universal-provider",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/universal-provider",
+            "node_modules/@walletconnect/universal-provider"
+          ],
+          "fixAvailable": false
+        },
+        "@walletconnect/utils": {
+          "name": "@walletconnect/utils",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "query-string"
+          ],
+          "effects": [
+            "@walletconnect/core",
+            "@walletconnect/ethereum-provider",
+            "@walletconnect/sign-client",
+            "@walletconnect/universal-provider"
+          ],
+          "range": "1.2.3-1.3.0-rc.0.0 - 2.17.5-rc-1 || 2.18.0-canary-ell-1 - 2.21.8",
+          "nodes": [
+            "node_modules/@reown/appkit-controllers/node_modules/@walletconnect/utils",
+            "node_modules/@reown/appkit-utils/node_modules/@walletconnect/utils",
+            "node_modules/@reown/appkit/node_modules/@walletconnect/utils",
+            "node_modules/@walletconnect/utils"
+          ],
+          "fixAvailable": false
+        },
+        "css-what": {
+          "name": "css-what",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1252497,
+              "name": "css-what",
+              "dependency": "css-what",
+              "title": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+              "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+              },
+              "range": ">=3.0.0 <8.1.0"
+            },
+            {
+              "source": 1252498,
+              "name": "css-what",
+              "dependency": "css-what",
+              "title": "css-what: Deeply nested selectors overflow the parser call stack",
+              "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-674"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": ">=2.0.0 <8.1.0"
+            },
+            {
+              "source": 1252499,
+              "name": "css-what",
+              "dependency": "css-what",
+              "title": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+              "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-674"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": ">=3.0.0 <8.1.0"
+            }
+          ],
+          "effects": [
+            "@vanilla-extract/css"
+          ],
+          "range": "2.0.0 - 8.0.0",
+          "nodes": [
+            "node_modules/css-what"
+          ],
+          "fixAvailable": false
+        },
+        "decode-uri-component": {
+          "name": "decode-uri-component",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1147955,
+              "name": "decode-uri-component",
+              "dependency": "decode-uri-component",
+              "title": "decode-uri-component: Denial of service via exponential decoding of malformed percent-encoded input",
+              "url": "https://github.com/advisories/GHSA-vcc3-ghjq-m6fr",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400",
+                "CWE-405",
+                "CWE-407",
+                "CWE-1176"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=0.4.2"
+            },
+            {
+              "source": 1243857,
+              "name": "decode-uri-component",
+              "dependency": "decode-uri-component",
+              "title": "decode-uri-component vulnerable to denial of service via quadratic replacement of percent-encoded runs",
+              "url": "https://github.com/advisories/GHSA-qr28-fpjm-wq7f",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=0.5.0"
+            }
+          ],
+          "effects": [
+            "query-string"
+          ],
+          "range": "<=0.5.0",
+          "nodes": [
+            "node_modules/decode-uri-component"
+          ],
+          "fixAvailable": false
+        },
+        "hono": {
+          "name": "hono",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1246368,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped inside the mount prefix",
+              "url": "https://github.com/advisories/GHSA-4m76-xfj5-7975",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-288"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+              },
+              "range": "<4.13.16"
+            },
+            {
+              "source": 1246369,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: RegExpRouter skips wildcard middleware for some route sets and for paths with an encoded line terminator",
+              "url": "https://github.com/advisories/GHSA-h7mg-cq63-vhpq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-863"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+              },
+              "range": ">=4.1.4 <=4.13.15"
+            },
+            {
+              "source": 1246373,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `csrf()` does not check requests sent by hyperlink auditing (`text/ping`)",
+              "url": "https://github.com/advisories/GHSA-46wx-v44x-9hh2",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-352"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N"
+              },
+              "range": "<4.13.16"
+            },
+            {
+              "source": 1246374,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `validator('form')` skips validation for `multipart/form-data` requests with extra parameters",
+              "url": "https://github.com/advisories/GHSA-4h7h-rv7c-7m2v",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-20",
+                "CWE-1471"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+              },
+              "range": ">=4.5.1 <=4.13.15"
+            },
+            {
+              "source": 1250776,
+              "name": "hono",
+              "dependency": "hono",
+              "title": "Hono: `css` helper does not escape a closing tag split between the template and an interpolated value, allowing HTML injection",
+              "url": "https://github.com/advisories/GHSA-3gg2-335m-rxc6",
+              "severity": "low",
+              "cwe": [
+                "CWE-79"
+              ],
+              "cvss": {
+                "score": 3.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N"
+              },
+              "range": ">=3.12.0 <=4.13.15"
+            }
+          ],
+          "effects": [],
+          "range": "<=4.13.15",
+          "nodes": [
+            "node_modules/hono"
+          ],
+          "fixAvailable": true
+        },
+        "jayson": {
+          "name": "jayson",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "stream-json",
+            "uuid"
+          ],
+          "effects": [
+            "@solana/web3.js"
+          ],
+          "range": "2.0.6 - 4.3.0",
+          "nodes": [
+            "node_modules/jayson"
+          ],
+          "fixAvailable": true
+        },
+        "minimatch": {
+          "name": "minimatch",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "effects": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "range": "7.0.0 - 11.0.7",
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch"
+          ],
+          "fixAvailable": true
+        },
+        "query-string": {
+          "name": "query-string",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "decode-uri-component"
+          ],
+          "effects": [
+            "@walletconnect/utils"
+          ],
+          "range": "5.0.0 - 9.4.1",
+          "nodes": [
+            "node_modules/query-string"
+          ],
+          "fixAvailable": false
+        },
+        "stream-json": {
+          "name": "stream-json",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1164823,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: pick/ignore/filter/replace filters are O(depth²) on nested input — small crafted JSON blocks the event loop for seconds→minutes (DoS)",
+              "url": "https://github.com/advisories/GHSA-528h-pc64-c93x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.4.0"
+            },
+            {
+              "source": 1241262,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: JSONC parser and verifier re-scan the whole accumulated comment on every input chunk",
+              "url": "https://github.com/advisories/GHSA-hqr4-qq8f-hg3x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.5.0"
+            },
+            {
+              "source": 1241263,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json has a prototype pollution issue: Assembler writes this.current[this.key] on plain objects",
+              "url": "https://github.com/advisories/GHSA-mjw6-4jj6-33hc",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 5.1,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+              },
+              "range": "<3.6.0"
+            }
+          ],
+          "effects": [
+            "jayson"
+          ],
+          "range": "<=3.5.0",
+          "nodes": [
+            "node_modules/stream-json"
+          ],
+          "fixAvailable": true
+        },
+        "typescript-eslint": {
+          "name": "typescript-eslint",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "effects": [],
+          "range": "<=8.72.2",
+          "nodes": [
+            "node_modules/typescript-eslint"
+          ],
+          "fixAvailable": true
+        },
+        "uuid": {
+          "name": "uuid",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1119441,
+              "name": "uuid",
+              "dependency": "uuid",
+              "title": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+              "url": "https://github.com/advisories/GHSA-w5hq-g745-h8pq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-787",
+                "CWE-1285"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+              },
+              "range": "<11.1.1"
+            }
+          ],
+          "effects": [
+            "@metamask/sdk",
+            "@metamask/sdk-communication-layer",
+            "@metamask/utils",
+            "jayson"
+          ],
+          "range": "<11.1.1",
+          "nodes": [
+            "node_modules/@metamask/eth-json-rpc-provider/node_modules/uuid",
+            "node_modules/@metamask/json-rpc-engine/node_modules/uuid",
+            "node_modules/@metamask/json-rpc-middleware-stream/node_modules/uuid",
+            "node_modules/@metamask/providers/node_modules/uuid",
+            "node_modules/@metamask/utils/node_modules/uuid",
+            "node_modules/uuid"
+          ],
+          "fixAvailable": false
+        },
+        "wagmi": {
+          "name": "wagmi",
+          "severity": "moderate",
+          "isDirect": true,
+          "via": [
+            "@wagmi/connectors"
+          ],
+          "effects": [
+            "@rainbow-me/rainbowkit"
+          ],
+          "range": "<=0.0.0-wc-links-20240926225814 || 2.0.0-alpha.0 - 2.0.0-rc.3 || 2.0.1 - 3.5.0",
+          "nodes": [
+            "node_modules/wagmi"
+          ],
+          "fixAvailable": false
+        },
+        "zod": {
+          "name": "zod",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1243066,
+              "name": "zod",
+              "dependency": "zod",
+              "title": "Zod can exhaust memory while validating oversized constrained collections",
+              "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+              "severity": "high",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<4.6.6"
+            }
+          ],
+          "effects": [
+            "@coinbase/cdp-sdk",
+            "@reown/appkit-wallet"
+          ],
+          "range": "<4.6.6",
+          "nodes": [
+            "node_modules/@reown/appkit-wallet/node_modules/zod",
+            "node_modules/zod"
+          ],
+          "fixAvailable": false
+        }
+      }
+    },
+    "console": {
+      "before": {
+        "info": 0,
+        "low": 0,
+        "moderate": 7,
+        "high": 2,
+        "critical": 1,
+        "total": 10
+      },
+      "after": {
+        "info": 0,
+        "low": 0,
+        "moderate": 7,
+        "high": 0,
+        "critical": 0,
+        "total": 7
+      },
+      "open": {
+        "@typescript-eslint/eslint-plugin": {
+          "name": "@typescript-eslint/eslint-plugin",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/type-utils",
+            "@typescript-eslint/utils"
+          ],
+          "effects": [],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/eslint-plugin"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/parser": {
+          "name": "@typescript-eslint/parser",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "effects": [
+            "typescript-eslint"
+          ],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/parser"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/type-utils": {
+          "name": "@typescript-eslint/type-utils",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "effects": [],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/type-utils"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/typescript-estree": {
+          "name": "@typescript-eslint/typescript-estree",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "minimatch"
+          ],
+          "effects": [
+            "@typescript-eslint/parser",
+            "@typescript-eslint/type-utils",
+            "@typescript-eslint/utils",
+            "typescript-eslint"
+          ],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree"
+          ],
+          "fixAvailable": true
+        },
+        "@typescript-eslint/utils": {
+          "name": "@typescript-eslint/utils",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "effects": [
+            "@typescript-eslint/eslint-plugin",
+            "typescript-eslint"
+          ],
+          "range": "6.16.0 - 8.72.2",
+          "nodes": [
+            "node_modules/@typescript-eslint/utils"
+          ],
+          "fixAvailable": true
+        },
+        "minimatch": {
+          "name": "minimatch",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "effects": [
+            "@typescript-eslint/typescript-estree"
+          ],
+          "range": "7.0.0 - 11.0.7",
+          "nodes": [
+            "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch"
+          ],
+          "fixAvailable": true
+        },
+        "typescript-eslint": {
+          "name": "typescript-eslint",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@typescript-eslint/typescript-estree",
+            "@typescript-eslint/utils"
+          ],
+          "effects": [],
+          "range": "<=8.72.2",
+          "nodes": [
+            "node_modules/typescript-eslint"
+          ],
+          "fixAvailable": true
+        }
+      }
+    },
+    "graph": {
+      "before": {
+        "info": 0,
+        "low": 0,
+        "moderate": 11,
+        "high": 9,
+        "critical": 3,
+        "total": 23
+      },
+      "after": {
+        "info": 0,
+        "low": 0,
+        "moderate": 11,
+        "high": 9,
+        "critical": 0,
+        "total": 20
+      },
+      "open": {
+        "@graphprotocol/graph-cli": {
+          "name": "@graphprotocol/graph-cli",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "@oclif/core",
+            "@oclif/plugin-autocomplete",
+            "@oclif/plugin-not-found",
+            "@oclif/plugin-warn-if-update-available",
+            "glob",
+            "gluegun",
+            "jayson",
+            "web3-eth-abi"
+          ],
+          "effects": [],
+          "range": ">=0.8.0",
+          "nodes": [
+            "node_modules/@graphprotocol/graph-cli"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "@oclif/core": {
+          "name": "@oclif/core",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "minimatch"
+          ],
+          "effects": [
+            "@graphprotocol/graph-cli",
+            "@oclif/plugin-autocomplete",
+            "@oclif/plugin-not-found",
+            "@oclif/plugin-warn-if-update-available"
+          ],
+          "range": "3.22.0 - 5.1.11",
+          "nodes": [
+            "node_modules/@oclif/core",
+            "node_modules/@oclif/plugin-not-found/node_modules/@oclif/core"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "@oclif/plugin-autocomplete": {
+          "name": "@oclif/plugin-autocomplete",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@oclif/core"
+          ],
+          "effects": [],
+          "range": "3.0.13 - 3.3.0",
+          "nodes": [
+            "node_modules/@oclif/plugin-autocomplete"
+          ],
+          "fixAvailable": true
+        },
+        "@oclif/plugin-not-found": {
+          "name": "@oclif/plugin-not-found",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@oclif/core"
+          ],
+          "effects": [],
+          "range": "3.1.1 - 3.3.0",
+          "nodes": [
+            "node_modules/@oclif/plugin-not-found"
+          ],
+          "fixAvailable": true
+        },
+        "@oclif/plugin-warn-if-update-available": {
+          "name": "@oclif/plugin-warn-if-update-available",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "@oclif/core"
+          ],
+          "effects": [
+            "@graphprotocol/graph-cli"
+          ],
+          "range": "3.0.14 - 3.2.0",
+          "nodes": [
+            "node_modules/@oclif/plugin-warn-if-update-available"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "abitype": {
+          "name": "abitype",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "zod"
+          ],
+          "effects": [
+            "web3-eth-abi"
+          ],
+          "range": "<=0.0.0-main-20230430000127 || 0.7.0-canary.20230307T162852 - 1.0.9",
+          "nodes": [
+            "node_modules/abitype"
+          ],
+          "fixAvailable": true
+        },
+        "apisauce": {
+          "name": "apisauce",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "axios"
+          ],
+          "effects": [
+            "gluegun"
+          ],
+          "range": "<=3.0.0",
+          "nodes": [
+            "node_modules/apisauce"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "axios": {
+          "name": "axios",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1097679,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios Cross-Site Request Forgery Vulnerability",
+              "url": "https://github.com/advisories/GHSA-wf5p-g6vw-rhxx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-352"
+              ],
+              "cvss": {
+                "score": 6.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+              },
+              "range": ">=0.8.1 <0.28.0"
+            },
+            {
+              "source": 1111034,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+              "url": "https://github.com/advisories/GHSA-jr5f-v2jv-69x6",
+              "severity": "high",
+              "cwe": [
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<0.30.0"
+            },
+            {
+              "source": 1116672,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF",
+              "url": "https://github.com/advisories/GHSA-3p68-rc4w-qgx5",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-441",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": "<0.31.0"
+            },
+            {
+              "source": 1117573,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy",
+              "url": "https://github.com/advisories/GHSA-w9j2-pvgh-6h63",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-287",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117575,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0",
+              "url": "https://github.com/advisories/GHSA-pmwg-cvhr-8vh7",
+              "severity": "high",
+              "cwe": [
+                "CWE-183",
+                "CWE-441",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 7.2,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117579,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams",
+              "url": "https://github.com/advisories/GHSA-xhjh-pmcv-23jw",
+              "severity": "low",
+              "cwe": [
+                "CWE-116",
+                "CWE-626"
+              ],
+              "cvss": {
+                "score": 3.7,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117582,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: no_proxy bypass via IP alias allows SSRF",
+              "url": "https://github.com/advisories/GHSA-m7pr-hjqh-92cm",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 6.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117586,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+              "url": "https://github.com/advisories/GHSA-5c9x-8gcm-mpgx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117588,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: HTTP adapter streamed responses bypass maxContentLength",
+              "url": "https://github.com/advisories/GHSA-vf2m-468p-8v99",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117590,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking",
+              "url": "https://github.com/advisories/GHSA-pf86-5x62-jrwf",
+              "severity": "high",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117592,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Header Injection via Prototype Pollution",
+              "url": "https://github.com/advisories/GHSA-6chq-wfr3-2hj9",
+              "severity": "high",
+              "cwe": [
+                "CWE-113",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117594,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion",
+              "url": "https://github.com/advisories/GHSA-xx6v-rp6x-q39c",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-183",
+                "CWE-201"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1117857,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig",
+              "url": "https://github.com/advisories/GHSA-43fc-jf86-j433",
+              "severity": "high",
+              "cwe": [
+                "CWE-754",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=0.30.2"
+            },
+            {
+              "source": 1119403,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain",
+              "url": "https://github.com/advisories/GHSA-fvcv-3m26-pcqx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-113",
+                "CWE-444",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": "<0.31.0"
+            },
+            {
+              "source": 1120124,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data",
+              "url": "https://github.com/advisories/GHSA-62hf-57xw-28j9",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-674"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=0.31.0"
+            },
+            {
+              "source": 1120546,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+              "url": "https://github.com/advisories/GHSA-hfxv-24rg-xrqf",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-1333"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1120644,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+              "url": "https://github.com/advisories/GHSA-p92q-9vqr-4j8v",
+              "severity": "high",
+              "cwe": [
+                "CWE-201"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1120646,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+              "url": "https://github.com/advisories/GHSA-j5f8-grm9-p9fc",
+              "severity": "high",
+              "cwe": [
+                "CWE-200"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1120648,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge",
+              "url": "https://github.com/advisories/GHSA-3g43-6gmg-66jw",
+              "severity": "high",
+              "cwe": [
+                "CWE-94",
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 7,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:L"
+              },
+              "range": ">=0.19.0 <0.31.1"
+            },
+            {
+              "source": 1120651,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions",
+              "url": "https://github.com/advisories/GHSA-898c-q2cr-xwhg",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 4.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1123825,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "axios's shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718)",
+              "url": "https://github.com/advisories/GHSA-pjwm-pj3p-43mv",
+              "severity": "high",
+              "cwe": [
+                "CWE-289",
+                "CWE-918"
+              ],
+              "cvss": {
+                "score": 8.6,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
+              },
+              "range": "<=0.31.1"
+            },
+            {
+              "source": 1147948,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Prototype pollution gadgets can alter axios request construction",
+              "url": "https://github.com/advisories/GHSA-mmx7-hfxf-jppx",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<0.33.0"
+            },
+            {
+              "source": 1153181,
+              "name": "axios",
+              "dependency": "axios",
+              "title": "Axios: Nested axios option objects can consume polluted prototype values",
+              "url": "https://github.com/advisories/GHSA-7q8q-rj6j-mhjq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=0.8.0 <0.33.0"
+            }
+          ],
+          "effects": [
+            "apisauce"
+          ],
+          "range": "<=0.32.0",
+          "nodes": [
+            "node_modules/axios"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "fs-jetpack": {
+          "name": "fs-jetpack",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "rimraf"
+          ],
+          "effects": [
+            "gluegun"
+          ],
+          "range": "2.2.2 - 4.3.1",
+          "nodes": [
+            "node_modules/fs-jetpack"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "glob": {
+          "name": "glob",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1250742,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+              "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-400"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=9.0.0 <13.0.7"
+            },
+            {
+              "source": 1251594,
+              "name": "glob",
+              "dependency": "glob",
+              "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+              "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-20",
+                "CWE-693"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": "<=14.0.5"
+            },
+            "minimatch"
+          ],
+          "effects": [
+            "@graphprotocol/graph-cli",
+            "rimraf"
+          ],
+          "range": "<=14.0.5",
+          "nodes": [
+            "node_modules/glob",
+            "node_modules/rimraf/node_modules/glob"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "gluegun": {
+          "name": "gluegun",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "apisauce",
+            "fs-jetpack"
+          ],
+          "effects": [
+            "@graphprotocol/graph-cli"
+          ],
+          "range": ">=0.3.0",
+          "nodes": [
+            "node_modules/gluegun"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "jayson": {
+          "name": "jayson",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "stream-json",
+            "uuid"
+          ],
+          "effects": [
+            "@graphprotocol/graph-cli"
+          ],
+          "range": "2.0.6 - 4.3.0",
+          "nodes": [
+            "node_modules/jayson"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "minimatch": {
+          "name": "minimatch",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1244623,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-405"
+              ],
+              "cvss": {
+                "score": 0,
+                "vectorString": null
+              },
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "source": 1251034,
+              "name": "minimatch",
+              "dependency": "minimatch",
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-116"
+              ],
+              "cvss": {
+                "score": 5.4,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+              },
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ],
+          "effects": [
+            "@oclif/core",
+            "glob"
+          ],
+          "range": "7.0.0 - 11.0.7",
+          "nodes": [
+            "node_modules/@oclif/plugin-not-found/node_modules/minimatch",
+            "node_modules/glob/node_modules/minimatch",
+            "node_modules/minimatch"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "rimraf": {
+          "name": "rimraf",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            "glob"
+          ],
+          "effects": [
+            "fs-jetpack"
+          ],
+          "range": "2.3.0 - 3.0.2 || 4.2.0 - 6.1.3",
+          "nodes": [
+            "node_modules/rimraf"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "stream-json": {
+          "name": "stream-json",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1164823,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: pick/ignore/filter/replace filters are O(depth²) on nested input — small crafted JSON blocks the event loop for seconds→minutes (DoS)",
+              "url": "https://github.com/advisories/GHSA-528h-pc64-c93x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.4.0"
+            },
+            {
+              "source": 1241262,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json: JSONC parser and verifier re-scan the whole accumulated comment on every input chunk",
+              "url": "https://github.com/advisories/GHSA-hqr4-qq8f-hg3x",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-407"
+              ],
+              "cvss": {
+                "score": 6.2,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<=3.5.0"
+            },
+            {
+              "source": 1241263,
+              "name": "stream-json",
+              "dependency": "stream-json",
+              "title": "stream-json has a prototype pollution issue: Assembler writes this.current[this.key] on plain objects",
+              "url": "https://github.com/advisories/GHSA-mjw6-4jj6-33hc",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-1321"
+              ],
+              "cvss": {
+                "score": 5.1,
+                "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+              },
+              "range": "<3.6.0"
+            }
+          ],
+          "effects": [
+            "jayson"
+          ],
+          "range": "<=3.5.0",
+          "nodes": [
+            "node_modules/stream-json"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "uuid": {
+          "name": "uuid",
+          "severity": "moderate",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1119441,
+              "name": "uuid",
+              "dependency": "uuid",
+              "title": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+              "url": "https://github.com/advisories/GHSA-w5hq-g745-h8pq",
+              "severity": "moderate",
+              "cwe": [
+                "CWE-787",
+                "CWE-1285"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+              },
+              "range": "<11.1.1"
+            }
+          ],
+          "effects": [
+            "jayson"
+          ],
+          "range": "<11.1.1",
+          "nodes": [
+            "node_modules/uuid"
+          ],
+          "fixAvailable": {
+            "name": "@graphprotocol/graph-cli",
+            "version": "0.44.0",
+            "isSemVerMajor": true
+          }
+        },
+        "web3-eth-abi": {
+          "name": "web3-eth-abi",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "abitype",
+            "web3-utils",
+            "web3-validator"
+          ],
+          "effects": [],
+          "range": ">=4.0.4-dev.1361787.0",
+          "nodes": [
+            "node_modules/web3-eth-abi"
+          ],
+          "fixAvailable": true
+        },
+        "web3-utils": {
+          "name": "web3-utils",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "web3-validator"
+          ],
+          "effects": [
+            "web3-eth-abi"
+          ],
+          "range": ">=4.0.4-dev.1361787.0",
+          "nodes": [
+            "node_modules/web3-utils"
+          ],
+          "fixAvailable": true
+        },
+        "web3-validator": {
+          "name": "web3-validator",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "zod"
+          ],
+          "effects": [
+            "web3-utils"
+          ],
+          "range": ">=1.0.3-dev.1361787.0",
+          "nodes": [
+            "node_modules/web3-validator"
+          ],
+          "fixAvailable": true
+        },
+        "zod": {
+          "name": "zod",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1243066,
+              "name": "zod",
+              "dependency": "zod",
+              "title": "Zod can exhaust memory while validating oversized constrained collections",
+              "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+              "severity": "high",
+              "cwe": [
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": "<4.6.6"
+            }
+          ],
+          "effects": [
+            "abitype",
+            "web3-validator"
+          ],
+          "range": "<4.6.6",
+          "nodes": [
+            "node_modules/zod"
+          ],
+          "fixAvailable": true
+        }
+      }
+    }
+  },
+  "browser": {
+    "creation": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "registry": "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+      "runtimeHash": "0x91c7d9c0dac8499cd7b373776ed91ec080c5a9850c66e0eb133ccc61653c2ab5",
+      "receipts": [
+        {
+          "mode": "Organizer",
+          "hash": "0x0a4264be225d221c674e7ccbe4df6000521fa1b972b9088ac67a57917ee4cdeb",
+          "status": 1
+        },
+        {
+          "mode": "Jury",
+          "hash": "0xc79fafb9f0e744215970bff84aa3deb69336fd3f494e987ab4b13aec3669d97d",
+          "status": 1
+        }
+      ],
+      "checks": [
+        "Organizer and Jury draft creation",
+        "Wallet rejection without creation",
+        "Lost broadcast result, reload, wrong-hash rejection and exact-intent recovery",
+        "No duplicate creation, USDC transfer or allowance",
+        "Real detail read of the confirmed Jury child"
+      ],
+      "errors": []
+    },
+    "funding-applications": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "request": "0xBA12646CC07ADBe43F8bD25D83FB628D29C8A762",
+      "actionReceipts": [
+        {
+          "action": "approve",
+          "hash": "0x2f4606942accd681371f256bb30a2877c1011ba851643849a88d8cbf756a1321"
+        },
+        {
+          "action": "fund",
+          "hash": "0x96a66e6178fd1c030888efbfef59a32f2877c5981326eb9bf96a39bbf36c5c8a"
+        },
+        {
+          "action": "apply",
+          "hash": "0x6acd32b0bbdf40b63ca603cf1af0ee2a8e8141f91553b9fe74b4434ea9bc4a12"
+        }
+      ],
+      "checks": [
+        "Nonzero unequal allowance reset before exact approval",
+        "Approval is separate from funding",
+        "Lost approval result, reload, wrong hash and read-only recovery",
+        "Funding rejection then explicit retry",
+        "Actual budget transfer and exhausted exact allowance",
+        "Over-budget proposal rejected before signing",
+        "Two-stage application with lost-result/reload recovery and no duplicate",
+        "No applicant token transfer/allowance or earned fee at submission",
+        "Mobile 390px form, submission and recovery without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "contest": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "fixtureSetup": "The additional Organizer request was funded/applied through owned-node fixture calls; its award and decline were browser actions. Jury creation/funding/application/ballots/award/acceptance used the UI.",
+      "contestReceipts": [
+        {
+          "action": "jury-vote",
+          "hash": "0x38f84481c10595d59ee8e0abaf3b9b3438317d83ca94b57285ecb4fa50e274af"
+        },
+        {
+          "action": "jury-award",
+          "hash": "0xe94cf641c14b8140067bca633062ccf991a257803ac56e00a37edb87250f6509"
+        },
+        {
+          "action": "executor-accept",
+          "hash": "0xacbf0dc915b1937be3767b50c982f0553464d8ba55b38df16f7fbf0cfa5ae91b"
+        },
+        {
+          "action": "organizer-award",
+          "hash": "0x6d2b0de175523e18b9ebbdc00a541d41cb25aee56d844467d0176d9543b6b292"
+        },
+        {
+          "action": "executor-decline",
+          "hash": "0x33a68ec8f13385d51e22359bc4b17073911cd98658dd9229576bb3dba35e7391"
+        }
+      ],
+      "checks": [
+        "Fixed Jury two-of-three, one vote does not award",
+        "Quorum failure stops before wallet",
+        "Lost ballot result/reload/wrong-hash recovery",
+        "Separate quorum execution with actual escrow funding and price savings",
+        "Tampered application blocks executor acceptance",
+        "Lost acceptance result/reload/exact recovery starts first milestone once",
+        "Organizer selection and executor decline create sponsor refund credit",
+        "No executor wallet payment before accepted milestone",
+        "Mobile contest form and recovery without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "delivery": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "deliveryReceipts": [
+        {
+          "action": "declined-refund-collect",
+          "hash": "0xa20fb7fa3a59b9b052a496f5b77c91b595064ec75c87cbf9e0d22ecba44a031a"
+        },
+        {
+          "action": "declined-refund-withdraw",
+          "hash": "0x3a5316af7d77565924cb49c40234c55b6c775c6ba5434410777d5b80205b9133"
+        },
+        {
+          "action": "milestone-proof-first",
+          "hash": "0x959112fa363d052c1ccd2d67db631e53dc3457bd103b3eb29e6473e11c62d5cc"
+        },
+        {
+          "action": "first-correction-vote-1",
+          "hash": "0x8f5ca187f6ae8e82a637abdd35513d983ce8f3cf2a45466bfd96ad5ae5bf2521"
+        },
+        {
+          "action": "first-correction-vote-2",
+          "hash": "0xf050a146936491e29321cff5f433fb3dc6061df24ffffd14ddcd169a1f5cb6b7"
+        },
+        {
+          "action": "first-correction-execute",
+          "hash": "0x54d0cffe43e5920f22bbc8e41934e140bdaa46c09a7b42b758b2c90de9b87b41"
+        },
+        {
+          "action": "milestone-proof-corrected",
+          "hash": "0xea8c5060aad0df85127ace1d135c83712cbd07c7242a8e2183ff26b2590a8de8"
+        },
+        {
+          "action": "corrected-approval-vote-1",
+          "hash": "0xb76ad695d13ea095d28bdf0188dd8afb42a23df90aad48f833b3912955f21c56"
+        },
+        {
+          "action": "corrected-approval-vote-2",
+          "hash": "0xc2c30d7714fa33e2d699b81e72e8ae644c4905a7b972f3ea5508bdb25aa8f126"
+        },
+        {
+          "action": "corrected-approval-execute",
+          "hash": "0x29cd2fdc5b2a2100b244f81dc816d70df066f241f378254a4ae32d2bb6af90f1"
+        },
+        {
+          "action": "first-executor-withdraw",
+          "hash": "0x789e48785222ed6a868fc54cac667c0adff373c4cb894b33325b05c3fdea0071"
+        },
+        {
+          "action": "first-fee-collect",
+          "hash": "0x248b8ae993378a1e36c390721b704c4a2e9474c262c1f526eb905d7316f3de6e"
+        },
+        {
+          "action": "first-fee-forward",
+          "hash": "0x6048704c5c70e55b1fe29397b64b1c22b5d346efcd6f81d3fe5f2aee96f53102"
+        },
+        {
+          "action": "second-milestone-start",
+          "hash": "0xac2fc94d523ea5ef2aa7a829b6dce2ddc2308f9d3160dfbc4a84e2b94e2733f0"
+        },
+        {
+          "action": "milestone-proof-final",
+          "hash": "0x373a268c303c73c89864c1b5a83015c476e92ef308186f6f4c006d355bcdab81"
+        },
+        {
+          "action": "final-approval-vote-1",
+          "hash": "0x2c857da72eb226546d738f1e1ae29e0d9ffbbdb95f8afd479041b28c457468ae"
+        },
+        {
+          "action": "final-approval-vote-2",
+          "hash": "0xfb40e470585a7ceb3ccf80e18b96d58979b22433e21a4170cc48dda20e3721ee"
+        },
+        {
+          "action": "final-approval-execute",
+          "hash": "0x134bde8bd28bea1c4f57b1215ebe79cd63e090c814144f2d68496676a17ab79f"
+        },
+        {
+          "action": "final-executor-withdraw",
+          "hash": "0x4581674ac4763820b5921caa96bc411a639e853f45373b2822a09fa4f9e94204"
+        },
+        {
+          "action": "final-fee-collect",
+          "hash": "0x39c66174180de366a432b17a74ce5c997b033d360cc1386988a11f946edc7506"
+        },
+        {
+          "action": "final-fee-forward",
+          "hash": "0x3b0046dfa7f2f0552e2ad4135e12486c6f4146f26b0d2c96d4a99022fee17258"
+        }
+      ],
+      "checks": [
+        "Declined delivery refund recognized and withdrawn by relayer to fixed organizer",
+        "Real proof broadcast with lost response/reload/read-only recovery",
+        "Two Jury rejections open one correction without earning fees",
+        "Corrected proof increments review ID; obsolete proof is refused before signing",
+        "Full quorum execution vests 388 net and 12 fee for first 400 gross without wallet transfer",
+        "Next stage disabled until executor credit withdrawn",
+        "Actual executor transfer with lost response and exact recovery",
+        "Separate fee collection and actual fixed Treasury forwarding",
+        "Second stage completion: 900 gross, 873 executor and 27 Treasury",
+        "Mobile delivery form without horizontal overflow"
+      ],
+      "errors": []
+    },
+    "organizer-delivery": {
+      "scope": "Owned local chain 31337 with real compiled V4 contracts, mock USDC/V2 source, real Treasury/router, injected EIP-1193 TEST wallet (not real MetaMask). No public deployment or public funds.",
+      "buildMode": "production-webpack",
+      "fixtureSetup": "Additional Organizer creation/funding/application use owned-node calls. Selection, acceptance, proof, Organizer review, withdrawals, earned fees and savings refund use the real browser controls.",
+      "deliveryReceipts": [
+        {
+          "action": "positive-organizer-proof",
+          "hash": "0x2aab3a4ff79a65aa12fb7cec61a6f014e57d276df0659fd5f097af4b27481e20"
+        },
+        {
+          "action": "positive-organizer-review",
+          "hash": "0x04408503ac0110d46b3c3e5e2f7c11722039f3cfff441878520a6be231d88370"
+        },
+        {
+          "action": "positive-organizer-withdraw",
+          "hash": "0x9cef0c693724ae2fdf8f9725a9e35640b88da16001a733542cb395dea00c2e4b"
+        },
+        {
+          "action": "positive-organizer-fee",
+          "hash": "0x53dc096d95f61db9c24668d5b721f3033087a8d538ab0421ad5cd72d103ec803"
+        },
+        {
+          "action": "positive-organizer-forward",
+          "hash": "0x098fa6b302b2750e0ff58335ddff5a822a04b1099ea342ce2125861b70ae159c"
+        },
+        {
+          "action": "positive-organizer-savings",
+          "hash": "0x89c70a1352210c1bb60928777b691ea93a7c6e803077cf5f4aa0a83673c8c7c1"
+        }
+      ],
+      "checks": [
+        "Organizer approves its exact current proof with lost result/reload/exact recovery",
+        "Approval vests credit without automatic transfer",
+        "400 MockUSDC gross =388 executor +12 Treasury; 600 original sponsor savings returned",
+        "Permissionless relayer cannot redirect executor/refund/Treasury funds",
+        "Completed escrow has zero balance and outstanding credits"
+      ],
+      "errors": []
+    }
+  },
+  "unchangedContracts": {
+    "contracts/BERT/V3/README.md": "8eab0bf5a1c97197ad6b4d14c5627a53d573b16d49a0381c4aaeff775865a4ed",
+    "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol": "0752eef1c1ac2a28e430f52ebe188a136d458e03d8d2e363c7c362aad1bd1135",
+    "contracts/BERT/V3/interfaces/ICommunityHubV31.sol": "b0253358a77d2d546192286bc69324d963db0b404b9952ba230162e9f5c4e326",
+    "contracts/BERT/V3/interfaces/ICommunityMembershipModule.sol": "a577637e911cf0397bd6a40ad4932f87e1f0d09eab8c8ad0117c0fe973d00f46",
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshot.sol": "9545b5ad1817cbc22a78b0fcc58fc715ad97d929704a2f33418dd457acd17405",
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshotProvenance.sol": "edbd4edd3161722deb685ea81debf6b632f1b517930e3c12480e56e76be85e89",
+    "contracts/BERT/V3/interfaces/ICommunityMilestoneManager.sol": "413c905b21720368ddd5048ebb85302c7f3d5bf21d0959300b587208f6740d1c",
+    "contracts/BERT/V3/interfaces/ICommunityMilestoneTreasury.sol": "c3f7ab5be06f0c867f7b8f3e69a48ea934cc184493b043f33555ec93f8d252d6",
+    "contracts/BERT/V3/interfaces/ICommunityMilestoneVoting.sol": "d414c7cc35304c2721023dd891ac33e66ac4ae0c5fb6b01037423673d3ad0317",
+    "contracts/BERT/V3/interfaces/ICommunityProposalModule.sol": "416a98848d66a4c74071736a93f58a9b3402926f65da92e9e9d5543c9c83eba5",
+    "contracts/BERT/V3/interfaces/ICommunitySnapshotHubDeployer.sol": "dca930223afcf29324046474ad08a332c3c68800a889a664fe729b768c5915fb",
+    "contracts/BERT/V3/interfaces/ICommunityTrancheGovernance.sol": "337766867001c4d0ff0669abd2986eb90ee97ce0ca3ce885263052b36377fc8a",
+    "contracts/BERT/V3/interfaces/ICommunityVotingModule.sol": "8e8e31116046874675a888fa71af22527c716a9d7d998fec436827b1c06da542",
+    "contracts/BERT/V3/interfaces/ICommunityWinnerSnapshot.sol": "66b1e28483873fe15e116cd23e2261654e4be0fd29491d838faf106a733859ae",
+    "contracts/BERT/V3/modules/CommunityMembershipModule.sol": "9f380725b0202724c269d1c5552ec11b6d65c3a2871a1b06a4ce586852290cdd",
+    "contracts/BERT/V3/modules/CommunityMembershipSnapshotModule.sol": "ca33bfef212883148bc16a21aa074f7b440a1680e84581b79c8cff197f626abe",
+    "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol": "cfb21b1bbc58a252bec417b5fd37ea7b92b302f6f4e73fa89b853397d77e9afb",
+    "contracts/BERT/V3/utils/CommunityOriginErrors.sol": "fe46c2f796936909c494befc7c7d398fa2507083273669e6d6defe5a5c9115b4",
+    "contracts/BERT/V3/utils/CommunitySnapshotErrors.sol": "5ea3aa0168277664bf3ae247ea11fcf119a121708ea70791656f36324e06b022",
+    "contracts/BERT/V4/README.md": "0709dd9d2581064bda9f884c7b31ba6054e6a6e4b7f8e173047d69fdd92a84ce",
+    "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol": "52a7067665cb648b8b0502f01b0d439316566a614c4b14bfc86dc0af6dae8606",
+    "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol": "96fc2c9ae648278094344fcad50ef1c4c5f024c0b70083007b2daf5853474d63",
+    "contracts/BERT/V4/interfaces/ICommunityAdminNonce.sol": "c2700505c353b193de5936069c1155ed75e4f5379f9b195f954c6b1e353a560a",
+    "contracts/BERT/V4/interfaces/IRevenueBeneficiarySource.sol": "62e27902df5ea1a03c101005a54498bbe9794bf90422ebcb8afedb62eabdd204",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityConsent.sol": "dee8e4332a8f13ebe93c49f704ff61b11b05d5a58ad10ee5703b5d6d3adcf22f",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequest.sol": "0d9eebba2123b1a450a5c931711e44eb2ae809bb51349a4bca39909835e16a9a",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequestRegistry.sol": "6233b67de00ad1e44982d29fa5a741271c3e0fb55cf78db6bc9490c9d4553239",
+    "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol": "cb04761a71e921e6294e8991d3c3bc5733a4ad68fe15a01a534f4d4a375d48f6",
+    "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol": "42d41f388d53f7c387c188b60606bb1d5806d05dd86730206846fde8c2bdc7ec",
+    "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol": "096a5c3327b903d0e5719f9529bc17dd657df0e6b3105b4d68615345affa6e7c",
+    "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol": "0034954f250efada23eedac1c7b13c864c85eb46be019fa605714022fad78fda",
+    "contracts/BERT/V4/interfaces/ISponsoredRequest.sol": "ddbca3f49bfe41203158979a8f4bf346ff4613671cee81e049ae9b38972eba09",
+    "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol": "4fe0b9384c28ba764c25cc7539cfa3480fdaa070f0e2d8906a321add4c424d5b",
+    "contracts/BERT/V4/interfaces/ISponsoredRevenueRequestRegistry.sol": "d854867ddcee7f3543975872cf68b467c68f2e578bc3f2890ac9cb272d6abbe7",
+    "contracts/BERT/V4/libraries/V4Types.sol": "f9e9e348dfc68b91bec373b3c0cd6da8f54127e4f9f2d108c2b3a096b35805ec",
+    "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol": "d3879539f865c4b8936a157c1827846257f4135aa69e5650dbc1693966195b6c",
+    "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol": "aa1f9d7284284d2fa090668293a65db70bf41c69bb5304a3b6fedaf812f073f5",
+    "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol": "ea5301bd9db712f9d1e3eb98c28a8c9235de97bab807ad4cf1b7d8fc795a2d2e",
+    "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol": "cb97446c4cb481b49f223f5f3a335e47bed1ba41fbc1d03ea2448d945aa593df",
+    "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol": "4ae1284c917f7bebf979095c780a54cac6947af8e0b1c205014adb3d7a798530",
+    "contracts/BERT/V4/requests/SponsoredRequest.sol": "724d2cf79079c70d89296ad26f5765e915999cf212a49badc5c0c2b3b326dfe0",
+    "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol": "c858ec6542abe50aca007b32c225505659e095a4c0a37130e5b8edb5b1c1580d",
+    "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol": "b956955b5ce3ef09b2c791bc2d4ee73ba1cf1b6c7fc14e9d939ec1c1e35bf69c",
+    "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol": "1e2e2482e4335dc4fa9bd82ac683757dec700dfc10eebf68679b1b9ae1814586",
+    "contracts/BERT/V4/utils/CommunityConsentErrors.sol": "5016dbdcf2e8fae5dffaacd7ab938bc86624b6ef51371fdd5fdea12d2c95f373",
+    "contracts/BERT/V4/utils/CommunityPolicyErrors.sol": "3a7ba1d41397a6ae0e048303b80f0b358d649fe2b2d54df8222fde61ded91f4f",
+    "contracts/BERT/V4/utils/EscrowEnums.sol": "e0311a5e6ab4f2396e72d02e0d6931490668e9af447b99135f68d3f38e3c5265",
+    "contracts/BERT/V4/utils/RequestEnums.sol": "0663be2b0aac0c7e50c92082e7c944c71faf356564111255d9f0441483b3c8f7",
+    "contracts/BERT/V4/utils/RevenueErrors.sol": "23036fb1e23e93e5f6f9ca82c8a684ef698a6232ac65c20e82a8f96374a072f3",
+    "contracts/BERT/V4/utils/V4Errors.sol": "363da1c55823d21173470f9d60653ee4f355cac5f75e588d9928cabaf38eeda3",
+    "contracts/BERT/docs_contracts/Errors.md": "5c2af09382f583154d70de216386218a4d9a99d4792e3817e69a98ab4c9d0c5e",
+    "contracts/BERT/docs_contracts/FundingPoolUpgradeable.md": "de11b7fcfb06a2fb3a303a388c3658311f1b6a3e15d56a5b8a9779311e819d27",
+    "contracts/BERT/docs_contracts/GrantManagerUpgradeable.md": "0fdefa5301017b064ddc70c170932f390810d2bd671988027539bf402351588a",
+    "contracts/BERT/docs_contracts/IdeaRegistryUpgradeable.md": "02f83ef0395a8d606cf1debda3c2ed5bfe7a1b99a461092993abb141a7984e96",
+    "contracts/BERT/docs_contracts/IdeaStatus.md": "b6b29c38f2083affaefbc10ccb8ae0e906978dc5a69d224bcecab4f8f50397d6",
+    "contracts/BERT/docs_contracts/PoPVerifierUpgradeable.md": "dc0995d5037aefcb06ea33c2d150f93d8628b04d4086d29910bece15b7422a5a",
+    "contracts/BERT/docs_contracts/README.md": "077688633b1cc3941a23ffb130dcb9a31718002d31ecfc6b99476d71d9cc425a",
+    "contracts/BERT/docs_contracts/ReputationSystemUpgradeable.md": "47951f9bf3296d82f35be398f2dd334f738b2c3c26656bc65d8b00341b306063",
+    "contracts/BERT/docs_contracts/RolesAwareUpgradeable.md": "c649defadf9731123de77c0f6aab85654463d52281971a927f713f1a44b15cb7",
+    "contracts/BERT/docs_contracts/RolesRegistryUpgradeable.md": "83d4817d90e009b99d1a83d0cc2fd2651f30a0405e338979f3def26be846c9a1",
+    "contracts/BERT/docs_contracts/V2/DAO/FundingPoolUpgradeable.md": "3bbcaf2e3cd3443d4d190312310ac5e2a8e20f62a534e99c4af518a255a0db5a",
+    "contracts/BERT/docs_contracts/V2/DAO/GrantManagerUpgradeable.md": "d0fca13e1721a0782f9eb8144413bac85afd24d657dd2ac34551e76b77cc893a",
+    "contracts/BERT/docs_contracts/V2/DAO/IdeaRegistryUpgradeable.md": "3b26aa0c173813b0bf83c8892181c736b4d9567a09a479662065790c0d36e61b",
+    "contracts/BERT/docs_contracts/V2/DAO/ProtocolRevenueTreasury.md": "13b1adcfba64d237dbc523ff6a3387dc613a957c2b602af0b268d9df84162312",
+    "contracts/BERT/docs_contracts/V2/DAO/VotingSystemUpgradeable.md": "bfab5a17d7a4d627f1f3d28e2bb60ec041fe5127cee0c610223940af66de183e",
+    "contracts/BERT/docs_contracts/V2/extensions/PoPVerifierUpgradeable.md": "05efa48f4f99358e0da061d3d1dfd1a00bc99a8266cfaea0e9de602ffad2b92a",
+    "contracts/BERT/docs_contracts/V2/extensions/ReputationSystemUpgradeable.md": "3b566f776b0096fd75aa51fe5279b35f09acf114e241dcf61f951dc5e177d935",
+    "contracts/BERT/docs_contracts/V2/extensions/Roles/RolesAwareUpgradeable.md": "f94ab69ec65131050bdde22e2aea03da3124ed43c60e2fefd3b16e4927a4ed1a",
+    "contracts/BERT/docs_contracts/V2/extensions/Roles/RolesRegistryUpgradeable.md": "b3a5b5b8045471602eec83379dc4472b5dd4d316f93ad542b9c57a8ab87ac81a",
+    "contracts/BERT/docs_contracts/V2/extensions/VoterProgressionUpgradeable.md": "04b75755c7677c4dcfd21caa3435efb93b083ea3c182de05c7f13d8c7389adfd",
+    "contracts/BERT/docs_contracts/V2/interfaces/ICommunityFactoryRegistry.md": "737608d2df37c27adb28ea0e3dc82fb228521d8a61f4538cfc48146252f0d36e",
+    "contracts/BERT/docs_contracts/V2/interfaces/IFundingPool.md": "b7611b343ce3ece3a25cea77476336297adbe2041e99f2ab6041fe304a2d76d3",
+    "contracts/BERT/docs_contracts/V2/interfaces/IGrantManager.md": "7b61ca4e3f196dc32c7053dfe82a4c161b605971e059f067b97da805d3d24bc7",
+    "contracts/BERT/docs_contracts/V2/interfaces/IHumanVerifier.md": "909a6e0d7510fd29e3f7401d039d195f2cf9c44e8fdcecd324cbf205bf7744a4",
+    "contracts/BERT/docs_contracts/V2/interfaces/IIdeaRegistry.md": "96df65e7b65f12fb1348a1948bc55d795f2f1431eaa6e849c8b5db3be3e24f8f",
+    "contracts/BERT/docs_contracts/V2/interfaces/IProtocolRevenuePool.md": "9ae61f19e84b14bbd68199e894667f1e60a9ed49d5fee42e9d42b9b64281e63e",
+    "contracts/BERT/docs_contracts/V2/interfaces/IProtocolRevenueTreasury.md": "552b5d81e5454b3167abb13e4434b6dca283a478970d2d4a7b14c3ec8fa8c342",
+    "contracts/BERT/docs_contracts/V2/interfaces/IReputationSystem.md": "290fc380e227754dc41dad5f64f5490549a122ba585e98dbae1361791baf1392",
+    "contracts/BERT/docs_contracts/V2/interfaces/IRoles.md": "8c12a8c057488330d340b701b43e75bb5685af0e177608e496abb8b6be2076a7",
+    "contracts/BERT/docs_contracts/V2/interfaces/IVoterProgression.md": "28b30d5cf00d999cbcb3e45f0d7b35b59da3f7f0062488686c69c2bd337885f0",
+    "contracts/BERT/docs_contracts/V2/interfaces/IVotingSystem.md": "f08194e8239d28b709509fd1c416e5519e1ec7aa4e74e3e60568a6c74d1a77a8",
+    "contracts/BERT/docs_contracts/V2/utils/Errors.md": "f913d3567e07eedbe8bdcb26a0e94c116a7a931931aac401372edc9f2b860515",
+    "contracts/BERT/docs_contracts/V2/utils/IdeaStatus.md": "6d2fca1d7ced4c9da6a0b8cba9e839c10946a911f221248f10f11b8e7584e284",
+    "contracts/BERT/docs_contracts/V3/community/CommunityFactory.md": "f0e93423430ea2bd3e2fc172e9354aef6a484f2879b7a67a4142cb21d7e928dd",
+    "contracts/BERT/docs_contracts/V3/community/CommunityHub.md": "a95a5c3871d1f437b790702b3dcc3fadbf881485053dc278642b5ac469f1ebd4",
+    "contracts/BERT/docs_contracts/V3/community/CommunitySnapshotHubDeployer.md": "c2d2899bc9714e42a7a643e91c9e0f715d47701c110a0ea3dbd99f39c9728a22",
+    "contracts/BERT/docs_contracts/V3/community/CommunityTreasury.md": "34ac00406a7bc3bacaa23910268fe01a64677b967f3f6d25aa51d3cd31914042",
+    "contracts/BERT/docs_contracts/V3/community/CommunityTreasuryDeployer.md": "c04171ae8af1fdfd931a5b6c5a95b4667d4a8b3009055a63c5dbf92527d9f6f3",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityFactory.md": "b614c736715b2fde4034c1e02c20b516e9abf8c55dfb16fd432d5c4ce9c99276",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityHub.md": "17927eee066e7495084f3c26d2dce44889a91d06c1c39cc2cb333a0563a32699",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityHubV31.md": "2f4c4d3d4761adae94857f377cadc61d9a7b88e901311a28cd9010a770b37f26",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMembershipModule.md": "7c5dd18ca4ce306b4f60fdb2e12fc3068eef45bd766628cceac51f4c3dccb569",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMembershipSnapshot.md": "57b3ce6226ceb551f702e1a0bbc9cac44c9d0a69829f2dbf138e7a2babf49536",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMembershipSnapshotProvenance.md": "19343962a7ee8664b3516f39f7c7f64fdaa11389aaf637e973b79dbb8b5d7346",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMilestoneManager.md": "ec32be8d10495423ce5c6880cc8101e4594800eed84a159fbf2bf5fe8927259b",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMilestoneTreasury.md": "e4c8f63b2db9ee1b441b2187a2726a744e9145c51d8cec01740ceed15fe601c7",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMilestoneVoting.md": "88fe0c522302389f2e50ccc4d11e4cf50716d0b221386b3fdd2336af7e1f924b",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityProposalModule.md": "d033f3deb91afca9202bd793dd74a36d04acb54460a5e46da3af11af85f41e75",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunitySnapshotHubDeployer.md": "a5f7b5b12e678033023d2726791c865adbcf51767f7abec5ebec79faa426e9dd",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityTrancheGovernance.md": "3c2bf438e1cdc3e49760d2ed0bff18246599fa3ecb21d907e992a02f7c7dca4f",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityTreasury.md": "9faf8c8d8bc5a113758db06e3bd73031ad76acdc95d7a936cc6b5131fb4be6c6",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityTreasuryDeployer.md": "62b2ca4f8b711ecfcc71282273678fd422ae9f87b04ea7a779cede2394f28025",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityVotingModule.md": "b4f19c485c25014cd87217e0bf9ecf46a0a268dd61a3ae7b98bc93de5420dd46",
+    "contracts/BERT/docs_contracts/V3/interfaces/ICommunityWinnerSnapshot.md": "9f4fb09a3fb4e58650b01a1669d1c3d0a18c3be77ec4512f513e263eebbc9ac5",
+    "contracts/BERT/docs_contracts/V3/interfaces/IGlobalBertReserve.md": "9edd5585f82f5ec38e660ea2d00dbdaf6b028747c9f9deea26d24750219b0477",
+    "contracts/BERT/docs_contracts/V3/libraries/CommunityAdminActions.md": "7509a797b44172d92ee658784eea2b288add7e11cd0b84f13e7a30b812013198",
+    "contracts/BERT/docs_contracts/V3/libraries/CommunityTypes.md": "83d9145ab89b7d3ce3939f7a714412da3bb1184f2d3760b239b4f6171caa1a2f",
+    "contracts/BERT/docs_contracts/V3/modules/CommunityMembershipModule.md": "0fd9e0774f9cff11a5dc6d9c3dbf62a10ebe341bcdbfc13da99439af208b58b7",
+    "contracts/BERT/docs_contracts/V3/modules/CommunityMembershipSnapshotModule.md": "40c1acce4858e93902f6f9c73b92a2a6af9df6cbf8a721478577c4c767192f7c",
+    "contracts/BERT/docs_contracts/V3/modules/CommunityMilestoneManager.md": "c74a5e1aa4ed513a16ae7e6f6fe19d04e10e0b4cf488861367ed111f4c37eb7c",
+    "contracts/BERT/docs_contracts/V3/modules/CommunityProposalModule.md": "73902d878987e659ba42f77d664f95fccc6b3dcd9bc01de4395b3afd5b665427",
+    "contracts/BERT/docs_contracts/V3/modules/CommunityVotingModule.md": "4aebe2b3c41d11ca6148c7552bee69932725d3f52525f6eff71bed13dc21e383",
+    "contracts/BERT/docs_contracts/V3/modules/CommunityWinnerSnapshot.md": "463d84ed51d71a5768d6326df128a255ec9513b0bf164dd39d67f488c57760de",
+    "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityMembershipModuleDeployer.md": "22ca4a99e418c3075edfbf778b9a867c0604d5a5f697c4b82a4a6e9a21c99359",
+    "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.md": "1bbbdd4451e8177437038128311533559548bc04de6d8352d4378776f965c76e",
+    "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityMilestoneModuleDeployer.md": "b57bc49447f8eb48f8097fcb51a0b09109d74b1113dd27086bf20622553fabc7",
+    "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityProposalModuleDeployer.md": "22d93757d4c8924e616685c2b5b2fe7c6669eb31d43f315e0f22fdb94b9d37ad",
+    "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityVotingModuleDeployer.md": "adace29f415d4eb3bb96899e115496775bc5dbb7b754f009241455b57f357106",
+    "contracts/BERT/docs_contracts/V3/utils/CommunityErrors.md": "95b470e2153819373ac3ef47c464a6469b26a168a8052783850afbf8a233ed08",
+    "contracts/BERT/docs_contracts/V3/utils/CommunityOriginErrors.md": "53f3c969fdb8225b87091188f8b3682819db782f6e4c88a6a6f2dbcb8c545b96",
+    "contracts/BERT/docs_contracts/V3/utils/CommunitySnapshotErrors.md": "4dd0cc50b24ffb6a21776ec0f8e62f3bc963b1aa67475a413f8a893fbfb3ae67",
+    "contracts/BERT/docs_contracts/V4/escrow/SponsoredMilestoneEscrow.md": "d20950636ab0235e298615c19ff74225e4a63065717bf4db64bec5b90212753a",
+    "contracts/BERT/docs_contracts/V4/escrow/deployers/SponsoredEscrowDeployer.md": "3eda49776908386491f41e69b17f8b033284cae0eb1a0f51404c47bfdd5cb474",
+    "contracts/BERT/docs_contracts/V4/interfaces/ICommunityAdminNonce.md": "767078ef5e56d2ebf1a4c744afe335d1c2b9ed7211c23ace22a3c45ae3fc95f1",
+    "contracts/BERT/docs_contracts/V4/interfaces/IRevenueBeneficiarySource.md": "e2d1fd1b7d1c7a5e591ebdae82c61595aebaa0f07ea1a3596bdce5e3c2a0908b",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredCommunityConsent.md": "e4bbeb10ca763fbfd6ed19f41b8f1c805cac8d90dc678cefb039a83f1e331aba",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredCommunityRequest.md": "cba5abeeea353f5ec18c1655b7a636524b628e57346b3219d08e09d7962071fc",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredCommunityRequestRegistry.md": "39801fb6eed8419bd35fdb9ee67121b6913ba2261a1e48045244be548a7e73fa",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredFeeRouter.md": "65ec03650e0039bae74cd62bb05d63436e49743cd77211cddaa1f6ddf3b019f6",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredJuryPolicy.md": "f120f7de992365d0c156954df1f0d5a26641f3148f81dc3cf85d56839c7cf8a5",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredMilestoneEscrow.md": "77742b2c86ff2b42266e1cd04a9aaf52d9372321d211d3a25e0aee3045aa5f7b",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredOrderDeployer.md": "c5e1631565b80868cde89647d35a6c6cb379dd2896b09e2ce024b72ec5928406",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredRequest.md": "1c42edee7f194b73f266475dad1a78d5b065ca583de90d4889cd7c6514c3617e",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredRequestRegistry.md": "607c714e05b6615cca2a673a97b6071428c1ee9e6aaaffdf4fa00d7ae35b8c62",
+    "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredRevenueRequestRegistry.md": "26c0a15fb4e91c3dcdac523f2ffe340bce13b34dc19f8b1bcee63927eec5f9d7",
+    "contracts/BERT/docs_contracts/V4/libraries/V4Types.md": "1b5b5238c25ca06621b3563e88d694f7ad634beadfa22d791693db7836dbd95f",
+    "contracts/BERT/docs_contracts/V4/policies/SponsoredCommunityConsent.md": "1c18b6a8b506dfb7702b93ae358261f57002b8fb93bd76917ab4d24b994c182a",
+    "contracts/BERT/docs_contracts/V4/policies/SponsoredJuryPolicy.md": "2f96b41ee564947438744222ed932125c2dd056be8c50d126de126061f5d8a80",
+    "contracts/BERT/docs_contracts/V4/policies/deployers/SponsoredJuryDeployer.md": "619537dea7aa86ecb5497281bc60063c260fde5a6ab425e6d97833f8157223b3",
+    "contracts/BERT/docs_contracts/V4/requests/SponsoredCommunityRequest.md": "c8926d9411e7d2487522e33be2e0a9aba5eb9885eaaf8778742199f88907a81d",
+    "contracts/BERT/docs_contracts/V4/requests/SponsoredCommunityRequestRegistry.md": "04e62b69bacc078590372a4b55ec602844cc529bc3d5f0220ac9c2d6c095db2b",
+    "contracts/BERT/docs_contracts/V4/requests/SponsoredRequest.md": "14a07d26d29ef2d4b66d4e95bf211464836dca2ade7e23df9358125590172f33",
+    "contracts/BERT/docs_contracts/V4/requests/SponsoredRequestRegistry.md": "ea495e7687d6dcbeda49ff41e67e797e8b2e79d669fc234fdcf18b3b77ae7e38",
+    "contracts/BERT/docs_contracts/V4/requests/SponsoredRevenueRequestRegistry.md": "f755ba94aaa333187951f291212e4bc5e85807410eb32ab33531e89583a97c92",
+    "contracts/BERT/docs_contracts/V4/revenue/SponsoredFeeRouter.md": "0adc0104cbf847cd08f1106842adec49f8f723a234780d557fabbba2dd4887bd",
+    "contracts/BERT/docs_contracts/V4/utils/CommunityConsentErrors.md": "92f151809e9b882e6b21304774fa82bd69aaacc7e3ede2ab4a42e70e1b1596e3",
+    "contracts/BERT/docs_contracts/V4/utils/CommunityPolicyErrors.md": "7e2ec06a642b83bdb7efa707a6a976627a5fba44fb1df8ed97f68e1fad0e2374",
+    "contracts/BERT/docs_contracts/V4/utils/EscrowEnums.md": "965092e72672471b8ba63214ef16eea3f1ceb731832bffff564dd3a737fe2189",
+    "contracts/BERT/docs_contracts/V4/utils/RequestEnums.md": "cf1e55403cba814a3e09769f18c7eff3c27398b00fe077670efeff3a3b1465d3",
+    "contracts/BERT/docs_contracts/V4/utils/RevenueErrors.md": "2c79107ccbccabaeafe1cb43169cb8128ba4d425c5195144c6cf70a1a6603447",
+    "contracts/BERT/docs_contracts/V4/utils/V4Errors.md": "41bcf153e6cf8681d90ae49d02c21e9696ca0c6af6882edda335197b33d3ac1b",
+    "contracts/BERT/docs_contracts/VoterProgressionUpgradeable.md": "d6215dc86e24ee992e2851696123fbaece17d249b62e672b25356e283ab0e944",
+    "contracts/BERT/docs_contracts/VotingSystemUpgradeable.md": "390d6a0de5d6d4ab313bcecf2166edff0d3051e1a0950929324c3bf484a78232",
+    "contracts/BERT/docs_contracts/manifest.json": "f9bf5acfccf27850d231758ff0f0888652b4ed5800a23da4a8c6d01278763e37",
+    "contracts/BERT/interfaces/IProtocolRevenuePool.sol": "32057c269344da2bd71bcd294cd56327715f023bd3097724aa1af6111288046f",
+    "contracts/BERT/interfaces/IProtocolRevenueTreasury.sol": "5ef0099c79e2bc0942ebff323014641571aba5e90d4519e99e2cbe72c8bf15a0",
+    "contracts/Mocks/MockSnapshotLifecycleHub.sol": "6b27a2bd6ea833e5191c60075d24a775be824183f6fe3528752556cf2095cd8d",
+    "contracts/Mocks/MockV4BeneficiarySource.sol": "59136e7eb50651b318aced51cbbc6d0cd953b8156cbfe24b4a0c0125ea174504",
+    "contracts/Mocks/MockV4DecisionAuthority.sol": "913644255f0b0d00cbe53c2fab8ab383d9a28ac05b0beec2ee453951a71ca55b",
+    "contracts/Mocks/MockV4RevenuePool.sol": "2b73874508999908e311a3f98cd34640286b2808bf39055cedb319d73a2253a5",
+    "contracts/Mocks/MockV4TransferToken.sol": "c14af69dfeec0f3786b95f165e36a95026862045469096af0072b3b1e5604358"
+  },
+  "inputs": {
+    "front": {
+      "sha256": "444dd6c79d3c1ccbf06786fb8f8ff53f47c8e42d102d66c937c0da1707892f36",
+      "modifiedAt": "2026-12-10T21:39:45.590Z"
+    },
+    "console": {
+      "sha256": "abb6272e6bd3dbbe64a4cb39ba96df202f2b02c401dae9e25f617cbc74ad6c78",
+      "modifiedAt": "2026-12-10T21:34:47.727Z"
+    },
+    "transport": {
+      "sha256": "133072659b718d06fd791146c75082e03536db0ce3b4f291662df57ab6bfb811",
+      "modifiedAt": "2026-12-10T21:35:31.485Z"
+    },
+    "guards": {
+      "sha256": "fd2d413462e164f19f839be01e0e05d0638ad50e03e5d708a0061f035b1f58a5",
+      "modifiedAt": "2026-12-10T21:35:32.944Z"
+    },
+    "generator": {
+      "sha256": "03e04180b40511c2021f924aacd98cccf782275a6b9b6d25b91ebc847951d1ca",
+      "modifiedAt": "2026-12-10T21:35:33.754Z"
+    },
+    "graph-tests": {
+      "sha256": "b68b3ea80202cce56106b9d7d0750fd9d30c43fbdc8c67f95211041f58f64bf2",
+      "modifiedAt": "2026-12-10T21:29:21.332Z"
+    },
+    "core": {
+      "sha256": "ef55c3f4eed7d7969e0d2d2a4ada10d781edef40ae15466a56bd85a804937c78",
+      "modifiedAt": "2026-12-10T21:36:41.531Z"
+    },
+    "core-ci": {
+      "sha256": "65fef3e3b779f4b9cb2b87ac97bf9a4a116ebbb1bb8933ccd156574a84bae93c",
+      "modifiedAt": "2026-12-10T21:34:56.895Z"
+    },
+    "console-build": {
+      "sha256": "ccfe9e623f3d5777fd55774bd7872f9c4b22d54046a27e86bb6cf58c7a7b9612",
+      "modifiedAt": "2026-12-10T21:31:08.342Z"
+    },
+    "graph-codegen": {
+      "sha256": "e152bf9d8543736a79b0d74fc89da569980829468dcd38c503d4bb4d979970b7",
+      "modifiedAt": "2026-12-10T21:34:04.987Z"
+    },
+    "graph-build": {
+      "sha256": "1bdb50eebeb2591f3f0dd278d63ceba61f02eca874111a7a81fce261bfa82b85",
+      "modifiedAt": "2026-12-10T21:34:36.175Z"
+    },
+    "front-lint": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modifiedAt": "2026-12-10T21:38:43.556Z"
+    },
+    "console-lint": {
+      "sha256": "cb307fcca345861e18121c2eb968dd4296f062a8036fec90862c0b575c5b83d8",
+      "modifiedAt": "2026-12-10T21:34:47.519Z"
+    },
+    "audit-core": {
+      "sha256": "95c27e823a6187273f69c521d7d18eb585fe7c0429fc9a1c8b83220f28175d5e",
+      "modifiedAt": "2026-12-10T21:34:03.411Z"
+    },
+    "core/package.json": {
+      "sha256": "90732a9b02f1d48d828332c9534d160928c27255c26073301a0faba7d01795a8",
+      "modifiedAt": "2026-12-10T21:31:47.307Z"
+    },
+    "core/package-lock.json": {
+      "sha256": "63a36213281daa09659703161e5975d0c317d961359e235066ce51dbec17848f",
+      "modifiedAt": "2026-12-10T21:33:20.497Z"
+    },
+    "audit-front": {
+      "sha256": "a2364d7631330693087aaba5bb856381fa009ce7d143662cfd1e8c89b5e020ab",
+      "modifiedAt": "2026-12-10T21:31:54.855Z"
+    },
+    "front/package.json": {
+      "sha256": "9249250f64054b235c2859000e71e9af6c3a5e2bf6f5dbed32ea854727af018a",
+      "modifiedAt": "2026-12-10T21:27:16.476Z"
+    },
+    "front/package-lock.json": {
+      "sha256": "49ff5b8c07fbdb361598f6fd6dc64670e6fb88f7bad734fe2b15555ccefea9cc",
+      "modifiedAt": "2026-12-10T21:29:50.400Z"
+    },
+    "audit-console": {
+      "sha256": "e2508d4784cacf049067c6f4fe5d7a0624df561259cdd4e2331aae582ea4f651",
+      "modifiedAt": "2026-12-10T21:30:26.525Z"
+    },
+    "console/package.json": {
+      "sha256": "2c94616274cfd2733000ad532d77d37146d9c7cdfb87f4ed489d67111206fc36",
+      "modifiedAt": "2026-12-10T21:27:16.477Z"
+    },
+    "console/package-lock.json": {
+      "sha256": "f19f9de3f8ef5c4a26c1f07831d6c0347d486ec104b759c741208a37c44691ed",
+      "modifiedAt": "2026-12-10T21:28:23.233Z"
+    },
+    "audit-graph": {
+      "sha256": "14785e68f6e8a7fb8858e224032526c62572ffc224311096159a174d4b8e7961",
+      "modifiedAt": "2026-12-10T21:29:29.358Z"
+    },
+    "graph/package.json": {
+      "sha256": "f593455abca1ae6e8a920eac9c5b5ebdc19d2cfa7f7ef19b6606e7fbf5d013de",
+      "modifiedAt": "2026-12-10T21:27:16.478Z"
+    },
+    "graph/package-lock.json": {
+      "sha256": "83d5445d2bc2b70365e0fac7227cdcb789b77a6502a6fe09adb9b0611fc7c92a",
+      "modifiedAt": "2026-12-10T21:28:15.089Z"
+    },
+    "browser-creation": {
+      "sha256": "438f9a02259dd2fbc6e7d8ad436a244646c3c53abf7b2d667979a5da9bbeb6c1",
+      "modifiedAt": "2026-12-10T21:32:20.602Z"
+    },
+    "browser-funding-applications": {
+      "sha256": "72866461f5f763ebc524060c8ef314fe819273c2bdbfe5293e47af532f9f81e9",
+      "modifiedAt": "2026-12-10T21:32:29.570Z"
+    },
+    "browser-contest": {
+      "sha256": "227b29dcecf03bc167a521d4e35f1d09204a364d9281af4ea31544f91c00112f",
+      "modifiedAt": "2026-12-10T21:32:49.866Z"
+    },
+    "browser-delivery": {
+      "sha256": "3e829f4a06aeb0cf68588d84708781391a188f3e23f3e67e10f522a534af88e9",
+      "modifiedAt": "2026-12-10T21:33:57.143Z"
+    },
+    "browser-organizer-delivery": {
+      "sha256": "b0fc69dbe98577c34114a4fc9a3cb97e8ea5e7454bdaf798ec384fea136de7e6",
+      "modifiedAt": "2026-12-10T21:34:17.566Z"
+    }
+  },
+  "publicManifestInstalled": false,
+  "publicTransactionsSent": false,
+  "gitPublicationPerformed": false,
+  "limits": [
+    "Local injected TEST wallet and mock token; not native Arc/MetaMask acceptance.",
+    "Coverage/Slither/full Community/live Graph replay were not repeated after this dependency patch; earlier same-day evidence is historical.",
+    "Core/frontend/Graph High and Console Moderate findings remain open, not suppressed or accepted automatically.",
+    "Benign spawn checks on macOS do not certify Windows exploit resistance."
+  ]
+}

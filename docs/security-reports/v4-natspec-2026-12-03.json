@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "status": "local-natspec-pass-complete-final-acceptance-and-conflict-policy-pending",
+  "scope": {
+    "solidityFiles": 37,
+    "v4Files": 29,
+    "newV3SnapshotAndOriginFiles": 8,
+    "declarations": 527,
+    "ContractDefinition": 30,
+    "FunctionDefinition": 221,
+    "VariableDeclarationIncludingStructMembers": 176,
+    "EventDefinition": 45,
+    "ErrorDefinition": 45,
+    "StructDefinition": 5,
+    "EnumDefinition": 5,
+    "legacyV2V3FullRewriteClaimed": false
+  },
+  "documentation": {
+    "canonicalInterfaces": true,
+    "implementationInheritdocResolved": true,
+    "namedParametersAndReturnsCovered": true,
+    "helperDevAndPublicNoticeCovered": true,
+    "structFieldSourceCommentsChecked": true,
+    "enumValueMeaningComments": true,
+    "coverageChecker": "scripts/security/v4-documentation.mjs",
+    "checkerTests": { "command": "node --test scripts/security/v4-documentation.test.mjs", "passed": 8, "failed": 0 },
+    "limits": "Structural tag coverage is not automatic verification of prose meaning or business logic; comments were reviewed against implementation"
+  },
+  "programEquivalence": {
+    "beforeSnapshot": "docs/security-reports/v4-documentation-code-baseline-2026-12-03.json",
+    "nonCommentSolidityTokensEqual": true,
+    "allCompiledAbisEqual": true,
+    "comparisonCommand": "node scripts/security/v4-documentation.mjs",
+    "scope": "All 37 scoped source files and their compiled contract/interface/library ABIs",
+    "metadataCaveat": "Source metadata and embedded helper bytecode hashes change; use one fresh mutually consistent clean artifact set. This is not a claim of byte-for-byte identical runtime or absence of pre-existing bugs"
+  },
+  "coreTests": {
+    "command": "npx hardhat test mocha",
+    "passed": 429,
+    "failed": 0,
+    "log": "/tmp/bert-v4-natspec-core.log",
+    "logSha256": "076c26d4a30523c027bf8dd2bf8d86b05bc6167513e863c810c8d4c7afd210b1",
+    "kernelAndJuryHistoricalAbiChecks": "passed unchanged"
+  },
+  "slither": {
+    "version": "0.11.6",
+    "freshCommand": "SLITHER_BIN=/Users/daniilvolkova/.local/bin/slither npm run security:slither",
+    "report": "/var/folders/xq/30h4jqv52kn_4l240v64nz1c0000gn/T/bert-slither-high-QvxLfZ/slither.json",
+    "reportSha256": "284e135afa0a10b06bd933d2b0d647a7491e901e0e01abe563c81c5004237cba",
+    "previousReportSha256": "ea46a9348087730a647a3ffa6cdc1309caea2a4a951a5778dca2b0b397350bd5",
+    "total": 263,
+    "High": 33,
+    "Medium": 23,
+    "Low": 96,
+    "Informational": 111,
+    "Critical": 0,
+    "allNormalizedFindingsEqual": true,
+    "normalization": "Remove only .sol#start[-end] line-coordinate suffixes from descriptions; compare full detector/severity/confidence/description multisets",
+    "highIdentityRelocations": 21,
+    "highIdentitiesUnchanged": 12,
+    "semanticFindingsAddedOrRemoved": 0,
+    "initialGateBlockedChangedPinsAndLineLocations": true,
+    "manualReviewAmendment": "Preserve all 17 prior group assessments after token/ABI and all-finding equivalence; no automatic baseline refresh",
+    "changedExistingPins": 36,
+    "addedPins": 3,
+    "currentPins": 136,
+    "postReviewGate": "Passed --report against the same freshly generated report and current sources; this comparison does not rerun scanner",
+    "gateUnitTests": { "passed": 11, "failed": 0 },
+    "detectorSuppressionAdded": false,
+    "otherSeverityClearanceClaimed": false
+  },
+  "limits": [
+    "Ultimate Treasury payees are still not automatically excluded from Jury/Member voting; explicit rule decision pending",
+    "Final cross-layer contract/security/native acceptance is not completed by a documentation pass",
+    "No public deployment, real token movement, browser/client/indexer/Console acceptance or independent audit",
+    "Existing public V2/V3 and V2.4 fee configuration are unchanged"
+  ],
+  "publicWrites": false,
+  "gitCommitPushPrOrRelease": false
+}

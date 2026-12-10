@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "status": "scoped-high-review-with-explicit-trust-assumptions-not-independent-audit",
+  "slitherVersion": "0.11.6",
+  "scope": "High/Critical gate only. No detector exclusions by category; all raw results remain visible. Medium/Low/Informational are not cleared.",
+  "reviewReport": "docs/SLITHER-HIGH-REVIEW-2026-12-02.md",
+  "inputReportSha256": "affce96a1980c6d9420d3aa5a8b0ad6739381a5132717c057fec68567bb0cf11",
+  "amendments": [
+    {
+      "date": "2026-12-05",
+      "reason": "Manual release-configuration review after the owner's explicit new-Factory ProxyAdmin decision: add expected deployer, new ProxyAdmin owner and existing verifier/Pool/legacy Factory addresses, and require modifyExistingContracts=false. Fixed 300-bps V4 economics, 100-percent Treasury share, sole payee and null not-deployed V4 roots remain unchanged. Configuration is not send authorization.",
+      "evidence": "docs/V4-CONTROLLED-ROLLOUT.md",
+      "changedPinnedFiles": ["release-config/arc-testnet-v4.candidate.json"],
+      "previousSha256": "f00473c2f53dc2aaedf4b02e960a7260dc4e198cfd416561e1d935d7c67a2014",
+      "replacementSha256": "b40228182bf3b1b72b79b32838b7473c7915a62334bfd5d44e9d83f6df1d7d31",
+      "limits": "No Solidity source or detector fingerprint/severity/suppression changed. Fresh 5 December Slither reports all 33 reviewed High; the source gate initially stopped on this deliberate config drift and is rechecked against that same scan after this explicit amendment."
+    },
+    {
+      "date": "2026-12-05",
+      "reason": "Manual review of one test-infrastructure change only: test/deployment-artifacts.ts now cleans its isolated size-artifact/cache directories before compiling, so strict rollout provenance does not accept stale compiler inputs. Active coverage artifacts are not cleaned by this helper. No Solidity source, detector fingerprint, severity, suppression or financial assumption changed.",
+      "evidence": "docs/V4-CONTROLLED-ROLLOUT.md",
+      "changedPinnedFiles": ["test/deployment-artifacts.ts"],
+      "previousSha256": "09f9722bc7879b736879759b1d5e842947797728c322116995da4ede087d0893",
+      "replacementSha256": "eb4e1be4c2fe97e7af6e19347737783ebea77db8d1e10d2ce7de9171ec746072",
+      "limits": "Historical 3 December acceptance JSON remains unchanged. This pin amendment alone does not claim a fresh Slither run or an independent audit."
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "Final local contract acceptance: owner-added NOTICE/license comments preserved. Solidity token/ABI equivalence against the reviewed coverage snapshot is checked separately. Two test suites add twelve full-budget conservation cases; no Solidity business logic changed in this pass.",
+      "evidence": "docs/security-reports/v4-contract-acceptance-2026-12-03.json",
+      "inputReportSha256": "4f103fa1fd6e1636ec7417c2b331b692b89e7435d988ab5f8fc73c8294b31010",
+      "previousReportSha256": "46576ea6906dfeed52a9a533ff4e9afe73b55bda0272258a6733818108ce13bb",
+      "highReview": "All269 detector/severity/confidence/descriptions identical after removing only Solidity line coordinates. 21 High IDs relocated; existing17 group assessments and explicit trust assumptions retained. No added or suppressed findings.",
+      "changedPinnedFiles": [
+        "contracts/BERT/V4/interfaces/IRevenueBeneficiarySource.sol",
+        "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol",
+        "contracts/BERT/V3/interfaces/ICommunityHubV31.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMembershipModule.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshot.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshotProvenance.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMilestoneManager.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMilestoneTreasury.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMilestoneVoting.sol",
+        "contracts/BERT/V3/interfaces/ICommunityProposalModule.sol",
+        "contracts/BERT/V3/interfaces/ICommunitySnapshotHubDeployer.sol",
+        "contracts/BERT/V3/interfaces/ICommunityTrancheGovernance.sol",
+        "contracts/BERT/V3/interfaces/ICommunityVotingModule.sol",
+        "contracts/BERT/V3/interfaces/ICommunityWinnerSnapshot.sol",
+        "contracts/BERT/V3/modules/CommunityMembershipSnapshotModule.sol",
+        "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol",
+        "contracts/BERT/V3/utils/CommunityOriginErrors.sol",
+        "contracts/BERT/V3/utils/CommunitySnapshotErrors.sol",
+        "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol",
+        "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol",
+        "contracts/BERT/V4/interfaces/ICommunityAdminNonce.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredCommunityConsent.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredCommunityRequest.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredCommunityRequestRegistry.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRequest.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRevenueRequestRegistry.sol",
+        "contracts/BERT/V4/libraries/V4Types.sol",
+        "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol",
+        "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol",
+        "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol",
+        "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol",
+        "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredRequest.sol",
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol",
+        "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol",
+        "contracts/BERT/V4/utils/CommunityConsentErrors.sol",
+        "contracts/BERT/V4/utils/CommunityPolicyErrors.sol",
+        "contracts/BERT/V4/utils/EscrowEnums.sol",
+        "contracts/BERT/V4/utils/RequestEnums.sol",
+        "contracts/BERT/V4/utils/RevenueErrors.sol",
+        "contracts/BERT/V4/utils/V4Errors.sol",
+        "contracts/BERT/interfaces/IProtocolRevenuePool.sol",
+        "contracts/BERT/interfaces/IProtocolRevenueTreasury.sol",
+        "test/V4/CommunityRequest.fully.ts",
+        "test/V4/SponsoredRevenue.fully.ts"
+      ],
+      "limits": "Local bounded acceptance only, not public/native/browser acceptance, independent audit, mainnet readiness or non-High clearance."
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "Coverage compatibility and deployability remain separate mandatory checks. Hub creation bytes now use one or two STOP-prefixed containers with explicit max24575 payloads; exact reconstruction and full initcode cap preserved. Size tests compile uninstrumented artifacts in isolated paths and strip inherited Hardhat coverage globals. No tests/files skipped or provenance guard weakened.",
+      "evidence": "docs/security-reports/v4-coverage-2026-12-03.json",
+      "inputReportSha256": "46576ea6906dfeed52a9a533ff4e9afe73b55bda0272258a6733818108ce13bb",
+      "previousReportSha256": "6995708f857c36de1aa05ee55d240564440259ab1a979bc4acb984b23fdc11e9",
+      "highReview": "All33 High IDs/fingerprints unchanged,17 prior groups retained. No added High/Medium/Low. Changed deployHub assembly Info plus new bounded mcopy-helper Info (net+1 Informational). Fixed compiler bytecode/offsets, fresh allocation, each container bounded at24576 total, no caller-selected code/delegatecall; exact reconstruction tested in instrumented/uninstrumented builds.",
+      "addedPinnedFiles": [
+        ".gitignore",
+        "docs/security-reports/v4-coverage-code-baseline-2026-12-03.json",
+        "hardhat.deployment-size.config.ts",
+        "test/V3/CommunityOriginCode.fully.ts",
+        "test/deployment-artifacts.ts"
+      ],
+      "changedPinnedFiles": [
+        "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol",
+        "test/V4/CommunityRequest.fully.ts",
+        "test/V4/SponsoredRequest.fully.ts",
+        "test/V4/SponsoredRevenue.fully.ts"
+      ],
+      "limits": "Coverage tests are not deployment-bytecode/gas evidence; ordinary EVM-limited tests and actual deployment-size assertions remain mandatory. No independent audit, mainnet readiness or public rollout claim."
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "Owner-approved ultimate Treasury beneficiary conflict rule: bounded immutable complete payee/share snapshot; reject conflicted Jury rosters; exclude payees from Community ballots and historical denominator with deduplication and consent commitment. Intentional reviewed V4 logic/API transition, not documentation-only equivalence.",
+      "evidence": "docs/security-reports/v4-reviewer-conflicts-2026-12-03.json",
+      "inputReportSha256": "6995708f857c36de1aa05ee55d240564440259ab1a979bc4acb984b23fdc11e9",
+      "previousReportSha256": "284e135afa0a10b06bd933d2b0d647a7491e901e0e01abe563c81c5004237cba",
+      "highReview": "All 33 High detector/severity/confidence/descriptions match after removing Solidity line coordinates only; 9 relocated IDs and 24 unchanged. Financial transfer functions and 17 group assessments retained after source review. No new High or Medium.",
+      "newNonHighReview": "Four Low calls-loop results: fixed registry/router/Treasury readonly calls, complete roster bounded at 16 before iteration, malformed rosters fail closed. One Informational costly-loop for deduplicated historical exclusion counting. Trusted exact immutable Treasury/root identities remain assumptions; results stay visible.",
+      "addedPinnedFiles": [
+        "contracts/BERT/V4/interfaces/IRevenueBeneficiarySource.sol",
+        "contracts/Mocks/MockV4BeneficiarySource.sol",
+        "docs/security-reports/v4-reviewer-conflicts-code-baseline-2026-12-03.json",
+        "test/V4/RevenueConflicts.fully.ts"
+      ],
+      "changedPinnedFiles": [
+        "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol",
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol",
+        "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol",
+        "contracts/BERT/V4/utils/RevenueErrors.sol",
+        "scripts/security/v4-documentation.mjs",
+        "scripts/security/v4-documentation.test.mjs",
+        "test/V4/CommunityRequest.fully.ts",
+        "test/V4/revenue-fixture.ts"
+      ],
+      "limits": "Final contract acceptance remains open. Address-level conflicts do not discover related wallets or contract beneficiaries. Organizer mode remains sponsor trust. No public deploy, independent audit or other-severity all-clear."
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "NatSpec/commentary-only pass across 37 scoped Solidity files. Before/after Solidity token streams and all compiled ABIs are identical. All 263 findings match detector/severity/confidence/description after removing Solidity line-coordinate suffixes only; 21 High identities relocated, 12 unchanged. Existing group assessments retained; no new semantic finding accepted.",
+      "evidence": "docs/security-reports/v4-natspec-2026-12-03.json",
+      "inputReportSha256": "284e135afa0a10b06bd933d2b0d647a7491e901e0e01abe563c81c5004237cba",
+      "previousReportSha256": "ea46a9348087730a647a3ffa6cdc1309caea2a4a951a5778dca2b0b397350bd5",
+      "addedPinnedFiles": 3,
+      "changedPinnedFiles": [
+        "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshot.sol",
+        "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshotProvenance.sol",
+        "contracts/BERT/V3/interfaces/ICommunitySnapshotHubDeployer.sol",
+        "contracts/BERT/V3/modules/CommunityMembershipSnapshotModule.sol",
+        "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol",
+        "contracts/BERT/V3/utils/CommunityOriginErrors.sol",
+        "contracts/BERT/V3/utils/CommunitySnapshotErrors.sol",
+        "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol",
+        "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol",
+        "contracts/BERT/V4/interfaces/ICommunityAdminNonce.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredCommunityConsent.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredCommunityRequest.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredCommunityRequestRegistry.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRequest.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRevenueRequestRegistry.sol",
+        "contracts/BERT/V4/libraries/V4Types.sol",
+        "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol",
+        "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol",
+        "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol",
+        "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol",
+        "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredRequest.sol",
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol",
+        "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol",
+        "contracts/BERT/V4/utils/CommunityConsentErrors.sol",
+        "contracts/BERT/V4/utils/CommunityPolicyErrors.sol",
+        "contracts/BERT/V4/utils/EscrowEnums.sol",
+        "contracts/BERT/V4/utils/RequestEnums.sol",
+        "contracts/BERT/V4/utils/RevenueErrors.sol"
+      ],
+      "limits": "No auto-refresh or detector suppression. Structural documentation checks do not prove semantic correctness. Ultimate beneficiary voting conflict remains open. No public deploy, client acceptance or independent audit."
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "Owner-approved Arc Testnet 300-bps V4 economics with all earned fee routed to the existing Treasury. Explicit manual review of exactly two new balance warnings in guarded fixed-destination forwarding; previous 31 High fingerprints unchanged. Generic registry changes only createRequest visibility to public virtual for the fixed-policy subclass; Community test adds revenue-root integration. No automatic baseline refresh.",
+      "evidence": "docs/security-reports/v4-revenue-2026-12-03.json",
+      "inputReportSha256": "ea46a9348087730a647a3ffa6cdc1309caea2a4a951a5778dca2b0b397350bd5",
+      "addedPinnedFiles": 9,
+      "changedPinnedFiles": [
+        "test/V4/CommunityRequest.fully.ts",
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol"
+      ],
+      "limits": "No suppression, public deployment, full non-High clearance or independent audit. Ultimate fee-beneficiary governance conflicts remain an explicit final-acceptance policy question."
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "Integrated fixed-root Community request/Member governance. Explicit scoped review of seven new balance findings in two guarded functions; original 24 fingerprints unchanged. Two existing pins updated for Admin role-incarnation protection. Also closes the earlier missing concrete CommunityTreasury source pin, without changing its code.",
+      "evidence": "docs/security-reports/v4-community-policy-2026-12-02.json",
+      "inputReportSha256": "db2ec15aa38cb2146593b8df8144f2f0d302ab2ccca0d80863dea29eab265fe3",
+      "addedPinnedFiles": 12,
+      "changedPinnedFiles": [
+        "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol",
+        "test/V4/CommunityConsent.fully.ts"
+      ],
+      "limits": "No suppression or automatic approval, no independent audit or public deployment. Canonical root configuration/library/Factory trust remains explicit."
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "Add reviewed standalone non-custodial Community consent, optional snapshot birth provenance and 22 regression cases. Previous 104 hashes and all 24 High fingerprints unchanged; no automatic baseline refresh.",
+      "evidence": "docs/security-reports/v4-community-consent-2026-12-02.json",
+      "inputReportSha256": "744085d6f920c64591d4121426bf306e0548b92081a55ab420b3a6a0d6deb603",
+      "addedPinnedFiles": 8,
+      "limits": "Not full Community policy, Hub certification, cleared non-High findings, public acceptance or independent audit."
+    }
+  ],
+  "groups": [
+    {
+      "id": "B11",
+      "function": "SponsoredFeeRouter.forward",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "Both mutating router entrypoints are nonReentrant. Forwarding is bounded by collected earned-fee entitlement and full pending-custody coverage; fixed Treasury cannot be changed by relayer. totalForwarded advances before transfer. Before/after balances assert exact sender/receiver deltas, never create entitlement. Failure rolls back accounting. Trusted exact-transfer non-rebasing USDC and genuine reviewed canonical registry/kernel remain explicit assumptions.",
+      "evidence": [
+        "test/V4/SponsoredRevenue.fully.ts#rejects collection and forwarding reentry while preserving exact outer payments",
+        "test/V4/SponsoredRevenue.fully.ts#isolates a blocked Treasury and rolls forwarding back for a later retry",
+        "test/V4/SponsoredRevenue.fully.ts#rejects unsupported token accounting mode 1 on collection and forwarding",
+        "test/V4/SponsoredRevenue.fully.ts#rejects unsupported token accounting mode 2 on collection and forwarding",
+        "test/V4/SponsoredRevenue.fully.ts#reports custody shortfall and refuses forwarding until existing liabilities are backed"
+      ]
+    },
+    {
+      "id": "B09",
+      "function": "SponsoredCommunityRequest.fund",
+      "check": "reentrancy-balance",
+      "expectedResults": 5,
+      "status": "reviewed-with-assumptions",
+      "rationale": "All mutating entry points are nonReentrant. funded is set before consent/token calls and rolls back atomically on failure. Consent is the constructed fixed child, request belongs to the reviewed fixed registry; organizer alone supplies funds. Before/after balances enforce exact transfer and zero new residue/allowance, never determine vote weight or a changing external entitlement. Trusted exact-transfer USDC and reviewed canonical roots remain assumptions.",
+      "evidence": [
+        "test/V4/CommunityRequest.fully.ts#requires exact Admin quorum before funding, binds canonical terms, and gives no EOA selection override",
+        "test/V4/CommunityRequest.fully.ts#rolls back consent and funded state on taxed/surcharged input, rather than consuming approval",
+        "test/V4/CommunityRequest.fully.ts#blocks a token callback during funding with the real reentrancy guard"
+      ]
+    },
+    {
+      "id": "B10",
+      "function": "SponsoredCommunityRequest.withdrawOrganizerRefund",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "Refund entitlement derives only from funded original budget, actual selected child budget and terminal unapproved remainder. refundedToOrganizer advances before external interactions; every mutating entry point is guarded and failures roll back. Relays cannot change the fixed human organizer payee, double claim a prior relay or sweep donated surplus. Before/after balances assert exact transfer, not a balance-derived entitlement. Trusted USDC and canonical underlying registry/kernel remain assumptions.",
+      "evidence": [
+        "test/V4/CommunityRequest.fully.ts#keeps donations outside refund entitlement and blocks taxed/blocked refunds atomically",
+        "test/V4/CommunityRequest.fully.ts#blocks reentry during a refund without changing the fixed payee",
+        "test/V4/CommunityRequest.fully.ts#isolates correction ballots, denies self-review, and preserves earned credits on later timeout"
+      ]
+    },
+    {
+      "id": "A01",
+      "function": "FundingPoolUpgradeable.depositAuthorStakeFrom",
+      "check": "arbitrary-send-erc20",
+      "expectedResults": 1,
+      "status": "privileged-trust-boundary",
+      "rationale": "Only IREGISTRY_ROLE may pull; reviewed IdeaRegistry binds author/from to msg.sender. Role admins can grant another recipient, including an EOA; approved users therefore trust role governance. No contract-only enforcement is claimed.",
+      "evidence": [
+        "test/SlitherHighBoundaries.fully.ts#rejects an untrusted caller even when the victim granted unlimited Pool allowance",
+        "test/SlitherHighBoundaries.fully.ts#exposes privileged role trust honestly: granted roles can debit approved users until revoked",
+        "test/IdeaRegistryUpgradeable.fully.ts#should validate token balance and allowance before locking author stake"
+      ]
+    },
+    {
+      "id": "A02",
+      "function": "FundingPoolUpgradeable.recordPledgeFrom",
+      "check": "arbitrary-send-erc20",
+      "expectedResults": 1,
+      "status": "privileged-trust-boundary",
+      "rationale": "Only VOTING_ROLE may pull; reviewed VotingSystem binds voter/from to msg.sender and records that voter. Maliciously granted roles can force pledges from approved wallets. This is a privileged governance risk, not protection against the role holder.",
+      "evidence": [
+        "test/SlitherHighBoundaries.fully.ts#rejects an untrusted caller even when the victim granted unlimited Pool allowance",
+        "test/SlitherHighBoundaries.fully.ts#exposes privileged role trust honestly: granted roles can debit approved users until revoked",
+        "test/EconomicTrustBoundaries.fully.ts#keeps a last-block V2.3 winning pledge in custody instead of allowing an immediate round-end refund"
+      ]
+    },
+    {
+      "id": "A03",
+      "function": "CommunityTreasury.depositMembershipStake",
+      "check": "arbitrary-send-erc20",
+      "expectedResults": 1,
+      "status": "privileged-trust-boundary",
+      "rationale": "Only fixed Hub/Membership may pull. Actual reviewed Hub uses msg.sender, actual Membership is onlyHub and checks PoP/roles. Treasury trusts bound authorities; a malicious bound Hub is not neutralized by allowance or Factory registration.",
+      "evidence": [
+        "test/SlitherHighBoundaries.fully.ts#restricts depositMembershipStake to its bound authority, with no outsider allowance theft",
+        "test/V3/CommunityMembershipSnapshot.fully.ts#wires the new helper into a fresh real Factory/Hub without migrating any older Community"
+      ]
+    },
+    {
+      "id": "A04",
+      "function": "CommunityTreasury.depositProposalBond",
+      "check": "arbitrary-send-erc20",
+      "expectedResults": 1,
+      "status": "privileged-trust-boundary",
+      "rationale": "Only fixed Hub/Proposal module may pull. Reviewed Hub supplies msg.sender and Proposal is onlyHub, validates Member and stores the same creator before bond collection. Trust in genuine bound Hub/modules remains necessary.",
+      "evidence": [
+        "test/SlitherHighBoundaries.fully.ts#restricts depositProposalBond to its bound authority, with no outsider allowance theft",
+        "test/V3/CommunityTreasury.fully.ts#allows each capability only its own custody surface"
+      ]
+    },
+    {
+      "id": "A05",
+      "function": "CommunityTreasury.depositVoteStake",
+      "check": "arbitrary-send-erc20",
+      "expectedResults": 1,
+      "status": "privileged-trust-boundary",
+      "rationale": "Only fixed Hub/Voting module may pull. Reviewed Hub binds voter to msg.sender; Voting is onlyHub/nonReentrant, checks member/author/one-vote rules and records the same voter. Treasury alone cannot attest to an arbitrary malicious authority.",
+      "evidence": [
+        "test/SlitherHighBoundaries.fully.ts#restricts depositVoteStake to its bound authority, with no outsider allowance theft",
+        "test/V3/CommunityTreasury.fully.ts#blocks a malicious token callback during escrow collection and preserves the original deposit"
+      ]
+    },
+    {
+      "id": "A06",
+      "function": "CommunityTreasury.depositRoundVoteStake",
+      "check": "arbitrary-send-erc20",
+      "expectedResults": 1,
+      "status": "privileged-trust-boundary",
+      "rationale": "Only fixed Hub/Voting module may pull. Reviewed Hub binds slate voter to msg.sender, guarded Voting records it; binary/slate ledgers stay separate. Bound module authenticity remains a trust condition.",
+      "evidence": [
+        "test/SlitherHighBoundaries.fully.ts#restricts depositRoundVoteStake to its bound authority, with no outsider allowance theft",
+        "test/V3/CommunityTreasury.fully.ts#keeps V3 binary and slate settlement ledgers separate"
+      ]
+    },
+    {
+      "id": "B01",
+      "function": "FundingPoolUpgradeable.claimProtocolRevenue",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "nonReentrant; only msg.sender's accrued entitlement; liabilities reduced before transfer; before/after balances are exact-delta assertions, never minting a credit from a changed live balance. Trusted configured exact-transfer USDC remains required.",
+      "evidence": [
+        "test/ProtocolRevenue.fully.ts#blocks direct Pool revenue-claim reentry and preserves exact entitlement and custody",
+        "test/ProtocolRevenue.fully.ts#rejects taxed or surcharged revenue transfers without consuming either party's entitlement"
+      ]
+    },
+    {
+      "id": "B02",
+      "function": "ProtocolRevenueTreasury.collect",
+      "check": "reentrancy-balance",
+      "expectedResults": 1,
+      "status": "reviewed-with-assumptions",
+      "rationale": "nonReentrant relay can collect only this Treasury's earned Pool entitlement; immutable Pool and token; exact balance increase assertion. There is no relayer-selected payee or new entitlement from the balance delta.",
+      "evidence": [
+        "test/ProtocolRevenue.fully.ts#rejects callback collection and payout reentry while keeping the outer payment exact"
+      ]
+    },
+    {
+      "id": "B03",
+      "function": "ProtocolRevenueTreasury.release",
+      "check": "reentrancy-balance",
+      "expectedResults": 3,
+      "status": "reviewed-with-assumptions",
+      "rationale": "nonReentrant; immutable shares/payees, effects update released totals before transfer; exact sender/receiver assertions reject tax/surcharge and roll back failed payouts. Permissionless relay cannot choose a replacement beneficiary.",
+      "evidence": [
+        "test/ProtocolRevenue.fully.ts#rejects callback collection and payout reentry while keeping the outer payment exact",
+        "test/ProtocolRevenue.fully.ts#rejects taxed or surcharged revenue transfers without consuming either party's entitlement"
+      ]
+    },
+    {
+      "id": "B04",
+      "function": "SponsoredMilestoneEscrow.fund",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "nonReentrant fixed sponsor/full budget, state transition before transfer; dual exact-delta checks reject unsupported token behavior. No public budget rewrite or partial funding credit.",
+      "evidence": [
+        "test/V4/SponsoredMilestoneEscrow.fully.ts#rejects callback reentry on deposit and permissionless withdrawals",
+        "test/V4/SponsoredMilestoneEscrow.fully.ts#pins the entire configuration, requires full funding and explicit acceptance, and pays no advance"
+      ]
+    },
+    {
+      "id": "B05",
+      "function": "SponsoredMilestoneEscrow.withdraw",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "nonReentrant fixed credit payee; aggregate custody coverage; zeroes credit and reduces totalCredits before transfer; exact sender/receiver deltas are validation only, not additional accounting entitlement.",
+      "evidence": [
+        "test/V4/SponsoredMilestoneEscrow.fully.ts#rejects callback reentry on deposit and permissionless withdrawals",
+        "test/V4/SponsoredMilestoneEscrow.fully.ts#completes three stages with irrevocable credits and separate permissionless fixed-payee withdrawals"
+      ]
+    },
+    {
+      "id": "B06",
+      "function": "SponsoredRequest.fund",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "nonReentrant fixed organizer, fixed full budget; updates status before transfer, validates exact sender and recipient movement. balanceOf is a STATICCALL and the protocol requires a genuine exact-transfer token, not fabricated balances.",
+      "evidence": [
+        "test/V4/SponsoredRequest.fully.ts#blocks real callback reentry on funded custody and refund withdrawals",
+        "test/V4/SponsoredRequest.fully.ts#rolls back taxed/surcharged request funding, award and refund"
+      ]
+    },
+    {
+      "id": "B07",
+      "function": "SponsoredRequest._select",
+      "check": "reentrancy-balance",
+      "expectedResults": 4,
+      "status": "reviewed-with-assumptions",
+      "rationale": "All reachable selection entrypoints are nonReentrant. Award fixes status/selection/refund ledgers before helper calls; registry pins stateless helper runtime; creates matching child, grants exact allowance and clears it after funding; final balance check validates exact budget movement. Direct deployments with arbitrary helpers are outside this certified path.",
+      "evidence": [
+        "test/V4/SponsoredRequest.fully.ts#blocks reentry during award funding and child-to-request refund collection",
+        "test/V4/SponsoredRequest.fully.ts#rolls back taxed/surcharged request funding, award and refund",
+        "test/V4/SponsoredRequest.fully.ts#keeps all new runtime and creation bytecode below deployment limits"
+      ]
+    },
+    {
+      "id": "B08",
+      "function": "SponsoredRequest.withdrawRefund",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "nonReentrant fixed organizer refund only; verifies aggregate coverage, consumes credit before transfer and validates exact deltas. Donations/other budgets do not enlarge the refund.",
+      "evidence": [
+        "test/V4/SponsoredRequest.fully.ts#blocks real callback reentry on funded custody and refund withdrawals",
+        "test/V4/SponsoredRequest.fully.ts#reports custody loss by rejecting award and refund until the deficit is restored"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "33c9d0b5a302f52c1485ed8b46acb8e1fdfafb410081165bb9da36467949725a",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B09",
+      "fingerprint": "10f49260d58aaa46b1edf8c4bdee2894ff0753d571d36bae61fb78a1a93de503"
+    },
+    {
+      "id": "7379f6c46946ae713efaafe04e28f4cb02e6f10453b8b9a2f252d39a9b02752e",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B06",
+      "fingerprint": "78053f6a230551d1fb716230810b7eacdc3ca99ddb3c6d99a22a3dcc7194a4a3"
+    },
+    {
+      "id": "10e04228fc967e914949920a2e5d33491539ee60a39dd630ffa38266a07f9884",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B01",
+      "fingerprint": "2ebb6e2333c0998bbb51276170756d14ddac1b7d442cc3743dbdd2a9cc280b12"
+    },
+    {
+      "id": "36125277897aa6432c5485fc0ac04ca14a0957f363a39ae3523d16f193c6cdbb",
+      "check": "arbitrary-send-erc20",
+      "impact": "High",
+      "confidence": "High",
+      "group": "A02",
+      "fingerprint": "15d43b8580b5cb0232e06c23da663d3f749a47fd4aa40ab60a496e3ca0196137"
+    },
+    {
+      "id": "5c77904b1490b49fd9322e68ef1af17ae37e0ccd10fd99f6760bf8149014cf67",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B07",
+      "fingerprint": "50565bf423a9b20327f07c09bd1826581b3915f01830be74c1b26fa1c8c02df7"
+    },
+    {
+      "id": "eaffff9b69669b3618b9d5d4bbcd951c039b1c7555f9d7e2de041cd4cce3d68b",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B09",
+      "fingerprint": "a730fa13bf9137d8cc1b3255e89139fc4a140184b0a233ee740f101da2cf74e5"
+    },
+    {
+      "id": "7818de6fe249c12b82ff00c202abe0ca787490eb23f67ec1bd218a6b15084363",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B10",
+      "fingerprint": "e2a870c37ace13c65d66487ed779a8853e4372f3db1667bc139c31f8f14e661f"
+    },
+    {
+      "id": "30141a874de48468276ca32455de9a2c2bd310fc75c1570e5dad574e2caa59a1",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B11",
+      "fingerprint": "b78a83a4d68149eef5b3d5639d0bfed1a3b1f9a6d97483a3509d527694b7c69a"
+    },
+    {
+      "id": "48e3cf0b326ed1707bca0e7416ba355a253f402440532be56979031a1f063adf",
+      "check": "arbitrary-send-erc20",
+      "impact": "High",
+      "confidence": "High",
+      "group": "A01",
+      "fingerprint": "389970cbab268a4d5a3200b48ee50368ca4f3a7593e8ca73aa8b7d7dde478218"
+    },
+    {
+      "id": "6ad25d1024ebbc91c02f416965e422cb9d6d33e6111f064fbed6c5ff5b0b31f9",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B08",
+      "fingerprint": "1d6b1bae395a4ba240337f89996672b9aea1ff797f89e1bcb029f8eded0c9449"
+    },
+    {
+      "id": "f4bc9b103fb75ce9a6b90e52d06697ad03dacb424ec022bb5bfda3f6cbcb7cda",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B08",
+      "fingerprint": "a819bd3bcfa4cac34300761727c339dff60eb7fb7f5a935fdea96800fce02393"
+    },
+    {
+      "id": "ab8dff8dafe0de5a7d96f8c5ac0d9f8ef085e8e25fb07f11a797588876af20f5",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B09",
+      "fingerprint": "4998b580e39b1e49789e602b3d82850291b5631853e727d7bcfaa07813f863e1"
+    },
+    {
+      "id": "6a8e54460b78aaa6f288281a4b19c4cc2b10a7f0a6c7c962a72921987b4ab464",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B03",
+      "fingerprint": "5cd79f2dda98d4ff82a2463b553ccc9261af4c8ba2419764a71c57c415a2260f"
+    },
+    {
+      "id": "6c26151a27b87320cdfddef38bfdfaa48c16536bfcdb73a5bd085c6ac536300a",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B02",
+      "fingerprint": "40fb5202d114782761984232620f84f7a8095669dfa95ed570bad57a73c7d05c"
+    },
+    {
+      "id": "81e0ce868c3c19570d41281fdc453a969aaeac1bdbefc71ee769fcdd68a6f81c",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B07",
+      "fingerprint": "380f58ebea52ee2fe2b6ef7a02a2d05ca0c8f55c0ff0902053007fbda68f9710"
+    },
+    {
+      "id": "7bfda0d7cd1f00452eb9d4758ad5a7aadfcd042bbe0966426c8f4f61081225e1",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B01",
+      "fingerprint": "be0514612d3662ffa50d4d6da47c186a4529cefcae7fccd870020582f93a44fe"
+    },
+    {
+      "id": "7e55f39967130716d07656af2ccbce124cb1b374ebdb37c90b033af163852ae1",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B07",
+      "fingerprint": "e787c908d5fbb3e354d09a1fde606ab292c4be525afb09ff43b43720ceb13dba"
+    },
+    {
+      "id": "84f038155fa25948375a17f71e6993bd290b7518cd2c0598dfbdd9e106db9d38",
+      "check": "arbitrary-send-erc20",
+      "impact": "High",
+      "confidence": "High",
+      "group": "A03",
+      "fingerprint": "aed507425719afc2dfba5f12c385b5f97d726e5e0b0dafd4b60c9a5880707603"
+    },
+    {
+      "id": "f7204f11ff03fdbd920c76bc6a6fe763c3f8e4f55481910f9172ef0cd1be30d1",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B04",
+      "fingerprint": "c7d47d49e4321d7436c2f8210c78b470e0a7b230f5e2baf0d530b673e6443653"
+    },
+    {
+      "id": "69de5f17d0412ad1e2f4675aae7dd0097d893834b9e486ba71e6fa61d4702946",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B07",
+      "fingerprint": "10a72852c91ff481963065e99264d95fad1acb5e45245432e745b2bc4473157c"
+    },
+    {
+      "id": "877374e49f3a5e7d4f63a2e2df104648e1fc9dd28fbbaee6039aee0aaae58228",
+      "check": "arbitrary-send-erc20",
+      "impact": "High",
+      "confidence": "High",
+      "group": "A06",
+      "fingerprint": "1415dcff2170df95cd3e165891f7048b17574b80b3bb6669f21c6e639243a2e9"
+    },
+    {
+      "id": "6bdfddefc4a128d5bb314695ea5a88fd5673438886db307dd075faba12715fd5",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B10",
+      "fingerprint": "88c42154ada6078e27162127e9d922a2e318b31b5aea522e3661037d278cb3d8"
+    },
+    {
+      "id": "a0543090d661115097fc33d116dcf8ca66a162f78682254917a302e64a305eb1",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B04",
+      "fingerprint": "3b6174a221d4ae73863acdea08d3bb4d47b939a721693c0cd647580759f59ac7"
+    },
+    {
+      "id": "39bb6ab18d4d675729868d7c81d84b9294626701f6a396a3e3b61be5d677668d",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B09",
+      "fingerprint": "a2336e68d03962d6f282a24b4ab8c39bbcb278575404d939268492011496d9cd"
+    },
+    {
+      "id": "6404654f6b5c2b09a80d2c4a0ad962f872821edb99727b9a2736970f27f1c2ff",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B05",
+      "fingerprint": "2929f0847888f56ea9302d9dd9f52839e0f4d5e0255eb44a2bb0bde9dcf02ba9"
+    },
+    {
+      "id": "323783b4387ae72553ab5c5386381269bed61c4c3969423720e686606814eb9d",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B11",
+      "fingerprint": "b5f8c7ea0858360ffcd7159b3e8c861274b939062f3dc1c18606514eb14124fa"
+    },
+    {
+      "id": "67724c9a021f9a14a0f8d00394092880ae240e422db2a7ada73d49f3a43ac1f2",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B09",
+      "fingerprint": "fea73c9f104bb8c44ab8d5853465e36996f75ff5f42b26e34fcc7f33ca37254d"
+    },
+    {
+      "id": "c0f3bf8c6675b97453cf8e668eff4e9e5722a546157993510c4ec0fb6725ff69",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B03",
+      "fingerprint": "a730e780141241ad144a41802198eef08b9fe411174aa0c93379db0d6f3ce836"
+    },
+    {
+      "id": "cadf9dc03615e65503559dec7031e9bbadab66d47005c335c7b50e3934d23fc2",
+      "check": "arbitrary-send-erc20",
+      "impact": "High",
+      "confidence": "High",
+      "group": "A04",
+      "fingerprint": "8021380b7baf1e580ddf29a1b8c92917a1affe9cae44cb0a1a9851431dbe061c"
+    },
+    {
+      "id": "cd75aef21832852c111f00f2b16df116e7970c6809b3f4e32fc924f91a012012",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B03",
+      "fingerprint": "8b28b72a3f722654f4731cf7b180181b2fa2acaa3689e0dd98e32fe7c1bcd0ad"
+    },
+    {
+      "id": "d4a3dde5b915aa2837be3ffce7c989e2a65fad885fd8494865d22ccf42024828",
+      "check": "arbitrary-send-erc20",
+      "impact": "High",
+      "confidence": "High",
+      "group": "A05",
+      "fingerprint": "b2adfcace6c2f690b40decbe5c1d13cd59cd0edc22eefce1786f04017e75662c"
+    },
+    {
+      "id": "14c9619e0d2c67499538eb1540ce8f4cce969a334406e79cc1780e702fea7688",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B06",
+      "fingerprint": "6d8a7981adce3b998acc2812aca6cf91a5a7685d515cf9a9f36b37a520bcd2c5"
+    },
+    {
+      "id": "e8f219d0d60685cbe8b3aa936a305eb23809fe025e7e4d33e8cca7ee8dd2faf9",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "group": "B05",
+      "fingerprint": "a747847275fa98e895ab1ad67be5613c4711a2d35658b8c21cf00421e9c03d0c"
+    }
+  ],
+  "sourceSha256": {
+    ".gitignore": "23543bb0338819016c9bd671fd40a6f2d3b09f4a1499b86236dbdb8b568d6ff3",
+    "docs/security-reports/v4-coverage-code-baseline-2026-12-03.json": "e4fa3d20d4e6a120eac4f4115038b073f05e3ea025ae492941e51010e34363eb",
+    "hardhat.deployment-size.config.ts": "b49da230b7890fe9223d987916de9ae1273b37590aee07673618b439f02fd342",
+    "test/V3/CommunityOriginCode.fully.ts": "d67b5da108b3d12bdd3c979d567f9a5c1a8c7c6bd1425c0c96412bbf31a4e206",
+    "test/deployment-artifacts.ts": "eb4e1be4c2fe97e7af6e19347737783ebea77db8d1e10d2ce7de9171ec746072",
+    "contracts/BERT/V4/interfaces/IRevenueBeneficiarySource.sol": "62e27902df5ea1a03c101005a54498bbe9794bf90422ebcb8afedb62eabdd204",
+    "contracts/Mocks/MockV4BeneficiarySource.sol": "59136e7eb50651b318aced51cbbc6d0cd953b8156cbfe24b4a0c0125ea174504",
+    "docs/security-reports/v4-reviewer-conflicts-code-baseline-2026-12-03.json": "0df842d1ea1a26c0fafd06ad1557b35566f50871c38a8435c3fe703ac24a5cff",
+    "test/V4/RevenueConflicts.fully.ts": "d212f606bded7e7f4cc8f44cd3073811db3ceac1eeae7d1d119500ff38f66547",
+    "contracts/BERT/DAO/FundingPoolUpgradeable.sol": "ac608c985799ec380ddb1a7953c2c745bc0faff24f376da94d8cfb183390ada1",
+    "contracts/BERT/DAO/IdeaRegistryUpgradeable.sol": "94bd06d107120e1d0f56b9d63f106defc7144469e5b5135679b54d997d82d198",
+    "contracts/BERT/DAO/ProtocolRevenueTreasury.sol": "83189e9e1d7a060a0760705d0026659a5fff6a7715fdff114aea8992d4bd2807",
+    "contracts/BERT/DAO/VotingSystemUpgradeable.sol": "c41caa740014dcf34932bdb6063a4ae414dc3ae3244a78cda41ddcd5a7b6afed",
+    "contracts/BERT/V3/community/CommunityFactory.sol": "fc821f7cb1317bf8821a0700c90eb771219132aa9b9386dc1dda2239c3c754e7",
+    "contracts/BERT/V3/community/CommunityHub.sol": "706923097b7f1524aedbb0db17c2340c046fb3175a5a32c99ae847846d690b64",
+    "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol": "0752eef1c1ac2a28e430f52ebe188a136d458e03d8d2e363c7c362aad1bd1135",
+    "contracts/BERT/V3/community/CommunityTreasury.sol": "24f7abbe4b3564f75a57d900c842237e2af51ca8a928b13aa80134f62208eff7",
+    "contracts/BERT/V3/interfaces/ICommunityFactory.sol": "b23815cca4401576bdb743a4beee27b2259847f13d1b7a940c80b32a8a9b7417",
+    "contracts/BERT/V3/interfaces/ICommunityHub.sol": "ebad7273e3a8e812139b0647523791ebc507b856f53e787eb854a30f82a1c448",
+    "contracts/BERT/V3/interfaces/ICommunityHubV31.sol": "b0253358a77d2d546192286bc69324d963db0b404b9952ba230162e9f5c4e326",
+    "contracts/BERT/V3/interfaces/ICommunityMembershipModule.sol": "a577637e911cf0397bd6a40ad4932f87e1f0d09eab8c8ad0117c0fe973d00f46",
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshot.sol": "9545b5ad1817cbc22a78b0fcc58fc715ad97d929704a2f33418dd457acd17405",
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshotProvenance.sol": "edbd4edd3161722deb685ea81debf6b632f1b517930e3c12480e56e76be85e89",
+    "contracts/BERT/V3/interfaces/ICommunityMilestoneManager.sol": "413c905b21720368ddd5048ebb85302c7f3d5bf21d0959300b587208f6740d1c",
+    "contracts/BERT/V3/interfaces/ICommunityMilestoneTreasury.sol": "c3f7ab5be06f0c867f7b8f3e69a48ea934cc184493b043f33555ec93f8d252d6",
+    "contracts/BERT/V3/interfaces/ICommunityMilestoneVoting.sol": "d414c7cc35304c2721023dd891ac33e66ac4ae0c5fb6b01037423673d3ad0317",
+    "contracts/BERT/V3/interfaces/ICommunityProposalModule.sol": "416a98848d66a4c74071736a93f58a9b3402926f65da92e9e9d5543c9c83eba5",
+    "contracts/BERT/V3/interfaces/ICommunitySnapshotHubDeployer.sol": "dca930223afcf29324046474ad08a332c3c68800a889a664fe729b768c5915fb",
+    "contracts/BERT/V3/interfaces/ICommunityTrancheGovernance.sol": "337766867001c4d0ff0669abd2986eb90ee97ce0ca3ce885263052b36377fc8a",
+    "contracts/BERT/V3/interfaces/ICommunityTreasury.sol": "09134527768c0838135c833226ef0378ae38350f1794ff12ee66ed0d64ac4437",
+    "contracts/BERT/V3/interfaces/ICommunityTreasuryDeployer.sol": "421f94e165883edf3575147d12fa8a6b5be6063fc8294540ba2a1970214054d5",
+    "contracts/BERT/V3/interfaces/ICommunityVotingModule.sol": "8e8e31116046874675a888fa71af22527c716a9d7d998fec436827b1c06da542",
+    "contracts/BERT/V3/interfaces/ICommunityWinnerSnapshot.sol": "66b1e28483873fe15e116cd23e2261654e4be0fd29491d838faf106a733859ae",
+    "contracts/BERT/V3/interfaces/IGlobalBertReserve.sol": "b85d19487fb75a72acb1fac7c060efe734e7a466d3b2ce71f2759860e5a16e6c",
+    "contracts/BERT/V3/libraries/CommunityAdminActions.sol": "50c423238f4b552fbbbb829e02983a07d73ca550813626dd0ea93c67e3b6e5eb",
+    "contracts/BERT/V3/libraries/CommunityTypes.sol": "ac40b0fa54a3eaea612edd8d727ecb18a753ff582d42387963c605f5a1b6e1f7",
+    "contracts/BERT/V3/modules/CommunityMembershipModule.sol": "9f380725b0202724c269d1c5552ec11b6d65c3a2871a1b06a4ce586852290cdd",
+    "contracts/BERT/V3/modules/CommunityMembershipSnapshotModule.sol": "ca33bfef212883148bc16a21aa074f7b440a1680e84581b79c8cff197f626abe",
+    "contracts/BERT/V3/modules/CommunityMilestoneManager.sol": "7b7ac57aea99ec674b76af8a7a292c88060bd66ab535b82693601174ab4af3d2",
+    "contracts/BERT/V3/modules/CommunityProposalModule.sol": "3a69327b8bb41b065569c3c2bdbf45441a9cd4b4cb51d8358f8143ab1ea328e2",
+    "contracts/BERT/V3/modules/CommunityVotingModule.sol": "a34373a4fe6fec0093dc51474962f002a21d09d96615361bc22573cbeb657f1b",
+    "contracts/BERT/V3/modules/CommunityWinnerSnapshot.sol": "b194921a1dc6ff78479bc1f1a7966f2407685152f8d48b66c0cbc95e284ddc77",
+    "contracts/BERT/V3/modules/deployers/CommunityMembershipModuleDeployer.sol": "7fd21fdebeea9c48bfbc25b77bef0485cbdb5f62140d7084ae74462fefe4089f",
+    "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol": "cfb21b1bbc58a252bec417b5fd37ea7b92b302f6f4e73fa89b853397d77e9afb",
+    "contracts/BERT/V3/modules/deployers/CommunityMilestoneModuleDeployer.sol": "94941de3509d4372f070adc1bf88fd46257d004b6eaa9db785a9685828f53f91",
+    "contracts/BERT/V3/modules/deployers/CommunityProposalModuleDeployer.sol": "c6c75ab8b0d868a7262685fb6df102a03d06c05dab6c4e731aaa05e8e7d51bf8",
+    "contracts/BERT/V3/modules/deployers/CommunityVotingModuleDeployer.sol": "d667222d99bff8faf541b60326b6c2ecead32f6f2e80513a641eb31d6152f578",
+    "contracts/BERT/V3/utils/CommunityErrors.sol": "1bf09fe8bb1cf46675061fc01ed4b8d06f7e841e25250105f004840a5dfb3909",
+    "contracts/BERT/V3/utils/CommunityOriginErrors.sol": "fe46c2f796936909c494befc7c7d398fa2507083273669e6d6defe5a5c9115b4",
+    "contracts/BERT/V3/utils/CommunitySnapshotErrors.sol": "5ea3aa0168277664bf3ae247ea11fcf119a121708ea70791656f36324e06b022",
+    "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol": "52a7067665cb648b8b0502f01b0d439316566a614c4b14bfc86dc0af6dae8606",
+    "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol": "96fc2c9ae648278094344fcad50ef1c4c5f024c0b70083007b2daf5853474d63",
+    "contracts/BERT/V4/interfaces/ICommunityAdminNonce.sol": "c2700505c353b193de5936069c1155ed75e4f5379f9b195f954c6b1e353a560a",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityConsent.sol": "dee8e4332a8f13ebe93c49f704ff61b11b05d5a58ad10ee5703b5d6d3adcf22f",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequest.sol": "0d9eebba2123b1a450a5c931711e44eb2ae809bb51349a4bca39909835e16a9a",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequestRegistry.sol": "6233b67de00ad1e44982d29fa5a741271c3e0fb55cf78db6bc9490c9d4553239",
+    "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol": "cb04761a71e921e6294e8991d3c3bc5733a4ad68fe15a01a534f4d4a375d48f6",
+    "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol": "42d41f388d53f7c387c188b60606bb1d5806d05dd86730206846fde8c2bdc7ec",
+    "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol": "096a5c3327b903d0e5719f9529bc17dd657df0e6b3105b4d68615345affa6e7c",
+    "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol": "0034954f250efada23eedac1c7b13c864c85eb46be019fa605714022fad78fda",
+    "contracts/BERT/V4/interfaces/ISponsoredRequest.sol": "ddbca3f49bfe41203158979a8f4bf346ff4613671cee81e049ae9b38972eba09",
+    "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol": "4fe0b9384c28ba764c25cc7539cfa3480fdaa070f0e2d8906a321add4c424d5b",
+    "contracts/BERT/V4/interfaces/ISponsoredRevenueRequestRegistry.sol": "d854867ddcee7f3543975872cf68b467c68f2e578bc3f2890ac9cb272d6abbe7",
+    "contracts/BERT/V4/libraries/V4Types.sol": "f9e9e348dfc68b91bec373b3c0cd6da8f54127e4f9f2d108c2b3a096b35805ec",
+    "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol": "d3879539f865c4b8936a157c1827846257f4135aa69e5650dbc1693966195b6c",
+    "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol": "aa1f9d7284284d2fa090668293a65db70bf41c69bb5304a3b6fedaf812f073f5",
+    "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol": "ea5301bd9db712f9d1e3eb98c28a8c9235de97bab807ad4cf1b7d8fc795a2d2e",
+    "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol": "cb97446c4cb481b49f223f5f3a335e47bed1ba41fbc1d03ea2448d945aa593df",
+    "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol": "4ae1284c917f7bebf979095c780a54cac6947af8e0b1c205014adb3d7a798530",
+    "contracts/BERT/V4/requests/SponsoredRequest.sol": "724d2cf79079c70d89296ad26f5765e915999cf212a49badc5c0c2b3b326dfe0",
+    "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol": "c858ec6542abe50aca007b32c225505659e095a4c0a37130e5b8edb5b1c1580d",
+    "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol": "b956955b5ce3ef09b2c791bc2d4ee73ba1cf1b6c7fc14e9d939ec1c1e35bf69c",
+    "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol": "1e2e2482e4335dc4fa9bd82ac683757dec700dfc10eebf68679b1b9ae1814586",
+    "contracts/BERT/V4/utils/CommunityConsentErrors.sol": "5016dbdcf2e8fae5dffaacd7ab938bc86624b6ef51371fdd5fdea12d2c95f373",
+    "contracts/BERT/V4/utils/CommunityPolicyErrors.sol": "3a7ba1d41397a6ae0e048303b80f0b358d649fe2b2d54df8222fde61ded91f4f",
+    "contracts/BERT/V4/utils/EscrowEnums.sol": "e0311a5e6ab4f2396e72d02e0d6931490668e9af447b99135f68d3f38e3c5265",
+    "contracts/BERT/V4/utils/RequestEnums.sol": "0663be2b0aac0c7e50c92082e7c944c71faf356564111255d9f0441483b3c8f7",
+    "contracts/BERT/V4/utils/RevenueErrors.sol": "23036fb1e23e93e5f6f9ca82c8a684ef698a6232ac65c20e82a8f96374a072f3",
+    "contracts/BERT/V4/utils/V4Errors.sol": "363da1c55823d21173470f9d60653ee4f355cac5f75e588d9928cabaf38eeda3",
+    "contracts/BERT/extensions/Roles/RolesAwareUpgradeable.sol": "7f62673f042f6e7e3d98783d519b44beb994c23646a02dab38b585472c896b51",
+    "contracts/BERT/extensions/Roles/RolesRegistryUpgradeable.sol": "bff052099af09b6a12e9da7275342d7c9ad90f6eda41b4be1c81af5e5135b2db",
+    "contracts/BERT/interfaces/ICommunityFactoryRegistry.sol": "fe613735546d94bded60dcde337db92ee007c37057a00218e788530ce1d509f0",
+    "contracts/BERT/interfaces/IFundingPool.sol": "3e0767bbc907780d5bef72516df136e2bb8a87bb431e21fe918a05000f42082c",
+    "contracts/BERT/interfaces/IHumanVerifier.sol": "319719f7297bd2c0cf9a3230bc1b9bdaa4bd2061e8f7d6df3998a88c8a016604",
+    "contracts/BERT/interfaces/IIdeaRegistry.sol": "c3462d0758f5684f1ad5934b23d2266dfad31707114cde9a46412326bb242814",
+    "contracts/BERT/interfaces/IProtocolRevenuePool.sol": "32057c269344da2bd71bcd294cd56327715f023bd3097724aa1af6111288046f",
+    "contracts/BERT/interfaces/IProtocolRevenueTreasury.sol": "5ef0099c79e2bc0942ebff323014641571aba5e90d4519e99e2cbe72c8bf15a0",
+    "contracts/BERT/interfaces/IReputationSystem.sol": "e42d52fd989b5e1a10db3670bdecda6035c29834ebc199a70339609a799c5893",
+    "contracts/BERT/interfaces/IVoterProgression.sol": "b1a9b8474334b83217c0071b1106ab3c3a44bd32a2f12a9a9c2cac0ba8efe931",
+    "contracts/BERT/interfaces/IVotingSystem.sol": "f155eb4912052cac6b2911ea5377947809c8305169ff68a22736336295558661",
+    "contracts/BERT/utils/Errors.sol": "84d1cc2e65300363a872b4940a2c641088d56dd59dac860dd854047d2a7dab5d",
+    "contracts/BERT/utils/IdeaStatus.sol": "9cf402567c7e8d7986b30511cc3cd08ddd90eed8cbe7e166221430a02a1f3514",
+    "contracts/Mocks/MockReentrantUSDC.sol": "7ad8633cb9b90a4d9acf972a4e5afb9f43a0019149dc8d695d63fb6286cb018d",
+    "contracts/Mocks/MockRevenueTransferToken.sol": "af389638d7a0200e86a817c6b9c8e041ee93de10085d780c1de1d5bf40e35f7e",
+    "contracts/Mocks/MockSnapshotLifecycleHub.sol": "6b27a2bd6ea833e5191c60075d24a775be824183f6fe3528752556cf2095cd8d",
+    "contracts/Mocks/MockV3CommunityHub.sol": "33f0b53d81000b4785479528f69747e6ed59ede37381ca2b887f947cc6d1334a",
+    "contracts/Mocks/MockV3TreasuryModule.sol": "36d50acb835052e24025eaf21998b04bb548d394718b1b5d0b766fa3a392e97e",
+    "contracts/Mocks/MockV4RevenuePool.sol": "2b73874508999908e311a3f98cd34640286b2808bf39055cedb319d73a2253a5",
+    "contracts/Mocks/MockV4TransferToken.sol": "c14af69dfeec0f3786b95f165e36a95026862045469096af0072b3b1e5604358",
+    "docs/security-reports/v4-documentation-code-baseline-2026-12-03.json": "3aa4be018095ce5b9594d4a15087d1b77d6bfeeac6056c8325218d5b5d325f23",
+    "hardhat.config.ts": "e0a0178bec32e40cf65f2aac8da739e13de843d381d3cab849d2ca6772b2eab3",
+    "node_modules/@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol": "af65f33d5d4ee58be1871f806a6e5f76945ab93acc8579905348c0af9dbd6fdd",
+    "node_modules/@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol": "9247b9ad7939d23990dbdc9274917c3762ffb37e5137ef7bbfcc2e2fba1b8dd2",
+    "node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol": "a8b7eafa0fdc7cb5a644c8c61a8e4c51e031d5e1e6f268f72dbe18b768ead56e",
+    "node_modules/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol": "a08e16324da33a9d666dc07a22ae58031c242a3869f6808e55b4b82fc70cb209",
+    "node_modules/@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol": "de9a20a313d34dd3b454c834606518390c8ead4dcca8137c879401fef62d8583",
+    "node_modules/@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol": "f29ba5093b0936698c148c9bbe6d0a8b97aaf78d76c5db61741b85104eea28ce",
+    "node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol": "bfe65eed46c68099c2ec6e7ec7fd98152b6a5acac8911484c70182ed41981201",
+    "node_modules/@openzeppelin/contracts/access/IAccessControl.sol": "1d6ef09193265172824fa1139e85cba422117ca918961183f080e692489d8c3b",
+    "node_modules/@openzeppelin/contracts/interfaces/draft-IERC6093.sol": "4aea87243e6de38804bf8737bf86f750443d3b5e63dd0fd0b7ad92f77cdbd3e3",
+    "node_modules/@openzeppelin/contracts/token/ERC20/ERC20.sol": "2d874da1c1478ed22a2d30dcf1a6ec0d09a13f897ca680d55fb49fbcc0e0c5b1",
+    "node_modules/@openzeppelin/contracts/token/ERC20/IERC20.sol": "6f2faae462e286e24e091d7718575179644dc60e79936ef0c92e2d1ab3ca3cee",
+    "node_modules/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol": "1d079c20a192a135308e99fa5515c27acfbb071e6cdb0913b13634e630865939",
+    "node_modules/@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol": "912509e0e9bf74e0f8a8c92d031b5b26d2d35c6d4abf3f56251be1ea9ca946bf",
+    "node_modules/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol": "471157c89111d7b9eab456b53ebe9042bc69504a64cb5cc980d38da9103379ae",
+    "node_modules/@openzeppelin/contracts/utils/Address.sol": "b3710b1712637eb8c0df81912da3450da6ff67b0b3ed18146b033ed15b1aa3b9",
+    "node_modules/@openzeppelin/contracts/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+    "node_modules/@openzeppelin/contracts/utils/ReentrancyGuard.sol": "8d0bac508a25133c9ff80206f65164cef959ec084645d1e7b06050c2971ae0fc",
+    "node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol": "07ae1ac964ab74dedada999e2dfc642031a6495469cffc0bf715daa4f1e4f904",
+    "node_modules/@openzeppelin/contracts/utils/math/Math.sol": "a6ee779fc42e6bf01b5e6a963065706e882b016affbedfd8be19a71ea48e6e15",
+    "node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol": "089488198de38548e4e8ee7940d307f18396e5b295de5bca7ff7567fd4142cc3",
+    "node_modules/@openzeppelin/contracts/utils/structs/Checkpoints.sol": "bcb82ddf3742b104336967e44fbacf59e609da5b590315eb13a17de36e32739d",
+    "package-lock.json": "cb215261169b370198577dda6a479279fce1c43113feaefb326e5d57de22b78d",
+    "release-config/arc-testnet-v4.candidate.json": "b40228182bf3b1b72b79b32838b7473c7915a62334bfd5d44e9d83f6df1d7d31",
+    "scripts/security/check-slither-high.mjs": "230b49f0205992b63fd1c38044f5d5d255bc92e2bbb67c3c74c87776a4a1d67b",
+    "scripts/security/lib/slither-high.mjs": "799e00eefda31cee4260415eaaaf96cfb24fead41a3c688b6fdb4ffbabdb727e",
+    "scripts/security/slither-high.test.mjs": "e6b191d1556e22c2f02cc2c0b76f08be763d6e7cf3d2cd9e855c601292621ce6",
+    "scripts/security/v4-documentation.mjs": "a6f2d6919351ccdcade841cd292ee280abc09b9ac18d496ab9d0baf507bdbcde",
+    "scripts/security/v4-documentation.test.mjs": "ceef9ab5c48ce5d3e778b2931139cb000fc006e46fce98db8d4579e09de0ea57",
+    "test/EconomicTrustBoundaries.fully.ts": "031dbc31b66987be8896c2df9e665ab7ed448340350ce96d5dfb69f66dd59e77",
+    "test/IdeaRegistryUpgradeable.fully.ts": "384d4a98546e36748814188a52177b44def11800f63651b9eb4bfd1300fd4a42",
+    "test/ProtocolRevenue.fully.ts": "c257333364815c21b6eef0f5c92fdcf5dbff9d753be3db477c33687a0a72c6ca",
+    "test/SlitherHighBoundaries.fully.ts": "a6ba76744d0ec2a7a72c1a8e9548515230d938c64ee990ca2aa2ea38e267eabc",
+    "test/V3/CommunityMembershipSnapshot.fully.ts": "b01fd4fed5bf722d549a52b5e118dada1b1d06b829433fea4f66d99576977713",
+    "test/V3/CommunitySnapshotProvenance.fully.ts": "1dd4f89cb3bd66035284ad36b1ac202005d270da92f17440c67f51bc2ff62f11",
+    "test/V3/CommunityTreasury.fully.ts": "f285614192997024b704426e2369138ab90abbd6b650b2c08f013621ed990dd8",
+    "test/V4/CommunityConsent.fully.ts": "a1f3c9947f3201de2a0eb7c86023c0de286a9cb859e83aca7835fda94d2d1ae6",
+    "test/V4/CommunityConsentIntegration.fully.ts": "503e2862a789dbc9db5ca712a93db741fed70f95d12f53de067a19afec80cd46",
+    "test/V4/CommunityRequest.fully.ts": "59ec24340be339ba85c345e95b89c3919796dc15c9887c411113299dab5ee1df",
+    "test/V4/SponsoredMilestoneEscrow.fully.ts": "4b8ce0a0bc12bed4bf253e7418fe8d2869358f66d7694f54799add9a25b0d036",
+    "test/V4/SponsoredRequest.fully.ts": "578c57de47f0f24e9eee65cf39c16365b1f1421219808d6a4053d0d255eeecce",
+    "test/V4/SponsoredRevenue.fully.ts": "e8dc7d341abe480b658f49f39406f27a2c34e61a1aadebe67fe6ac9d85f34d8e",
+    "test/V4/revenue-fixture.ts": "bd6487777258e8f586bba7eec46afdcaf4f1f3be3386c8895725ed0cb4e73388",
+    "test/helpers.ts": "a2698cc98e20cf71b078256ad0eef46f253d1ccbe2a7f01af7e787244969ed31",
+    "test/setup.ts": "390cb7cb1fa3c55b277e53c8ae771a306d3db7a5c5a21153cb6b0e9382026dbc"
+  }
+}

@@ -299,6 +299,8 @@ contract CommunityMembershipModule is ICommunityMembershipModule {
             membershipStake: entryStakeUSDC,
             proposalPoints: members[account].proposalPoints
         });
+        _afterMembershipUpdate(account);
+
         emit MemberJoined(account, entryStakeUSDC);
     }
 
@@ -311,6 +313,8 @@ contract CommunityMembershipModule is ICommunityMembershipModule {
         CommunityTypes.MemberInfo storage member = _activeMember(account);
         if (member.exitRequestedAt != 0) revert ExitAlreadyRequested(account);
         member.exitRequestedAt = communityTime;
+        _afterMembershipUpdate(account);
+
         emit MembershipExitRequested(account, uint256(communityTime) + membershipExitCooldown);
     }
 
@@ -336,6 +340,8 @@ contract CommunityMembershipModule is ICommunityMembershipModule {
         member.joinedAt = 0;
         member.exitRequestedAt = 0;
         member.membershipStake = 0;
+        _afterMembershipUpdate(account);
+
         treasury.releaseMembershipStake(account, stake);
         emit MembershipExited(account, stake);
     }
@@ -396,6 +402,19 @@ contract CommunityMembershipModule is ICommunityMembershipModule {
     }
 
     /* ========== INTERNAL INVARIANTS ========== */
+
+    /**
+     * @dev Optional observation hook for separately deployed membership extensions.
+     *      The original module intentionally does nothing; no external authority is added.
+     */
+    function _afterMembershipUpdate(address) internal virtual {}
+
+    /** @dev Active membership without a pending exit may begin new external duties. */
+    function _isEligibleForExternalVote(address account) internal view returns (bool) {
+        CommunityTypes.MemberInfo storage member = members[account];
+
+        return member.active && member.exitRequestedAt == 0;
+    }
 
     /** @dev Returns active member storage or reverts before any lifecycle mutation. */
     function _activeMember(address account) private view returns (CommunityTypes.MemberInfo storage member) {

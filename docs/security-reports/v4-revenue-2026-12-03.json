@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-03",
+  "status": "local-revenue-implementation-tested-not-public-final-acceptance-pending",
+  "scope": "Fixed V4 economics, isolated earned-fee router, actual Organizer/Jury/Community delivery and Treasury payout on local EDR",
+  "ownerDecision": {
+    "network": "Arc Testnet",
+    "chainId": 5042002,
+    "feeBps": 300,
+    "basis": "cumulative approved milestone gross; withheld, never added on top",
+    "treasuryFeeShareBps": 10000,
+    "treasury": "0xeCF9D2fD1914D1aFa124498931fdAA976D4e143b",
+    "beneficiary": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+    "beneficiaryShareBps": 10000,
+    "applicationFee": 0,
+    "refundFee": 0,
+    "mainnetApproved": false,
+    "publicSendAuthorized": false
+  },
+  "checks": {
+    "cleanCompile": "114 Solidity files; solc 0.8.28, EVM prague",
+    "coreTests": {
+      "command": "npx hardhat test mocha",
+      "passed": 429,
+      "previousPassed": 410,
+      "newCases": 19,
+      "failed": 0,
+      "log": "/tmp/bert-v4-revenue-core.log",
+      "logSha256": "3d249adfff6c65fcb9619a2ad3d7ca8cfda759f0d8847e5e305ad95f0bb3b911"
+    },
+    "scopedTypescript": {
+      "command": "npx tsc --noEmit --target es2022 --module nodenext --moduleResolution nodenext --esModuleInterop --skipLibCheck test/V4/SponsoredRevenue.fully.ts test/V4/CommunityRequest.fully.ts",
+      "exitCode": 0
+    },
+    "gateUnitTests": { "command": "npm run test:slither-gate", "passed": 11, "failed": 0 },
+    "slither": {
+      "version": "0.11.6",
+      "freshCommand": "SLITHER_BIN=/Users/daniilvolkova/.local/bin/slither npm run security:slither",
+      "freshRunInitiallyBlocked": true,
+      "initialReasons": "Two new High balance warnings in SponsoredFeeRouter.forward and two deliberately changed existing source/test pins",
+      "report": "/var/folders/xq/30h4jqv52kn_4l240v64nz1c0000gn/T/bert-slither-high-3dWmnl/slither.json",
+      "reportSha256": "ea46a9348087730a647a3ffa6cdc1309caea2a4a951a5778dca2b0b397350bd5",
+      "total": 263,
+      "High": 33,
+      "Medium": 23,
+      "Low": 96,
+      "Informational": 111,
+      "Critical": 0,
+      "previousHighFingerprintsUnchanged": 31,
+      "manuallyReviewedNewHigh": 2,
+      "newGroup": "B11",
+      "reviewedFunction": "SponsoredFeeRouter.forward",
+      "review": "Guarded fixed-destination transfer; pending-entitlement bound; full liability coverage; effects before interaction; exact balance assertions; rollback/callback tests; trusted USDC and canonical source identity assumptions remain",
+      "suppressed": false,
+      "postReviewGate": "Passed --report against the same freshly generated report and current pinned source; this recheck did not rerun Slither",
+      "pinnedFiles": 133,
+      "addedPins": 9,
+      "changedPins": [
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol",
+        "test/V4/CommunityRequest.fully.ts"
+      ],
+      "otherSeverityResultsCleared": false
+    },
+    "evmSizes": {
+      "SponsoredRevenueRequestRegistry": { "creation": 47398, "creationWithArguments": 47494, "runtime": 16302 },
+      "SponsoredFeeRouter": { "creation": 6325, "creationWithArguments": 6453, "runtime": 5345 },
+      "limits": { "creationWithArguments": 49152, "runtime": 24576 }
+    },
+    "legacyTreasuryAndFundingPoolSourceDiff": "empty; neither source modified",
+    "kernelAndJuryAbiRegression": "passed unchanged historical fingerprints"
+  },
+  "coverage": [
+    "Reciprocal immutable registry/router binding and rejection of mismatched terms/token/rate",
+    "All three actual decision modes settle three milestones and pay actual Treasury beneficiary",
+    "Commission on accepted gross only; no application/refund fee; unused budget refunds intact",
+    "Cumulative floor rounding including zero-net micro-stage; partial completion/termination",
+    "Duplicate and pre-relayed collection; multiple canonical escrows; foreign-root receipts remain surplus",
+    "Donation and zero/over-entitlement forwarding; no sweep allowance",
+    "Blocked router versus executor/refunds; blocked Treasury versus collection; retry and rollback",
+    "Tax/surcharge rejection; real reentrancy guard selectors; custody shortfall",
+    "Creation/runtime limits with deployment arguments and event/interface parity"
+  ],
+  "limits": [
+    "Local EDR only, no fresh public receipt, native USDC, fork or browser acceptance",
+    "Actual Treasury deployed locally; V2 source in this integration fixture is an explicit zero-entitlement mock",
+    "Approved existing public Treasury identity/token/payees must still be verified during rollout",
+    "Registry constructor/code identity and token behavior remain trust assumptions",
+    "Open policy decision: ultimate Treasury payees are not automatically excluded from Jury/Community voting; immediate fee receiver is now the router",
+    "No public deployment tooling, canonical V4 addresses, UI/indexer/Console integration or final contract acceptance",
+    "No built-in arbitration; no independent audit or mainnet safety claim"
+  ],
+  "publicWrites": false,
+  "gitCommitPushOrPr": false
+}

@@ -27,6 +27,13 @@
     implementation, maintenance, upgrade, Treasury and reopening phases.
     Persistent transaction journal; no automatic revenue activation.
     See `docs/V2.4-CONTROLLED-ROLLOUT.md` before any public send.
+20. `scripts/deploy/rollout-v4.mjs` - read-only preflight/verification for new
+    isolated V4 infrastructure; `rollout-v4.ts` is the explicit-send entry point.
+    `export-v4-client-release.mjs` verifies the same completed journal and exports
+    an exclusive review-candidate TS manifest with public signatures still OFF.
+    Fourteen journaled creations, fixed nonce plan, compiler/runtime/receipt pins,
+    new snapshot Factory only; no existing upgrades or Pool allowlist mutations.
+    See `docs/V4-CONTROLLED-ROLLOUT.md`; public client activation remains separate.
 
 **Local E2E**
 1. `scripts/local/mint-v3-test-usdc.ts` - mint MockUSDC to local Hardhat test wallets only
@@ -50,7 +57,29 @@
    `REVENUE_GRAPH_FIXTURE=true` selects a separate fresh MockUSDC chain/port/output
    for real Graph Node replay/reorg; see `docs/V2.4-GRAPH-ACCEPTANCE.md`.
 
+**Security**
+0. `node scripts/local/report-v4-dependency-decisions.mjs` - validate the latest
+   Mocha/Graph regression evidence and exact owner-approved Arc Testnet dependency
+   exception. Changed inputs require renewed review, not automatic acceptance.
+   This is not mainnet approval or a transaction sender.
+1. `npm run security:slither` - clean local compile, pinned Slither scan and
+   source-matched High review gate; raw findings remain visible. No auto-baseline
+   refresh or public transaction. `npm run test:slither-gate` tests the checker.
+   See `docs/SLITHER-HIGH-REVIEW-2026-12-02.md` for trust limits and report-only mode.
+2. `node scripts/security/v4-documentation.mjs` - after a clean compile, check V4/new
+   snapshot-origin NatSpec coverage and dated pre/post Solidity-token/ABI equivalence.
+   For the current reviewed coverage-compatible origin program, explicitly add
+   `--baseline docs/security-reports/v4-coverage-code-baseline-2026-12-03.json`.
+   `node --test scripts/security/v4-documentation.test.mjs` checks the validator.
+   See `docs/V4-NATSPEC-REVIEW.md`; future logic changes require an explicit snapshot
+   review, not an automatic baseline refresh. No signer or public RPC is used.
+
 **Docs**
+0. `node scripts/local/report-v4-final-candidate.mjs YYYY-MM-DD` - validate fresh
+   local candidate evidence, including explicit open npm findings. After review,
+   `node scripts/local/freeze-v4-candidate.mjs YYYY-MM-DD` records worktree file
+   hashes across Core/frontend/Console; `--check` refuses input drift. Neither
+   command stages files, sends public transactions or authorizes publication.
 1. `scripts/deploy/docs_deploy/DEPLOY.md` - deployment guide
 2. `scripts/deploy/docs_deploy/V3_DEPLOY.md` - V3 deployment and V2 integration guide
 

@@ -197,7 +197,7 @@ export async function deploySystem(): Promise<any> {
     await usdc.mint(signer.address, ethers.parseUnits("100000", 6));
     await usdc
       .connect(signer)
-      .approve(await fundingPool.getAddress(), ethers.MaxUint256);
+      .getFunction("approve")(await fundingPool.getAddress(), ethers.MaxUint256);
   }
 
   return {

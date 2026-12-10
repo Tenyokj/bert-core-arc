@@ -9,6 +9,8 @@
 
 # Hardhat Build Artifacts
 /artifacts
+/.artifacts-deployment-size
+/.cache-deployment-size
 
 # Hardhat compilation (v2) support directory
 /cache

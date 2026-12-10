@@ -1,0 +1,30 @@
+{
+  "id": "V4-DEPENDENCY-TESTNET-2026-12-10",
+  "date": "2026-12-10",
+  "decision": "Owner explicitly selected limited Arc Testnet with the stated conditions in chat; not a cryptographic signature",
+  "chainId": 5042002,
+  "mainnetApproved": false,
+  "realAssetsApproved": false,
+  "publicTransactionsAuthorized": false,
+  "conditions": [
+    "Arc Testnet only; no mainnet or real assets",
+    "Reviewed configurations and upstream URLs only",
+    "No keys in CI or unreviewed code",
+    "No advisory dismissal or claim that libraries are safe"
+  ],
+  "reviewTriggers": [
+    "Any dependency lockfile change",
+    "Any new advisory or newly demonstrated exposure",
+    "Different network or real funds",
+    "Before a subsequent release"
+  ],
+  "lockfiles": {
+    "core": "380bb92d93d3c1df6f1bbe0458c7d8cae9b169e2b52466fd5d40aafdd223394e",
+    "front": "49ff5b8c07fbdb361598f6fd6dc64670e6fb88f7bad734fe2b15555ccefea9cc",
+    "console": "f19f9de3f8ef5c4a26c1f07831d6c0347d486ec104b759c741208a37c44691ed",
+    "graph": "0cb687f1ebc94d407786516381d3c71dedf931aa8a6d413bddd2eb16aa5ece5c"
+  },
+  "auditSnapshot": "docs/security-reports/v4-dependency-decisions-2026-12-10.json",
+  "auditSnapshotSha256": "9fd3fbc5a6331cfde4e584afcada5b772cffe663fa6ba9a6b548b3801c1febee",
+  "note": "Only the exact reviewed dependency snapshots. Other contract/deployment/indexer/native-pilot release gates still apply."
+}

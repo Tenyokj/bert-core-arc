@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "status": "local-membership-snapshot-and-constructor-readability-not-deployed",
+  "baseline": "171a946",
+  "compiler": {
+    "version": "0.8.28",
+    "optimizerRuns": 200,
+    "evm": "prague",
+    "cleanCompiledFiles": 95
+  },
+  "tests": {
+    "corePassing": 357,
+    "newSnapshotCases": 13,
+    "v4CasesUnchanged": 75,
+    "cohortModelTransitions": 48,
+    "scopedTypescript": "passed",
+    "callbackGuard": "ReentrancyGuardReentrantCall() on real Hub deposit and withdrawal",
+    "coreLog": "/tmp/bert-membership-snapshot-core-2026-12-02.log",
+    "focusedPassing": 88,
+    "compileLog": "/tmp/bert-snapshot-final-clean-compile-2026-12-02.log"
+  },
+  "compatibility": {
+    "legacyAbiEqual": true,
+    "legacyAbiSha256": "a2541d91ef52b5e7eaffb775c66388a1e6df18b503d5c717bcb8f021c6722e19",
+    "baseRuntimeBytesBefore": 6825,
+    "baseRuntimeBytesAfter": 6880,
+    "snapshotRuntimeBytes": 9064,
+    "snapshotInitcodeBytesExcludingArgs": 11690,
+    "helperRuntimeBytes": 12406,
+    "helperInitcodeBytes": 12434,
+    "previousV4SourceHashesMatch": 14,
+    "legacyDeployerAndPublicConfigUnchanged": true,
+    "changedV4Source": "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol: constructor guards grouped without ABI/rule change",
+    "registryInitcodeBytesExcludingArgs": 46049
+  },
+  "slither": {
+    "version": "0.11.6",
+    "contracts": 118,
+    "detectors": 102,
+    "success": true,
+    "exitCode": 255,
+    "total": 238,
+    "impact": {
+      "High": 24,
+      "Medium": 23,
+      "Low": 86,
+      "Informational": 105
+    },
+    "snapshotOwnSource": {
+      "unused-return:Medium": 3
+    },
+    "baseSource": {
+      "reentrancy-no-eth:Medium": 1,
+      "reentrancy-events:Low": 2
+    },
+    "helperOwnSource": 0,
+    "triage": "V4-SNAPSHOT-SECURITY-REVIEW.md; not a clean or independent audit",
+    "report": "/tmp/bert-snapshot-final-clean-slither-2026-12-02.json",
+    "reportSha256": "affce96a1980c6d9420d3aa5a8b0ad6739381a5132717c057fec68567bb0cf11",
+    "cleanCompile": true
+  },
+  "sourceSha256": {
+    "contracts/BERT/V3/modules/CommunityMembershipModule.sol": "9f380725b0202724c269d1c5552ec11b6d65c3a2871a1b06a4ce586852290cdd",
+    "contracts/BERT/V3/modules/CommunityMembershipSnapshotModule.sol": "53e88e618c6514c170f1787cfca1b42e1bcca0c1ff279f1e00fb66d9890a5648",
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshot.sol": "2569b8b26008690b47766a1af1c53ba563e5d4e9ac7751103c2b8e4bd63a8dfa",
+    "contracts/BERT/V3/utils/CommunitySnapshotErrors.sol": "989ba8dec14add4d796fa9dbd15fdd75dab9f20dbc7841599a119a84e9c3a2ae",
+    "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol": "bcb358150ba19d49fd5e3edf17807dc8d3981e276770f08adbb1730759a60f7e",
+    "contracts/Mocks/MockSnapshotLifecycleHub.sol": "6b27a2bd6ea833e5191c60075d24a775be824183f6fe3528752556cf2095cd8d",
+    "test/V3/CommunityMembershipSnapshot.fully.ts": "b01fd4fed5bf722d549a52b5e118dada1b1d06b829433fea4f66d99576977713",
+    "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol": "c2d11feeec25c95705f307dc99159aca6155d87883152f91d9fe8cf4aa87e765",
+    "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol": "b9151391a468726edab020bd6906739d928a2a224ab9d06a0f816e6a4281a4c9",
+    "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol": "eeac7dfe541296d318f9c34d1d1f4c16d06c870fb0a8ca5bc6af8de13aefed03",
+    "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol": "3ccd87534ace63a419287201bc0e34b5ecb4bc4184ca4fd7508c70dc8a1112ba",
+    "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol": "7563d65d392fff294471ef570c4c467bef948aae05c025718d22df1172447304",
+    "contracts/BERT/V4/interfaces/ISponsoredRequest.sol": "15cc3cca7d8887765d08a925b74fa1adbe39138a377a4069998a0db8a270e727",
+    "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol": "e31ae954450164fedeacdd38f87edce1d739d5ac38919c7e22578f2971f2e3d1",
+    "contracts/BERT/V4/libraries/V4Types.sol": "4f2ec37491e5f98d036d49886242adf69858756c465296ef22fa510e754820c0",
+    "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol": "1ba01e9257d022006c2ef4a0e9acf7384506d2a90a82e5cee3c3d3e316ba9bbf",
+    "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol": "2b1ad324a8b8d52f3d0199987c62c821df635ce5258b3a5c1e14c95abdf2dbb0",
+    "contracts/BERT/V4/requests/SponsoredRequest.sol": "e3bb706118ae28456d25f46720dbe01e153750bb270bfe759469beb78ed18ae3",
+    "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol": "b3e33a9f793322f5bc727ec372c62be52c9b93f46daf975dae3a58aa376fa370",
+    "contracts/BERT/V4/utils/EscrowEnums.sol": "698718712ceb14d33db0d343bc508e7e167e6fac6df01681154b1a09f405770c",
+    "contracts/BERT/V4/utils/RequestEnums.sol": "f204cf4489ae709523569537277f53d3fac162d6945c1583c750f931c520b369",
+    "contracts/BERT/V4/utils/V4Errors.sol": "39fdfb20918d688302d94559768c985e48c1369ab7d2874424358b0098b340f4",
+    "test/V4/SponsoredMilestoneEscrow.fully.ts": "4b8ce0a0bc12bed4bf253e7418fe8d2869358f66d7694f54799add9a25b0d036"
+  },
+  "limits": [
+    "Community mode still rejected: no authorization adapter, ballots or conflict-adjusted quorum",
+    "Historical eligibility is address-based and survives later exit/stake withdrawal",
+    "Existing immutable Communities cannot be backfilled or upgraded by this extension",
+    "No public deployment, config change, commit, push or token transfer",
+    "No independent audit, browser/Graph/fork/public acceptance or fresh npm audit"
+  ]
+}

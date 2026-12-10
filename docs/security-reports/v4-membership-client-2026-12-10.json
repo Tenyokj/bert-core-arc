@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-10",
+  "scope": "Isolated production-browser snapshot setup and Member onboarding/exit; local 31337, real compiled contracts, MockUSDC, injected TEST wallet",
+  "frontendTests": 321,
+  "setup": {
+    "scope": "Local 31337/MockUSDC/injected TEST wallet, production-browser setup",
+    "setupReceipts": [
+      {
+        "step": "reserve",
+        "hash": "0x99426a4899f64b97e850814dc61e5cd065da784f7ce7979b2758ccfff5d206b2"
+      },
+      {
+        "step": "hub",
+        "hash": "0xd74fec834bed9494e8aa5709f06b1a92092e640757a6a33661f6a8fc442c68af"
+      },
+      {
+        "step": "activate",
+        "hash": "0x251006a4cb53f198bf715df90623eaa3b85f2b9dfba4e96b5dbe793812ef0569"
+      }
+    ],
+    "factory": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+    "origin": "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+    "hub": "0x7e2d5FCC5E02cBF2b9f860052C0226104E23F9c7",
+    "communityId": "2",
+    "checks": [
+      "Invalid Hub config rejected before reservation",
+      "Three distinct UI transactions",
+      "Lost Hub response/reload/wrong hash/exact read-only recovery",
+      "No duplicate Hub send",
+      "Canonical Factory activation and origin membership",
+      "Mobile without horizontal overflow"
+    ],
+    "errors": []
+  },
+  "membership": {
+    "scope": "Local 31337/MockUSDC/injected TEST wallet, production-browser Member entry and exit",
+    "receipts": [
+      {
+        "kind": "revoke",
+        "hash": "0xfa5090ae085a8580dce5e6affc33b6e35253256d26e52e7951c87d815a724b74"
+      },
+      {
+        "kind": "approve",
+        "hash": "0xbb8af8bf01f6425ea89d503217305659def8a454e38a2907aaa31e9ff5a78fa7"
+      },
+      {
+        "kind": "join",
+        "hash": "0x4bfbe027200c9a5843249266d3fb3f0c5b0ab96f75535654ef1d1159410ed143"
+      },
+      {
+        "kind": "approve",
+        "hash": "0xfeaa53dd569fa7c992ad27d4b323bcc5dc5c7e3a1b4e8d9d2732aa2a07a99e8c"
+      },
+      {
+        "kind": "join",
+        "hash": "0x405443d3000c0d373afded835ffef6c35b9eac606338a82d89b6963dca60bc7b"
+      },
+      {
+        "kind": "approve",
+        "hash": "0x632dfa3d7cbe62de649c38d063773e21c5a8e695b6fc5ac3bc4f859102e9c79b"
+      },
+      {
+        "kind": "join",
+        "hash": "0x60a706a1bfb8252b8eda66c63041b351b2ca23e93b35bd1dee2b19bda60f8965"
+      },
+      {
+        "kind": "approve",
+        "hash": "0x55fc70dbc5613f5b820acb6edfc649426e3f9078f5fb0f865da19b331abac92d"
+      },
+      {
+        "kind": "join",
+        "hash": "0xcba6e0d7a78fe3255649d89c2dafc9d6c97e8af8fe55162206b4067f0c056820"
+      },
+      {
+        "kind": "approve",
+        "hash": "0xddddba1154509cd45c396128cbdfa746a31ad9fb40d1b9de6f4db5f86a2072bf"
+      },
+      {
+        "kind": "join",
+        "hash": "0x5aebed77fa4eb51fb53bb7eff1a286261d96ed1c09a7bc78dbe2975e4ed24bd2"
+      },
+      {
+        "kind": "approve",
+        "hash": "0x4409f6b6566d76318837869e81408919d8ecda985661048ee4564781b6ea99d9"
+      },
+      {
+        "kind": "join",
+        "hash": "0xc2dfc6b39f2e6be9c31cefecf76b56f6805517fb9497316c0b29ce47b522af1e"
+      },
+      {
+        "kind": "approve",
+        "hash": "0x516332f2b7f3d9b5b691be8aca6cfdfeca2ea4c3ffa733902729876599832d61"
+      },
+      {
+        "kind": "join",
+        "hash": "0xac388089e04fe6ecd7a3c4b0013813bc757237bf256024c3195c0dff07b5a086"
+      },
+      {
+        "kind": "approve",
+        "hash": "0x21466757576cfd4949267a9df4276bf26b787627e9e1b9fd6959fb94c8d78f7c"
+      },
+      {
+        "kind": "join",
+        "hash": "0x2d6d21a604687424121e7b0f6a5d271738945c438ed10a39a10c880fa00b61c2"
+      },
+      {
+        "kind": "approve",
+        "hash": "0x35db1afcaf723fefe9c669def0e773b2d537a0f13bd1c94579dabdaf87802387"
+      },
+      {
+        "kind": "join",
+        "hash": "0xbbb9746bf8f5150061bc2a2a04688dac4e7ae44490c9bb4ac972e9151f757c60"
+      },
+      {
+        "kind": "requestExit",
+        "hash": "0x519f48776bb3e882320b631c6bd88e986fe58be774588e7c6295f2ff3d127600"
+      },
+      {
+        "kind": "finalizeExit",
+        "hash": "0xf167ffc30c94838bcb2c4e01aaedcedd758100c81c560ab50fa937cb1c755a05"
+      }
+    ],
+    "hub": "0x7e2d5FCC5E02cBF2b9f860052C0226104E23F9c7",
+    "membersJoinedThroughUI": 8,
+    "snapshotSetupReceipts": 3,
+    "checks": [
+      "Forged Hub and governance role rejected before approval",
+      "Explicit revoke of wrong allowance",
+      "Separate exact approval and join for eight independent Members",
+      "Lost join response/reload/wrong hash/exact read-only recovery, no resend",
+      "Approval never auto-joins and no residual allowance after joins",
+      "Separate probe exit request, early return blocked, active-time cooldown then actual stake return",
+      "Lost stake-return response recovered without duplicate sends",
+      "New Treasury retains eight Member stakes and old Treasury custody is untouched",
+      "Mobile without horizontal overflow"
+    ],
+    "errors": []
+  },
+  "inputs": {
+    "frontend-tests": {
+      "sha256": "412a740a10778aa3a09edba18ddaf18fc633b57d1b2abff418c544e987b56fb9",
+      "modifiedAt": "2026-12-10T12:32:53.180Z"
+    },
+    "membership-browser": {
+      "sha256": "ea7520c07d3090e6c5d39c19825c878b0123027e8ecb7315a31b94a5957ae534",
+      "modifiedAt": "2026-12-10T12:33:46.013Z"
+    },
+    "setup-browser": {
+      "sha256": "aefc148fbb413935a94d3040607458187a58111b1b33efe031b8be360f41b641",
+      "modifiedAt": "2026-12-10T12:33:19.040Z"
+    }
+  },
+  "sources": {
+    "src/lib/v4-snapshot-create.ts": "d867813e67cbfc370b61fb1dc073f53b25656bf3ce47b1674fc577edc4676031",
+    "src/lib/v4-snapshot-membership.ts": "94ee3ae3322a70892fbf57eef17ed8cfd58c9f5c4ac051ae1232969416fbacac",
+    "src/components/v4/SnapshotMembership.tsx": "28bce81731c29537e12b1403fdde4d140cac920918484fc0c60140cda49f2724",
+    "src/components/v4/SnapshotCommunityCreate.tsx": "487cb4d290d803ddc0322b0f1c45665f4077de64286c2421f887cb75fc030086",
+    "src/components/v4/SponsoredCommunityCreate.tsx": "5f3ee13c5d5a39aabb292b0a5e0f0aa14a049f0ebae19bbdf0c67aff7f6cfcf3",
+    "src/app/(dapp)/v4/community/[hub]/membership/page.tsx": "2e8cc29c1b0210dc9e0b607a043e76427d5c3eb00384393a29b0fc426eb3565a",
+    "scripts/v4-snapshot-membership.test.mjs": "4134d135a2b440d858ac2de99e3f122f9cec654515108bbc26035846cc68cd4e",
+    "scripts/e2e/v4-community-local.mjs": "b968a4cc1557f18d5e77cc143b1ebd28306aade73eeda7cfbf62e2fa615434d1"
+  },
+  "oldV3RoutingChanged": false,
+  "publicManifestInstalled": false,
+  "publicTransactionsSent": false,
+  "limitations": [
+    "Minting, verification and infrastructure are local fixtures, not a faucet/backend or native Arc/MetaMask acceptance.",
+    "This bounded run is not a fresh complete 42-action V4 order, full Core coverage, Slither or Graph/Console replay.",
+    "Only future snapshots can include newly joined Members; existing order electorates are unchanged.",
+    "Public deployment/manifest review, source verification, indexing and native-token pilot remain separate release gates."
+  ]
+}

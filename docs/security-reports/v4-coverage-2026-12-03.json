@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-03",
+  "status": "coverage-blocker-fixed-local-cross-layer-regressions-pass-final-comprehensive-acceptance-open",
+  "originalFailure": {
+    "passed": 411,
+    "failed": 30,
+    "sharedOriginSetupFailures": 28,
+    "incorrectInstrumentedSizeAssertions": 2,
+    "interpretation": "A coverage compatibility defect, not30 independent business-logic defects. Previous441 passing referred only to an ordinary run; coverage had not been verified."
+  },
+  "fix": {
+    "origin": "One/two compiler-linked immutable STOP-prefixed containers, bounded24575 payload each. Exact reassembly, helper runtime hash and full49152 Hub initcode cap retained. No caller-chosen bytecode, import, delegatecall or admin override.",
+    "sizeChecks": "Mandatory assertions use an isolated uninstrumented build with the same compiler settings. Child strips inherited HARDHAT globals; rejects instrumented sources and ABI mismatch. Normal revenue tests compare prepared initcode with actual sent deployment data.",
+    "noTestsSkipped": true,
+    "noCoverageFilesExcluded": true,
+    "defaultUnlimitedSizeAdded": false,
+    "financialLogicChanged": false,
+    "publicDeploymentsChanged": false,
+    "compilerTarget": "Existing solc0.8.28/Prague; MCOPY requires Cancun-or-newer target"
+  },
+  "verification": {
+    "coverage": {
+      "command": "npx hardhat test --coverage",
+      "passed": 444,
+      "failed": 0,
+      "log": "/tmp/bert-v4-coverage-all-final.log",
+      "logSha256": "462c7b2d7621000ec316aa1829b85e9a0d955bf228b594ed87fd11ce3f6a1834",
+      "reportedLinePercent": 92.19,
+      "reportedStatementPercent": 89.65,
+      "scope": "Hardhat project report, including mocks; not full branch coverage, independent audit or deployment/gas proof",
+      "lcov": "coverage/lcov.info",
+      "lcovSha256": "1592f842cb41c7091c0ed6bc7e8d99d600c6d7776d082c0cd9619e345fc3662a",
+      "html": "coverage/html/index.html",
+      "selectedFileLineCoverage": {
+        "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol": {
+          "linesFound": 213,
+          "linesHit": 210,
+          "linePercent": 98.59
+        },
+        "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol": {
+          "linesFound": 7,
+          "linesHit": 5,
+          "linePercent": 71.43
+        },
+        "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol": {
+          "linesFound": 91,
+          "linesHit": 91,
+          "linePercent": 100
+        },
+        "contracts/BERT/V4/requests/SponsoredRequest.sol": {
+          "linesFound": 240,
+          "linesHit": 234,
+          "linePercent": 97.5
+        },
+        "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol": {
+          "linesFound": 76,
+          "linesHit": 76,
+          "linePercent": 100
+        },
+        "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol": {
+          "linesFound": 81,
+          "linesHit": 77,
+          "linePercent": 95.06
+        },
+        "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol": {
+          "linesFound": 6,
+          "linesHit": 5,
+          "linePercent": 83.33
+        },
+        "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol": {
+          "linesFound": 102,
+          "linesHit": 97,
+          "linePercent": 95.1
+        },
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol": {
+          "linesFound": 12,
+          "linesHit": 12,
+          "linePercent": 100
+        },
+        "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol": {
+          "linesFound": 207,
+          "linesHit": 192,
+          "linePercent": 92.75
+        },
+        "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol": {
+          "linesFound": 22,
+          "linesHit": 22,
+          "linePercent": 100
+        },
+        "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol": {
+          "linesFound": 9,
+          "linesHit": 8,
+          "linePercent": 88.89
+        }
+      }
+    },
+    "ordinary": {
+      "command": "npx hardhat test",
+      "passed": 444,
+      "failed": 0,
+      "log": "/tmp/bert-v4-coverage-plain.log",
+      "logSha256": "da98d047fa89c62feed79d3101b9327f945d9b32a533a0b94e3f24785ff1f411",
+      "networkSizeLimitsEnabled": true
+    },
+    "addedCases": [
+      "empty/oversized code container rejection even under coverage unlimited-size defaults",
+      "exact payload word boundaries and24575-byte maximum, STOP nonexecution",
+      "exact linked Hub reconstruction from one/two bounded containers and real origin birth"
+    ],
+    "typescript": {
+      "exitCode": 0,
+      "scope": "isolated compiler config, deployment-artifact harness and changed V3/V4 tests"
+    },
+    "nodeUnitTests": {
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "log": "/tmp/bert-v4-coverage-node.log",
+      "logSha256": "aa48c27564312722707467ff53f082ea309346b8e07affc590a5bbbd927a7770"
+    },
+    "natspec": {
+      "files": 38,
+      "declarations": {
+        "ContractDefinition": 31,
+        "FunctionDefinition": 238,
+        "VariableDeclaration": 184,
+        "EventDefinition": 45,
+        "ErrorDefinition": 46,
+        "StructDefinition": 5,
+        "EnumDefinition": 5
+      },
+      "errors": [],
+      "baseline": "docs/security-reports/v4-coverage-code-baseline-2026-12-03.json",
+      "intentionalProgramDelta": [
+        "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol"
+      ],
+      "previousSnapshotsPreserved": true
+    },
+    "releaseArtifactSizes": {
+      "CommunityHub": {
+        "creationBytes": 24137,
+        "runtimeBytes": 18833
+      },
+      "CommunitySnapshotHubDeployer": {
+        "creationBytes": 43112,
+        "runtimeBytes": 4252
+      },
+      "SponsoredCommunityRequest": {
+        "creationBytes": 20742,
+        "runtimeBytes": 13165
+      },
+      "SponsoredCommunityRequestRegistry": {
+        "creationBytes": 22129,
+        "runtimeBytes": 21871
+      },
+      "SponsoredRequestRegistry": {
+        "creationBytes": 46138,
+        "runtimeBytes": 15952
+      },
+      "SponsoredRevenueRequestRegistry": {
+        "creationBytes": 48165,
+        "runtimeBytes": 17048
+      }
+    }
+  },
+  "slither": {
+    "freshReport": "/var/folders/xq/30h4jqv52kn_4l240v64nz1c0000gn/T/bert-slither-high-5Xg6TH/slither.json",
+    "reportSha256": "46576ea6906dfeed52a9a533ff4e9afe73b55bda0272258a6733818108ce13bb",
+    "High": 33,
+    "Medium": 23,
+    "Low": 100,
+    "Informational": 113,
+    "Critical": 0,
+    "total": 269,
+    "allHighIdsAndFingerprintsUnchanged": true,
+    "delta": "Changed deployHub assembly Informational plus one new bounded mcopy-helper Informational, net+1. No added High/Medium/Low",
+    "gate": {
+      "reviewedHigh": 33,
+      "reviewGroups": 17,
+      "pinnedFiles": 145,
+      "postManualReviewErrors": [],
+      "suppliedReportModeDoesNotRerunScan": true
+    },
+    "independentAudit": false
+  },
+  "remaining": "Final comprehensive contract threat/invariant acceptance is still open; client/indexer/Console and public rollout are later gates.",
+  "publicTransactions": 0,
+  "gitCommitPushReleasePerformed": false
+}

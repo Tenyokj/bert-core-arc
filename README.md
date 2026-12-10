@@ -8,6 +8,8 @@
 
 # BERT
 
+Current Solidity reference: [all contracts, interfaces, libraries and utilities](contracts/BERT/docs_contracts/README.md), organized into V2/shared, V3 and V4. The catalogue is generated from exact current compiler input and checked with `npm run docs:contracts:check`; it is source documentation, not evidence that local V4 is publicly deployed.
+
 BERT is programmable stablecoin-native funding infrastructure for transparent grant allocation, treasury coordination, and milestone-based capital release.
 
 Explore indexed testnet activity in [BERT Console V0.1.0 Beta](https://bertdao-console.vercel.app) ([source](https://github.com/Tenyokj/bert-console-arc)). The console is read-only; contract state and transaction receipts remain authoritative.
@@ -23,9 +25,55 @@ the deployment manifest; the pre-V2.4 snapshot is retained separately for histor
 The [release configuration/runbook](docs/V2.4-RELEASE-CONFIGURATION.md) records
 owner-selected testnet terms and offline validation; it is not public-write approval.
 
+Local development, **not deployed**: [V4 Sponsored Requests](docs/V4-SPONSORED-REQUESTS-SPEC.md)
+targets organizer/jury/community-selected work with milestone payments. An isolated
+delivery kernel, immutable Jury policy and prefunded Organizer/Jury request selection
+exist locally. A separate [historical Membership extension](docs/V4-COMMUNITY-SNAPSHOT.md)
+now records the complete eligible electorate for new Communities; Community
+ballots/quorum are implemented locally through the separate
+[Community-sponsored policy and fixed-origin path](docs/V4-COMMUNITY-POLICY.md).
+The client, separate Graph indexer and read-only Console are implemented and
+tested locally; public infrastructure/client activation are not deployed.
+Existing public Communities are unchanged.
+The [V4 fee policy/router](docs/V4-PROTOCOL-REVENUE.md) is implemented locally:
+owner-approved testnet commission is 3% of accepted gross, all V4 fee to the existing
+Treasury. No public V4 deployment or change to V2.4 economics is implied.
+The [NatSpec pass](docs/V4-NATSPEC-REVIEW.md) covers V4 and its new snapshot/origin
+dependencies, with unchanged-token/ABI checks. The final
+[local contract acceptance](docs/V4-CONTRACT-ACCEPTANCE.md) is complete: 456 ordinary
+and 456 coverage tests passed in that dated contract acceptance. Subsequent client/
+indexer checks are local, not a public rollout. The new
+[controlled rollout tooling](docs/V4-CONTROLLED-ROLLOUT.md) creates isolated
+infrastructure without upgrading old Factories or changing the Pool allowlist.
+The [5 December bounded client QA](docs/V4-CLIENT-QA.md) passes 459 ordinary and
+459 coverage tests, production-browser Organizer/Jury/Community scenarios and
+actual Graph/reorg/replay/Console integration. It is local, not a public release.
+The subsequent [release-guard regression](docs/security-reports/v4-release-guard-2026-12-05.json)
+adds chain-bound Arc intents and a verified manifest exporter, with 309 frontend
+tests and repeated local production-browser flows. Its shipped public manifest
+remains null. The [snapshot Community creation client](docs/V4-SNAPSHOT-CREATION-CLIENT.md)
+now implements three separate setup transactions and exact-hash recovery locally.
+The subsequent Member UI entry/exit rehearsal on 10 December passed with 321
+frontend tests and 3 setup +21 membership receipts; public rollout remains pending.
+Old V3 Factory routes/defaults are unchanged. The separate complete
+order rehearsal retains its 6 December evidence date, not a fresh 10 December run.
+The subsequent owner-approved beneficiary-conflict fix intentionally changes local
+V4 logic/API: fixed Treasury payees cannot review through Jury/Community voting.
+Historical documentation-only evidence is preserved separately from this change.
+Coverage and deployment-size checks are [separate mandatory checks](docs/TESTING.md#v4-coverage-and-deployment-size-checks):
+all scenarios run under instrumentation, while actual EVM sizes use uninstrumented
+artifacts. Hub-origin code storage remains bounded and exact-byte verified.
+See the [kernel review](docs/V4-KERNEL-SECURITY-REVIEW.md) and
+[Jury review](docs/V4-JURY-SECURITY-REVIEW.md). The current layout/selection review is
+[here](docs/V4-REQUESTS-SECURITY-REVIEW.md); earlier reports preserve pre-refactor evidence.
+Public V2/V3 deployments and settings are unchanged; no arbitration or mainnet release is promised.
+The [cross-layer High review](docs/SLITHER-HIGH-REVIEW-2026-12-02.md) explains all
+reviewed raw High results, explicit authority assumptions and the reproducible
+`npm run security:slither` local gate. Passing it is not an independent audit.
+
 The protocol keeps proposal intake, voting rounds, treasury accounting, and staged grant distribution onchain. Economic flows are USDC-native: proposal deposits, vote commitments, treasury balances, reserve accounting, and grant payouts all settle in USDC-compatible units.
 
-The voting model can enforce a configured verification-attestation gate through a dedicated verifier contract. Voting remains capital-weighted in USDC, and the configured per-pledge cap applies when enabled. Current testnet Demo attestations are not proof of personhood; the planned production policy is described below.
+The V2/V3 voting model can enforce a configured verification-attestation gate through a dedicated verifier contract. V2/V3 funding votes are capital-weighted in USDC, and the configured V2 per-pledge cap applies when enabled. V4 Community decisions instead use one eligible historical Member address per vote, not USDC weight. Current testnet Demo attestations are not proof of personhood; the planned production policy is described below.
 
 ## Verification By Network
 
@@ -111,58 +159,251 @@ The V2 model is not a pooled tournament where a voter who backed a losing idea s
 3. `FundingPoolUpgradeable` is the USDC treasury and accounting layer.
 4. `GrantManagerUpgradeable` coordinates claim flow and milestone-based releases.
 5. `RolesRegistryUpgradeable` and `RolesAwareUpgradeable` enforce protocol permissions.
-6. `PoPVerifierUpgradeable` stores trusted backend-signed verification attestations used by voting access control.
-7. [BERT V3 Community Layer](contracts/BERT/V3/README.md) is the current modular Community implementation. The previous testnet implementation is archived under `legacy/V3_0`.
+6. `PoPVerifierUpgradeable` stores trusted backend-signed verification attestations used by configured access gates.
+7. `ReputationSystemUpgradeable` tracks outcome-linked reputation; `VoterProgressionUpgradeable` records individually claimed winning participation and can grant V2 curator/reviewer roles. Neither is a Treasury balance or a V3/V4 membership grant.
+8. `ProtocolRevenueTreasury` is the separate immutable, fixed-payee revenue distributor, not an unrestricted withdrawal route from the FundingPool.
+9. [BERT V3 Community Layer](contracts/BERT/V3/README.md) isolates each Community's Hub, membership, proposals, voting, winner snapshots, milestone execution and Treasury. The previous implementation is archived under `legacy/V3_0`.
+10. [BERT V4 Sponsored Requests](contracts/BERT/V4/README.md) is a locally accepted, not publicly deployed layer for prefunded briefs, competing applications, three selection/review modes and isolated milestone delivery.
 
-## V3 Architecture At A Glance
+## Complete BERT Ecosystem Architecture
+
+**Source map, 5 December 2026, not a fresh live-health check.** V2.4 and V3.2.1
+are the recorded public Arc Testnet releases. V4 contracts and the new historical
+Membership/origin path, V4 UI and indexing are local candidates. Public rollout,
+verified public provenance, client activation and native-USDC pilot remain open.
+Older immutable Communities retain their original code, not the newest rules.
+
+Solid arrows below are labelled calls, authority or asset paths, not all money
+transfers. Dotted arrows denote reads, dependencies or future integration; the
+edge labels distinguish them. Blue nodes are existing products/public contract
+families, violet nodes are local V4 candidates, and dashed grey nodes are pending
+public client/indexer activation (World ID remains planned). **A link does not
+merge custody or grant permissions.**
+
+For readable layer-by-layer diagrams, exact trust/custody boundaries and code/doc
+links, open the [expanded architecture guide](docs/ARCHITECTURE.md).
 
 ```mermaid
 flowchart TB
-    user[Community creator, Admin, Validator, or Member]
-    dapp[BERT Next.js dApp]
-    backend[Verification backend\nDemo PoP on Arc Testnet\nWorld ID on planned mainnet]
+    people["Builders, voters, Members<br/>organizers, applicants and reviewers"]
+    operators["Protocol operators<br/>and upgrade authorities"]
 
-    subgraph arc[Arc Testnet: EVM execution and USDC settlement]
-        factory[CommunityFactory]
-        hub[CommunityHub\nidentity, configuration, protected actions]
-        membership[CommunityMembershipModule]
-        proposals[CommunityProposalModule]
-        voting[CommunityVotingModule]
-        milestones[CommunityMilestoneManager]
-        treasury[CommunityTreasury\nUSDC custody and isolated accounting]
-        reserve[FundingPoolUpgradeable\nV2 global protocol reserve]
-        v2[V2 protocol modules\nIdeaRegistry, VotingSystem, GrantManager]
-        pop[PoPVerifierUpgradeable\ntrusted signed attestation gate]
-
-        factory -->|creates and binds modules per Community| hub
-        factory --> treasury
-        hub --> membership
-        hub --> proposals
-        hub --> voting
-        hub --> milestones
-        voting <-->|winner reserve| treasury
-        milestones <-->|tranches and refunds| treasury
-        treasury -->|defined protocol reserve inflows| reserve
-        reserve --> v2
-        pop -->|protects configured actions| v2
+    subgraph products["PRODUCTS AND ACCESS - offchain, not custodians"]
+        landing["Website and guides<br/>product entry and testnet disclosures"]
+        docs["Documentation and whitepaper<br/>versioned specifications and limitations"]
+        dapp["BERT dApp<br/>V2 / V3 actions and admin UI"]
+        wallet["User wallet<br/>signs and submits transactions"]
+        rpc["Arc RPC and explorer<br/>contract reads, receipts and source inspection"]
+        console["BERT Console<br/>read-only data, deployments and queries"]
+        v4ui["LOCAL: V4 dApp and Console views<br/>briefs, applications, votes, proof and claims<br/>public activation pending"]
+        backend["Verification backend<br/>Demo credentials on Arc Testnet<br/>World ID production path is separate"]
+        world["World ID proof verification<br/>and durable nullifier-to-wallet binding<br/>planned mainnet policy, not Demo"]
+        metadata["Offchain metadata and evidence<br/>onchain URIs / hashes are references<br/>not a guarantee of content availability"]
     end
 
-    subgraph graph[The Graph: live Arc indexers]
-        v2graph[V2 Subgraph]
-        v3graph[V3.2 Subgraph\nversioned Community events]
+    subgraph arc["ONCHAIN - Arc Testnet for recorded public releases; V4 shown as LOCAL"]
+        asset["USDC settlement asset<br/>ERC-20 custody accounting<br/>native gas balance is a distinct read"]
+
+        subgraph foundation["SHARED FOUNDATIONS - different authority scopes"]
+            pop["PoPVerifierUpgradeable<br/>trusted signer, wallet, nonce and expiry<br/>Demo is not proof of personhood"]
+            roles["RolesRegistryUpgradeable<br/>global V2 system and user roles"]
+            aware["RolesAwareUpgradeable<br/>V2 role-checking mixin"]
+            upgrades["V2 proxy administration<br/>and separate Factory upgrade authority<br/>not ownership of every immutable order"]
+        end
+
+        subgraph v2["V2.4 GLOBAL FUNDING - public; V2.3 and legacy round policies retained"]
+            idea["IdeaRegistryUpgradeable<br/>ideas, bonds, targets, reviews and lifecycle"]
+            vote["VotingSystemUpgradeable<br/>one pledge per wallet per round<br/>highest-supported viable winner"]
+            pool["FundingPoolUpgradeable 2.0.0<br/>USDC custody and separate liabilities<br/>bonds / pledges / grants / reserve / revenue"]
+            grant["GrantManagerUpgradeable<br/>V2.3 net grant: 20 / 40 / 40<br/>legacy reviewer rounds: 30 / 40 / 30"]
+            backers["Winning-backer proof review<br/>legacy rounds retain reviewer authority"]
+            refunds["Original pledge owners<br/>losing / no-winner / defined terminal refunds"]
+            reputation["ReputationSystemUpgradeable<br/>outcome-linked scores, not money"]
+            progression["VoterProgressionUpgradeable<br/>claimed winning participation<br/>V2 curator / reviewer roles"]
+            policy24["V2.4 revenue policy<br/>48-hour notice; snapshotted per new round<br/>20% of eligible earned fee to Treasury"]
+        end
+
+        subgraph v3["V3.2.1 COMMUNITY LAYER - public, isolated instances"]
+            factory["CommunityFactory<br/>shared proxy; creates and registers Communities"]
+            helpers3["Treasury / Membership / Proposal / Voting / Milestone deployers<br/>construction helpers, not shared user custody"]
+            hub["CommunityHub<br/>immutable configuration and module wiring<br/>local Admin / Validator authority"]
+            admin3["CommunityAdminActions library<br/>protected actions and Admin quorum"]
+            membership["CommunityMembershipModule<br/>verification, entry stake, roles and exit"]
+            proposals["CommunityProposalModule<br/>Admin / Member proposals and validation"]
+            voting3["CommunityVotingModule<br/>binary / slate USDC-backed votes"]
+            winner["CommunityWinnerSnapshot<br/>sealed winning-supporter review cohort"]
+            milestones3["CommunityMilestoneManager 2.0.1<br/>20 / 40 / 40; proof review<br/>Admin quorum per transfer and bounded expiry"]
+            treasury3["CommunityTreasury<br/>isolated stake, vote and execution custody<br/>withdrawals and supporter refunds"]
+            recipient3["Fixed execution recipient<br/>cannot review its own execution"]
+        end
+
+        subgraph snapshot["LOCAL V3 EXTENSION FOR V4 - new Communities only"]
+            snapshotFactory["New matching CommunityFactory<br/>snapshot-capable helper configuration<br/>not an upgrade of the public Factory"]
+            snapshotHelper["CommunityMembershipSnapshotModuleDeployer<br/>exact helper identity"]
+            origin["CommunitySnapshotHubDeployer<br/>pins a Factory and helpers<br/>constructs and records the actual Hub"]
+            snapshotHub["New snapshot-capable CommunityHub<br/>actual Factory activation required"]
+            history["CommunityMembershipSnapshotModule<br/>complete past eligible address/count checkpoints<br/>not the V3 winning-supporter snapshot"]
+        end
+
+        subgraph v4["LOCAL V4 SPONSORED REQUESTS - contract acceptance complete, NOT publicly deployed"]
+            root4["SponsoredRevenueRequestRegistry<br/>canonical fixed token / fee / router root<br/>generic SponsoredRequestRegistry is lower-level"]
+            request4["SponsoredRequest<br/>organizer prefunds brief<br/>applications, deadline and executor selection"]
+            sponsor4["Organizer mode<br/>sponsor chooses and accepts work<br/>explicit sponsor trust"]
+            jury4["SponsoredJuryPolicy<br/>fixed Jury selects and reviews<br/>strict roster majority"]
+            communityRoot["SponsoredCommunityRequestRegistry<br/>pins origin and underlying request registry"]
+            community4["SponsoredCommunityRequest<br/>frozen full Member electorate<br/>strict majority, minimum 3 approvals"]
+            consent4["SponsoredCommunityConsent<br/>current Admin quorum on exact terms<br/>no Community Treasury spending permission"]
+            constructors4["SponsoredEscrowDeployer / SponsoredJuryDeployer<br/>pinned stateless construction helpers"]
+            escrow4["SponsoredMilestoneEscrow<br/>selected gross budget; executor accepts<br/>1-8 fixed milestones, proof, one correction, expiry"]
+            executor4["Executor pull credits<br/>only accepted net amounts<br/>earlier earned credits are irrevocable"]
+            refund4["Original organizer refund<br/>selection savings and unapproved remainder<br/>not donated surplus"]
+            router4["SponsoredFeeRouter<br/>collect earned canonical fee once<br/>then separately forward to fixed Treasury"]
+            conflicts4["Independent-review exclusions<br/>organizer, applicants / executor, fee receiver<br/>and all fixed ultimate Treasury payees"]
+        end
+
+        revenue["ProtocolRevenueTreasury 1.0.0 - public V2.4 contract<br/>immutable payees and shares<br/>V4 connection shown here is LOCAL"]
+        payees["Fixed Treasury beneficiaries<br/>release only their recorded entitlement<br/>not a claim on all protocol custody"]
     end
 
-    user --> dapp
-    dapp -->|contract reads and transactions| factory
-    dapp -->|contract reads and transactions| hub
-    dapp -->|contract reads and transactions| treasury
-    dapp -->|requests an attestation| backend
-    backend -->|signed payload submitted by wallet| pop
-    arc -->|indexed events| v2graph
-    arc -->|indexed events| v3graph
-    v2graph -->|GraphQL live state| dapp
-    v3graph -->|GraphQL live state| dapp
+    subgraph indexed["INDEXED READ MODELS - can lag; not settlement authorities"]
+        graph2["V2 subgraph v0.4.0 release record<br/>ideas, rounds, pledges, grants and V2.4 revenue"]
+        graph3["V3 subgraph v3.2.1 release record<br/>three modular Factory generations<br/>old immutable rules remain distinguishable"]
+        graph4["LOCAL: V4 indexer integration<br/>root-qualified requests, ballots, delivery and fees<br/>public roots and Studio deployment pending"]
+    end
+
+    people --> landing
+    landing --> dapp
+    landing --> docs
+    landing --> console
+    dapp --> wallet
+    wallet -->|signed transactions| rpc
+    dapp -->|credential request| backend
+    world -.->|proof validation and binding| backend
+    backend -.->|signed payload returned to wallet| wallet
+    wallet -->|submit signed credential| pop
+    dapp -.-> metadata
+    rpc -->|V2 calls| idea
+    rpc -->|V2 calls| vote
+    rpc -->|V2 calls| grant
+    rpc -->|Community calls| hub
+    rpc -->|Community creation| factory
+    v4ui -.->|future wallet actions| wallet
+    v4ui -.->|future order actions| root4
+    operators --> roles
+    operators --> upgrades
+    roles -.-> aware
+    aware -.->|global V2 checks| idea
+    aware -.->|global V2 checks| pool
+    upgrades -.->|V2 proxy implementations| pool
+    upgrades -.->|Factory implementation| factory
+    pop -.->|configured entry gates| idea
+    pop -.->|configured voting gate| vote
+    pop -.->|joining gate| membership
+    asset -.->|settlement asset| pool
+    asset -.->|settlement asset| treasury3
+    asset -.->|same asset; separate custody| escrow4
+    idea -->|lock author bond| pool
+    vote -->|record and settle pledges| pool
+    vote -->|update idea outcome| idea
+    idea --> reputation
+    vote --> reputation
+    vote -->|individual winning claim| progression
+    progression -->|authorized role grant| roles
+    backers -->|proof decisions| grant
+    grant -->|authorized staged payouts| pool
+    pool -->|net grant| people
+    pool -->|defined pull refunds| refunds
+    policy24 -.->|future-round fee split| pool
+    pool -->|earned V2 entitlement; Treasury collect| revenue
+    factory --> helpers3
+    factory --> hub
+    helpers3 -->|construct per-instance modules| membership
+    hub -.->|linked protected actions| admin3
+    hub --> proposals
+    hub --> voting3
+    hub --> milestones3
+    hub --> treasury3
+    membership -.->|local permissions| proposals
+    proposals -->|validated proposals| voting3
+    voting3 -->|seal winning cohort| winner
+    winner -.->|eligible proof reviewers| milestones3
+    voting3 -->|settlement instructions| treasury3
+    milestones3 -->|tranche / refund instructions| treasury3
+    treasury3 -->|approved execution payments| recipient3
+    treasury3 -->|defined reserve inflows only| pool
+    origin -.->|pinned Factory configuration| snapshotFactory
+    snapshotFactory -->|actual registration and activation| snapshotHub
+    origin --> snapshotHub
+    snapshotHelper --> history
+    snapshotHub --> history
+    communityRoot -.->|authenticated origin| origin
+    communityRoot --> community4
+    community4 --> consent4
+    consent4 -.->|current Admin quorum and nonce| snapshotHub
+    history -.->|past full cohort| community4
+    community4 -->|policy owns selection / review authority| request4
+    communityRoot -.->|fixed underlying root| root4
+    root4 --> request4
+    sponsor4 -->|Organizer decisions| request4
+    sponsor4 -->|Organizer-mode proof acceptance| escrow4
+    request4 -->|Jury mode| jury4
+    request4 --> constructors4
+    constructors4 --> escrow4
+    jury4 -->|approved proof decision| escrow4
+    community4 -->|Member-approved proof decision| escrow4
+    request4 -->|selected gross funding| escrow4
+    escrow4 -->|accepted net credit| executor4
+    request4 -->|selection savings| refund4
+    escrow4 -->|terminal unapproved budget via request| refund4
+    root4 -.->|fixed commission / reciprocal binding| router4
+    conflicts4 -.->|independent Jury / Member eligibility| community4
+    conflicts4 -.-> jury4
+    escrow4 -->|3% accepted gross fee credit; local path| router4
+    router4 -->|separate local forwarding path| revenue
+    revenue -->|fixed-payee release| payees
+    vote -->|events| graph2
+    pool -->|events| graph2
+    grant -->|events| graph2
+    hub -->|versioned module events| graph3
+    treasury3 -->|events| graph3
+    request4 -.->|future indexing| graph4
+    escrow4 -.->|future indexing| graph4
+    router4 -.->|future indexing| graph4
+    graph2 -.->|GraphQL| dapp
+    graph3 -.->|GraphQL| dapp
+    graph2 -.->|GraphQL| console
+    graph3 -.->|GraphQL| console
+    rpc -.->|direct read-only checks| console
+    graph4 -.->|future indexed views| v4ui
+
+    classDef existing fill:#122944,stroke:#539bd8,color:#edf6ff
+    classDef candidate fill:#292040,stroke:#ad8ae6,color:#f4eeff
+    classDef pending fill:#242832,stroke:#8b96ab,color:#e7ebf3,stroke-dasharray:5 5
+    class people,operators,landing,docs,dapp,wallet,rpc,console,backend,metadata,asset,pop,roles,aware,upgrades,idea,vote,pool,grant,backers,refunds,reputation,progression,policy24,factory,helpers3,hub,admin3,membership,proposals,voting3,winner,milestones3,treasury3,recipient3,revenue,payees,graph2,graph3 existing
+    class snapshotFactory,snapshotHelper,origin,snapshotHub,history,root4,request4,sponsor4,jury4,communityRoot,community4,consent4,constructors4,escrow4,executor4,refund4,router4,conflicts4 candidate
+    class v4ui,graph4 candidate
+    class world pending
 ```
+
+### Read The Boundaries Before The Arrows
+
+- **There is no single shared pot.** FundingPool, every Community Treasury, each
+  V4 request/delivery escrow, the V4 router and RevenueTreasury have different
+  liabilities. Linking products never authorizes one to spend another's balance.
+- **V2.4 and V4 revenue are different policies.** V2.4 earmarks 20% of eligible
+  earned round fees for Treasury; the approved V4 testnet candidate withholds 3%
+  of accepted milestone gross and routes all of that fee to Treasury. Neither
+  creates equity, APY or rights to bonds/refunds/direct surplus.
+- **V3 and V4 snapshots answer different questions.** `CommunityWinnerSnapshot`
+  freezes a winning supporter cohort for V3 execution. The new historical
+  Membership extension reconstructs the full past eligible Member population
+  for V4. It does not retrofit history into existing immutable Communities.
+- **Authority is not global.** V2 registry roles, V3 Community Admin/Validator
+  roles, V4 fixed sponsor/Jury/Member policies, and proxy upgrade powers are
+  distinct. A V2 curator is not automatically a V3 Admin or a V4 reviewer.
+- **Reads are not receipts.** Subgraphs/Console can lag or show bounded samples;
+  balances, permissions and transaction outcomes are determined onchain. V4
+  indexer/UI arrows describe local candidates, not an already available public service.
 
 ### V3 Execution Boundary
 
@@ -178,6 +419,16 @@ V3 does not replace V2. Defined Community protocol inflows route into the existi
 4. Milestone payout state prevents duplicate release.
 5. Role-gated cross-contract calls reduce unauthorized state changes.
 6. Verified-human voting can be enabled without embedding any single identity provider directly into the voting contract.
+
+The [local V4 acceptance](docs/V4-CONTRACT-ACCEPTANCE.md) records 456 ordinary and
+456 coverage tests, 21 documentation/gate checks and scoped TypeScript results.
+It is **not** exhaustive testing, independent audit or public V4 acceptance.
+The [Slither review](docs/SLITHER-HIGH-REVIEW-2026-12-02.md) retains 33 High, 23 Medium,
+100 Low and 113 Informational results across the scan. The High gate checks exact
+reviewed findings and 145 source/test pins; passing does not mean zero warnings.
+Guarded balance/reentry warnings and genuine privileged-role trust boundaries are
+not interchangeable with unconditional false positives. Mainnet authority, trusted
+token behavior, related-wallet collusion and V4's lack of arbitration remain risks.
 
 ## Development
 
@@ -225,6 +476,38 @@ pick a focused task from the [starter issue drafts](docs/STARTER-ISSUES.md).
 11. [V3.1 security review notes](docs/SECURITY-REVIEW-V3.1.md)
 12. [V3.1 Arc Testnet release runbook](docs/V3.1-ARC-TESTNET-RELEASE.md)
 13. [Contributing guide](CONTRIBUTING.md)
+
+### V4 Documentation Map - Local Candidate
+
+Start with the [final candidate acceptance](docs/V4-FINAL-CANDIDATE.md) for the
+current release gates and [dependency triage](docs/V4-DEPENDENCY-TRIAGE-2026-12-10.md)
+for open npm advisories. Local functional acceptance is not a clean dependency
+audit, public deployment or independent security audit.
+The [same-day dependency patch](docs/V4-DEPENDENCY-PATCH-2026-12-10.md) removes
+Critical findings in all four checked lockfiles; documented High chains remain.
+The [later decision](docs/V4-DEPENDENCY-DECISIONS-2026-12-10.md) adds the official
+Mocha migration and owner-approved restrictions for the exact Arc Testnet
+candidate. This is not a clean audit or permission to send transactions.
+
+| Question | Guide |
+| --- | --- |
+| What does V4 do, and what are the three decision modes? | [Sponsored Requests specification](docs/V4-SPONSORED-REQUESTS-SPEC.md) |
+| Where are contracts, interfaces, errors and helpers? | [V4 source map](contracts/BERT/V4/README.md) |
+| How are all products and layers connected? | [Complete architecture and detailed diagrams](docs/ARCHITECTURE.md) |
+| How do historical Members differ from winning supporters? | [Full Membership snapshots](docs/V4-COMMUNITY-SNAPSHOT.md) |
+| Who permits a Community-backed request? | [Current-Admin consent](docs/V4-COMMUNITY-CONSENT.md) |
+| How do Members select and review with conflicts excluded? | [Community policy](docs/V4-COMMUNITY-POLICY.md) |
+| What earns a fee and where can it go? | [Revenue routing and beneficiary conflicts](docs/V4-PROTOCOL-REVENUE.md) |
+| What was tested, and what is not guaranteed? | [Final local acceptance matrix](docs/V4-CONTRACT-ACCEPTANCE.md) |
+| What do Slither warnings and the passing gate mean? | [Cross-layer High review and authority assumptions](docs/SLITHER-HIGH-REVIEW-2026-12-02.md) |
+| What is covered by comments and NatSpec? | [NatSpec review and program/ABI snapshots](docs/V4-NATSPEC-REVIEW.md) |
+| How do I reproduce ordinary, coverage and size checks? | [Testing guide](docs/TESTING.md#v4-coverage-and-deployment-size-checks) |
+
+Earlier [kernel](docs/V4-KERNEL-SECURITY-REVIEW.md),
+[Jury](docs/V4-JURY-SECURITY-REVIEW.md),
+[request](docs/V4-REQUESTS-SECURITY-REVIEW.md) and
+[snapshot](docs/V4-SNAPSHOT-SECURITY-REVIEW.md) reviews preserve dated, narrower
+evidence; use the final acceptance matrix for the latest integrated local scope.
 
 **Disclaimer**
 This repository contains the core smart contracts of the protocol. The codebase may evolve rapidly, so older guides may not match the current layout. Refer to the latest docs for accurate integration guidance.

@@ -63,11 +63,14 @@ export async function withEvidenceLock(filename, callback) {
 }
 
 // Persist intent before requesting a send. An unknown result never causes an automatic resend.
-export async function journalTransaction({ provider, signer, evidence, save, name, request, recoveryHash }) {
+export async function journalTransaction({ provider, signer, evidence, save, name, request, recoveryHash,
+  recoveryVariable = "V24_RECOVERY_TX", expectedNonce }) {
   const from = getAddress(await signer.getAddress());
+  if (expectedNonce !== undefined) assert(Number.isSafeInteger(expectedNonce) && expectedNonce >= 0, "Invalid expected nonce");
   let entry = evidence.operations[name];
   if (!entry) {
     const latest = await provider.getTransactionCount(from, "latest");
+    if (expectedNonce !== undefined) assert.equal(latest, expectedNonce, "Nonce changed after deployment planning; do not repredict or send");
     assert.equal(await provider.getTransactionCount(from, "pending"), latest, "Signer has pending transactions; resolve them first");
     const intent = { from, to: request.to ? getAddress(request.to) : null, data: request.data,
       value: String(request.value ?? 0), nonce: latest, chainId: String(evidence.chainId) };
@@ -91,9 +94,11 @@ export async function journalTransaction({ provider, signer, evidence, save, nam
     } catch {
       entry.status = "ambiguous-send";
       save();
-      throw new Error(`${name}: result unknown. Do not resend. Inspect signer nonce/history; use V24_RECOVERY_TX only for the exact recorded transaction.`);
+      throw new Error(`${name}: result unknown. Do not resend. Inspect signer nonce/history; use ${recoveryVariable} only for the exact recorded transaction.`);
     }
   }
+  if (expectedNonce !== undefined) assert.equal(entry.intent.nonce, expectedNonce, "Journal nonce differs from deployment plan");
+  assert.equal(BigInt(entry.intent.chainId), BigInt(evidence.chainId), "Journal chain differs from rollout");
   assert(same(entry.intent.from, from) && same(entry.intent.to ?? ZeroAddress, request.to ?? ZeroAddress)
     && same(entry.intent.data, request.data) && BigInt(entry.intent.value) === BigInt(request.value ?? 0), "Recorded operation differs from requested operation");
   const hash = entry.hash ?? recoveryHash;

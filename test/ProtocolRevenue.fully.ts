@@ -304,7 +304,8 @@ describe("V2.4 protocol revenue", function () {
   });
 
   it("rejects callback collection and payout reentry while keeping the outer payment exact", async function () {
-    const s = await unit("MockReentrantUSDC");
+    const s = await unit("MockV4TransferToken");
+    const guard = s.ethers.id("ReentrancyGuardReentrantCall()").slice(0, 10);
     await enable(s);
     await fund(s);
     await s.fundingPool.releaseProgressiveFundingRoundFee(1, 10_000);
@@ -312,11 +313,36 @@ describe("V2.4 protocol revenue", function () {
     await s.treasury.collect(20);
     expect(await s.usdc.callbackAttempted()).to.equal(true);
     expect(await s.usdc.lastCallbackSucceeded()).to.equal(false);
+    expect(await s.usdc.callbackResult()).to.equal(guard);
     await s.usdc.configureCallback(await s.treasury.getAddress(), s.treasury.interface.encodeFunctionData("release", [s.user4.address]), false);
     await s.treasury.release(s.user4.address);
     expect(await s.usdc.lastCallbackSucceeded()).to.equal(false);
+    expect(await s.usdc.callbackResult()).to.equal(guard);
     expect(await s.treasury.totalReleased()).to.equal(12n);
     expect(await s.fundingPool.totalPendingProtocolRevenue()).to.equal(0n);
+  });
+
+  it("blocks direct Pool revenue-claim reentry and preserves exact entitlement and custody", async function () {
+    const s = await unit("MockV4TransferToken");
+    await enable(s);
+    await fund(s);
+    await s.fundingPool.releaseProgressiveFundingRoundFee(1, 10_000);
+    await s.usdc.configureCallback(
+      await s.fundingPool.getAddress(),
+      s.fundingPool.interface.encodeFunctionData("claimProtocolRevenue", [1]),
+      false,
+    );
+
+    await s.treasury.collect(20);
+    expect(await s.usdc.callbackAttempted()).to.equal(true);
+    expect(await s.usdc.lastCallbackSucceeded()).to.equal(false);
+    expect(await s.usdc.callbackResult()).to.equal(s.ethers.id("ReentrancyGuardReentrantCall()").slice(0, 10));
+    expect(await s.fundingPool.pendingRevenueByTreasury(await s.treasury.getAddress())).to.equal(0n);
+    expect(await s.fundingPool.totalPendingProtocolRevenue()).to.equal(0n);
+    expect(await s.fundingPool.totalPoolBalance()).to.equal(980n);
+    expect(await s.usdc.balanceOf(await s.fundingPool.getAddress())).to.equal(980n);
+    expect(await s.usdc.balanceOf(await s.treasury.getAddress())).to.equal(20n);
+    await expect(s.treasury.collect(1)).to.be.revertedWithCustomError(s.fundingPool, "RevenueUnavailable");
   });
 
   it("rejects taxed or surcharged revenue transfers without consuming either party's entitlement", async function () {

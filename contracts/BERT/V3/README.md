@@ -4,11 +4,25 @@ This directory contains the V3.2.1 Community Layer sources deployed on Arc Testn
 testnet implementation is retained unchanged in `legacy/V3_0/`; it is not
 imported by the current contracts and must not be used for a new deployment.
 
+**Local development addition, not deployed:** the optional
+`CommunityMembershipSnapshotModule` records complete historical eligible
+membership for future V4 Community voting. The base Membership source has an
+internal observer hook; its external ABI is unchanged. The legacy deployer is
+not switched, and existing immutable Communities receive no automatic history.
+The optional snapshot deployer records constructor hashes, not Hub certification.
+See [snapshot scope and compatibility](../../../docs/V4-COMMUNITY-SNAPSHOT.md).
+The new optional `community/CommunitySnapshotHubDeployer.sol` constructs and records
+real Hubs for one reviewed snapshot-capable Factory. A consumer must pin that exact
+trusted origin address; no arbitrary birth/getter record is automatically endorsed.
+It uses an immutable STOP-prefixed code container to stay within EVM size limits.
+See [integrated local V4 policy](../../../docs/V4-COMMUNITY-POLICY.md).
+
 ## Runtime layout
 
 `community/CommunityFactory.sol` is the shared, upgradeable entry point. It
-reserves a Community Treasury, records the immutable config hash, and activates
-only a Hub deployed by the Community creator with that exact config.
+reserves a Community Treasury, records the immutable config hash, and checks a
+creator-supplied Hub's declared creator/Treasury/configuration during activation.
+Those getter checks alone do not authenticate the Hub's runtime implementation.
 
 `community/CommunityHub.sol` is intentionally thin. It owns the Community
 clock, immutable configuration, and quorum-protected admin actions. It forwards

@@ -1,0 +1,25 @@
+{
+  "status": "owner-approved-testnet-configuration-not-deployed-not-send-authorization",
+  "chainId": 5042002,
+  "expectedDeployer": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+  "factoryProxyAdminOwner": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+  "humanVerifier": "0xb8E2CB14F99E1a17C3Eee5863272A7F6dAF3C62b",
+  "fundingPool": "0x5eDdccd772a9E0F079cC6646b529C20e3D46e585",
+  "legacyFactory": "0x23E023E0D8B3436319BC6e5e72615Bc7A0c6234E",
+  "modifyExistingContracts": false,
+  "asset": "0x3600000000000000000000000000000000000000",
+  "feeBps": 300,
+  "feeBasis": "cumulative-approved-milestone-gross-withheld-not-added",
+  "treasuryFeeShareBps": 10000,
+  "treasury": "0xeCF9D2fD1914D1aFa124498931fdAA976D4e143b",
+  "expectedPayees": [
+    { "address": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF", "shareBps": 10000 }
+  ],
+  "applicationFee": 0,
+  "refundFee": 0,
+  "revenueRegistry": null,
+  "feeRouter": null,
+  "communityRegistry": null,
+  "communityOrigin": null,
+  "mainnetApproved": false
+}

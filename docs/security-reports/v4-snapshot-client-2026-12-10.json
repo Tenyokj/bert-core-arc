@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-10",
+  "scope": "Local chain 31337; real compiled contracts, MockUSDC and injected TEST wallet; no public sends",
+  "frontendTests": 315,
+  "setup": {
+    "scope": "Local 31337/MockUSDC/injected TEST wallet, production-browser setup",
+    "setupReceipts": [
+      {
+        "step": "reserve",
+        "hash": "0x99426a4899f64b97e850814dc61e5cd065da784f7ce7979b2758ccfff5d206b2"
+      },
+      {
+        "step": "hub",
+        "hash": "0xd74fec834bed9494e8aa5709f06b1a92092e640757a6a33661f6a8fc442c68af"
+      },
+      {
+        "step": "activate",
+        "hash": "0x251006a4cb53f198bf715df90623eaa3b85f2b9dfba4e96b5dbe793812ef0569"
+      }
+    ],
+    "factory": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+    "origin": "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+    "hub": "0x7e2d5FCC5E02cBF2b9f860052C0226104E23F9c7",
+    "communityId": "2",
+    "checks": [
+      "Invalid Hub config rejected before reservation",
+      "Three distinct UI transactions",
+      "Lost Hub response/reload/wrong hash/exact read-only recovery",
+      "No duplicate Hub send",
+      "Canonical Factory activation and origin membership",
+      "Mobile without horizontal overflow"
+    ],
+    "errors": []
+  },
+  "priorCompleteOrder": {
+    "scope": "Owned local 31337: real compiled Factory/proxy/Hub/origin/snapshot/V4/consent/router/Treasury; mock token/verifier/V2 reserve; injected TEST wallet, not real MetaMask. No public transactions.",
+    "fixtureSetup": "Infrastructure, the older protected Community and memberships are owned-node fixtures. The NEW origin-Community reserve/Hub/activation and V4 order lifecycle use the browser UI; see native-snapshot-creation-report.json for its three receipts.",
+    "receipts": [
+      {
+        "action": "community-creation-with-read-only-recovery",
+        "hash": "0xa14b60f58543a9dedd8d8929c9672a31e30d6fcfd9478e3b67a945a11821caed"
+      },
+      {
+        "action": "admin-one-consent",
+        "hash": "0x384b897c12917ad27332f589586fdea0528516457c8d38e449f84ec22104a719"
+      },
+      {
+        "action": "admin-two-consent",
+        "hash": "0x1f168f240c89ab373247ba2fd721d9ae65ca778666ac9166a8f73a5682fd7ea9"
+      },
+      {
+        "action": "policy-token-approval",
+        "hash": "0xb19af4dbbeac459c222220c59bc7ce0190fc4f61feac102be06697e1cfd0aab3"
+      },
+      {
+        "action": "consented-funding",
+        "hash": "0xe2662351b571d8ba16b7e28861659566807844216219887b802c40e5d30b84c2"
+      },
+      {
+        "action": "member-application",
+        "hash": "0x4912dcab1bcb5aa8cacdc12759f75f394e28f6b0b2adafea46501ea6da8249e0"
+      },
+      {
+        "action": "member-withdrawal",
+        "hash": "0xf7192973662c85874c548022d3f0ed9950f7e0959cb335a1ade5bf1cacdd3a21"
+      },
+      {
+        "action": "nonmember-application",
+        "hash": "0xb2b29c14e48acd9c253811fcf8899ef2dcf4849748591746050bd2c19d00e733"
+      },
+      {
+        "action": "exclude-first-withdrawn",
+        "hash": "0x7d41ae2c360ad465dfea901a10d1607179cbec86e48c6481f0fb3938a794f33c"
+      },
+      {
+        "action": "exclude-final-and-seal",
+        "hash": "0xb81b848cc3676c31ccc9f8bae45307157c6592f66ead4def10f2eca081ae2fb8"
+      },
+      {
+        "action": "member-selection-1",
+        "hash": "0xabf5584b7f12732d7ca619303fc54ce2754108c60f237d827f879b50e6ac51fa"
+      },
+      {
+        "action": "member-selection-2",
+        "hash": "0x758adc103f1141ead42b499ea692a12a8c9fb608a0a524948831f92a89666f22"
+      },
+      {
+        "action": "member-selection-3",
+        "hash": "0x7b81b924ed941179471150099e86879ba054b73d509a930da904a0d1249b31e4"
+      },
+      {
+        "action": "member-selection-4",
+        "hash": "0xb6057715e10e812bb4c3e500b4803f9106e531a185f7099d2a3821534ddda3d5"
+      },
+      {
+        "action": "member-quorum-award",
+        "hash": "0xfdc8b902310c08eb2be05b752d70868ea3e24b4cb94506bf89bcf3c8163192a5"
+      },
+      {
+        "action": "community-executor-acceptance",
+        "hash": "0x535b840b6fcc6ca3674acb09310656d37a05f83138b3ab1aa36926105b3630d5"
+      },
+      {
+        "action": "community-proof-initial",
+        "hash": "0x5e4fe53396d5ac7decb103a3f69c07c74593cd17e38dbad27660a4b4866d44b2"
+      },
+      {
+        "action": "correction-member-1",
+        "hash": "0x8bcca43f2690b01110266b78fd579e476ca2d2f38db6629c5a1f02b05b75b13b"
+      },
+      {
+        "action": "correction-member-2",
+        "hash": "0x69e9737382bbe2c829add227e6d78d7102107e9ee40484248e2893136da64cee"
+      },
+      {
+        "action": "correction-member-3",
+        "hash": "0x8c289c3aaa53ac5332a00cc4e3d50e6b878d376f1366b3c9b0d5d7effdb9bd42"
+      },
+      {
+        "action": "correction-member-4",
+        "hash": "0xd91787fbf4f5fd170809bc5e84168326ada5a5e9e412953f15c6a53cd5e6de3f"
+      },
+      {
+        "action": "correction-execute",
+        "hash": "0x7958dca13b672d71179f647ddcb7988dc24168d116f57d94e9a7af7465ebff41"
+      },
+      {
+        "action": "community-proof-corrected",
+        "hash": "0xd7b01fd64b596249a12e0d364a7055dca3c82669fb59148095ce7db68953cf3a"
+      },
+      {
+        "action": "corrected-approval-member-1",
+        "hash": "0x875bd98e9240483006498b48b0366f44159fe43b35d0c985807b5ca8ea1aebc1"
+      },
+      {
+        "action": "corrected-approval-member-2",
+        "hash": "0xab925ad529bbf7c02c17d7daf2089367a9b08047b3126bdb3b8672c7e6a25b04"
+      },
+      {
+        "action": "corrected-approval-member-3",
+        "hash": "0x2bc44a70868b1dada7daac2347d051542919cb6b703f2091b84130c9eb74c208"
+      },
+      {
+        "action": "corrected-approval-member-4",
+        "hash": "0xac7b362f92e443b132be6fa39bcfa1f7f11fba59d0dddbbcb0c5a15508b8fde4"
+      },
+      {
+        "action": "corrected-approval-execute",
+        "hash": "0x167a54624670394bcd5c46214ca4e059fe6b38cd5310afec1c9b33aee9f03add"
+      },
+      {
+        "action": "community-first-withdrawal",
+        "hash": "0x4edd569cb96e9787f384f03e9f1b717edad1613498f810ef509e01a33630be89"
+      },
+      {
+        "action": "community-first-fee",
+        "hash": "0xdd52591ba32bf82b79ae531547354ec61381186c22b74154f96772f61d919409"
+      },
+      {
+        "action": "community-first-forward",
+        "hash": "0x6bbe678ecdf56cd06ea60fecbe96caf3f7b70fd1021e0dc432a287db1081b536"
+      },
+      {
+        "action": "community-sponsor-savings",
+        "hash": "0x076103b9959f51ea960849242866bc82cf12e17a4711473b0dcedb33ffd5d091"
+      },
+      {
+        "action": "community-final-start",
+        "hash": "0x30af050c21fcc3e425bf4aad62ee40eea00639b3b8320de482fca21b4f335eca"
+      },
+      {
+        "action": "community-proof-final",
+        "hash": "0x9c6bb792e562e80b2d523ac30a8b15d91f5bfcb2d4e073ed9dada8ea282c906d"
+      },
+      {
+        "action": "final-approval-member-1",
+        "hash": "0xd40b04c57f89c295633609418334f32b8da6193da8ee00957390352f53e147c5"
+      },
+      {
+        "action": "final-approval-member-2",
+        "hash": "0x3d21d47afef72e83041f9544c75b0bbc5839f85541fd4301e4aab12bacd7a923"
+      },
+      {
+        "action": "final-approval-member-3",
+        "hash": "0xd9fc8a018cdd951d0ea68933ff36bce485ae4293333baa31b4bd2550cff02cd9"
+      },
+      {
+        "action": "final-approval-member-4",
+        "hash": "0x2229bbbed54a925ed72ffe0e0a89f81b34bcada7548e94b58b099f4c5ba85fc3"
+      },
+      {
+        "action": "final-approval-execute",
+        "hash": "0xe6bf60cc4b4dc6f389bf1371a3241817cecddfed29e70e1f27fd51c05a157c73"
+      },
+      {
+        "action": "community-final-withdrawal",
+        "hash": "0x4de9f52b374068cb9aea2928550d13be116d1322883f018c3f3af580eb0fe2b8"
+      },
+      {
+        "action": "community-final-fee",
+        "hash": "0x08636cf2bd581def93965b1f87b345e0fa6ba790ab732fbd49d5575892d4a969"
+      },
+      {
+        "action": "community-final-forward",
+        "hash": "0x3f2c3370c1415c1bd2cbe427b6073c03a7211e3ebf1c2b2c8de231236c52dc70"
+      }
+    ],
+    "checks": [
+      "Community draft creation: exact historical cutoff, wallet rejection, lost response/reload/wrong-hash/read-only recovery, no duplicate, token approval or transfer",
+      "Two current Admin approvals; approval has no token transfer",
+      "Lost Admin approval response/reload/wrong-hash/read-only recovery",
+      "Incomplete witness blocks funding before wallet",
+      "Exact sorted witness, policy spender and separate approval/funding",
+      "Lost funding response/reload/exact recovery; both actual USDC transfers",
+      "Member and non-member submit two-stage applications; overbudget blocked, no token approval/payment",
+      "Lost application and withdrawal responses/reload/exact recovery; one slot remains used, no duplicate",
+      "No Community Treasury/Member stake spending, no residual policy allowances",
+      "Bounded exclusion of withdrawn Member and non-member applicants",
+      "No sealed denominator until every slot processed; final 7-member threshold is 4",
+      "Excluded applicant cannot vote; four independent Member ballots, no award before separate execution",
+      "Insufficient quorum rejected before wallet; lost ballot/award/acceptance responses recovered read-only after reload without duplicates",
+      "800 MockUSDC escrow award, 200 savings credit, no executor payout; exact Community authority and executor agreement acceptance",
+      "Mobile layout has no horizontal overflow",
+      "Two-stage Community delivery: one correction, new monotonic proof ID, stale proof rejected before signing",
+      "Four historical Members per proof decision, separate quorum execution, no payment on ballots or approval",
+      "Lost proof/review/execution/executor withdrawal and policy refund responses recover after reload without duplicate sends",
+      "Actual fixed-payee executor withdrawals, cumulative human sponsor savings refund and earned-only fee collect/forward",
+      "Completed order: 800 gross = 776 MockUSDC executor +24 Treasury; 200 savings to sponsor, zero escrow balance/credits, original Member stake custody untouched"
+    ],
+    "errors": [],
+    "settlement": {
+      "gross": "800000000",
+      "executor": "776000000",
+      "treasury": "24000000",
+      "sponsorRefund": "200000000",
+      "escrowBalance": "0",
+      "escrowCredits": "0",
+      "existingMemberStakeCustody": "80"
+    }
+  },
+  "inputs": {
+    "frontend-tests": {
+      "sha256": "56d460fcba4f540535c739c4fbeb3f1e399966939bd8b5596bb1099e13839ebe",
+      "modifiedAt": "2026-12-10T11:50:37.755Z"
+    },
+    "setup-browser": {
+      "sha256": "aefc148fbb413935a94d3040607458187a58111b1b33efe031b8be360f41b641",
+      "modifiedAt": "2026-12-10T11:50:29.912Z"
+    },
+    "prior-complete-order": {
+      "sha256": "3f186a005b397c6a36098308b07486e87c62bb65456b648ac2b61e8fd00500e2",
+      "modifiedAt": "2026-12-06T11:01:32.654Z"
+    }
+  },
+  "sources": {
+    "src/lib/v4-snapshot-create.ts": "b91fee44ce302fcae3a55fe3aaa4fe1d147c44e87394f3cc20a5d57bc15b7d16",
+    "src/components/v4/SnapshotCommunityCreate.tsx": "baf79eebb655c19fcd65c4d03a6a86736f6888195f42eefb1779e807b357d2ef",
+    "src/app/(dapp)/v4/community/create/page.tsx": "822aa6ee05dbcbf53c2370453e30fd07af0314dd7459e25a72ec915a1db6e699",
+    "src/abi/v4/snapshot.json": "6cb28b6551fc51a9a507a52e2e080cc98c9123de2ea11d9ee86a06988f8e1f5e",
+    "scripts/sync-v4-snapshot-abis.mjs": "647db0efbffd50320aa17bf791eb6c4b263d0e5fb0ba39828bda7eb41c7ad07b",
+    "scripts/v4-snapshot-create.test.mjs": "972e93997a428e9c780f969efb94f894d725386dfa6df9151f3e8f4ec5996240",
+    "scripts/e2e/v4-community-local.mjs": "44c74ec91b14e16404cfd10e09ef05479c4db56fc49b33047edccf2d509f0628"
+  },
+  "publicManifestInstalled": false,
+  "publicTransactionsSent": false,
+  "limitations": [
+    "Only the three-step setup and complete frontend unit suite were rerun on this report date; the complete order retains its earlier input timestamp.",
+    "Member joins and infrastructure are fixtures; authenticated new-Factory Member onboarding remains open.",
+    "No fresh full Core coverage, Slither or Graph/Console replay; no real MetaMask or native Arc acceptance.",
+    "Old Factories, existing Communities, Pool and reserve allowlist are not modified; this is not a public release or independent audit."
+  ]
+}

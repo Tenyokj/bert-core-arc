@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-02",
+  "status": "local-only; no independent audit or public deployment",
+  "baseline": "171a946",
+  "compiler": {
+    "version": "0.8.28",
+    "optimizerRuns": 200,
+    "evm": "prague",
+    "cleanCompiledFiles": 90
+  },
+  "tests": {
+    "coreMocha": 344,
+    "v4Total": 75,
+    "kernel": 30,
+    "jury": 17,
+    "request": 26,
+    "abiStructure": 2,
+    "scopedTypecheck": "passed"
+  },
+  "slither": {
+    "version": "0.11.6",
+    "success": true,
+    "analyzedContracts": 112,
+    "detectors": 102,
+    "allRepository": {
+      "results": 237,
+      "impacts": {
+        "High": 24,
+        "Medium": 20,
+        "Low": 86,
+        "Informational": 107
+      }
+    },
+    "byV4Source": {
+      "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol": {
+        "count": 11,
+        "impacts": {
+          "High": 4,
+          "Low": 7
+        },
+        "detectors": {
+          "reentrancy-balance": 4,
+          "timestamp": 7
+        }
+      },
+      "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/interfaces/ISponsoredRequest.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/libraries/V4Types.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol": {
+        "count": 1,
+        "impacts": {
+          "Low": 1
+        },
+        "detectors": {
+          "timestamp": 1
+        }
+      },
+      "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/requests/SponsoredRequest.sol": {
+        "count": 14,
+        "impacts": {
+          "High": 8,
+          "Low": 6
+        },
+        "detectors": {
+          "reentrancy-balance": 8,
+          "timestamp": 6
+        }
+      },
+      "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol": {
+        "count": 1,
+        "impacts": {
+          "Informational": 1
+        },
+        "detectors": {
+          "too-many-digits": 1
+        }
+      },
+      "contracts/BERT/V4/utils/EscrowEnums.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/utils/RequestEnums.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      },
+      "contracts/BERT/V4/utils/V4Errors.sol": {
+        "count": 0,
+        "impacts": {},
+        "detectors": {}
+      }
+    },
+    "fullReportPath": "/tmp/bert-v4-requests-slither-final-2026-12-02.json",
+    "fullReportSha256": "2be228dd1c1d7a30593f7a93cd7801bc0f70ef6130ddfe038521b0b3fa7e5bc1"
+  },
+  "sourceSha256": {
+    "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol": "94a50be901ff73f4bf1c07f7c5620ce27e249258e9dfaf37117ebc7008a092d9",
+    "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol": "b9151391a468726edab020bd6906739d928a2a224ab9d06a0f816e6a4281a4c9",
+    "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol": "eeac7dfe541296d318f9c34d1d1f4c16d06c870fb0a8ca5bc6af8de13aefed03",
+    "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol": "3ccd87534ace63a419287201bc0e34b5ecb4bc4184ca4fd7508c70dc8a1112ba",
+    "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol": "7563d65d392fff294471ef570c4c467bef948aae05c025718d22df1172447304",
+    "contracts/BERT/V4/interfaces/ISponsoredRequest.sol": "15cc3cca7d8887765d08a925b74fa1adbe39138a377a4069998a0db8a270e727",
+    "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol": "e31ae954450164fedeacdd38f87edce1d739d5ac38919c7e22578f2971f2e3d1",
+    "contracts/BERT/V4/libraries/V4Types.sol": "4f2ec37491e5f98d036d49886242adf69858756c465296ef22fa510e754820c0",
+    "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol": "1ba01e9257d022006c2ef4a0e9acf7384506d2a90a82e5cee3c3d3e316ba9bbf",
+    "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol": "2b1ad324a8b8d52f3d0199987c62c821df635ce5258b3a5c1e14c95abdf2dbb0",
+    "contracts/BERT/V4/requests/SponsoredRequest.sol": "e3bb706118ae28456d25f46720dbe01e153750bb270bfe759469beb78ed18ae3",
+    "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol": "b3e33a9f793322f5bc727ec372c62be52c9b93f46daf975dae3a58aa376fa370",
+    "contracts/BERT/V4/utils/EscrowEnums.sol": "698718712ceb14d33db0d343bc508e7e167e6fac6df01681154b1a09f405770c",
+    "contracts/BERT/V4/utils/RequestEnums.sol": "f204cf4489ae709523569537277f53d3fac162d6945c1583c750f931c520b369",
+    "contracts/BERT/V4/utils/V4Errors.sol": "39fdfb20918d688302d94559768c985e48c1369ab7d2874424358b0098b340f4"
+  },
+  "limits": [
+    "No browser/Graph/public/fork acceptance this step",
+    "No independent audit or new dependency audit",
+    "Community governance and public economics remain incomplete",
+    "Earlier kernel/Jury reports retain pre-refactor hashes"
+  ]
+}

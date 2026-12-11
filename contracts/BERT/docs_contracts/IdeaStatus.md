@@ -1,10 +1,7 @@
 # IdeaStatus
 
-**Summary**
-Enum defining the lifecycle states of an idea.
+This reference moved to the organized current-source catalogue.
 
-**Role In System**
-Shared status model used by multiple contracts to enforce valid transitions.
+[Open the current contract reference](V2/utils/IdeaStatus.md).
 
-**Key States**
-- Pending, Voting, WonVoting, Funded, Rejected, Completed
+[Browse all BERT contracts](README.md).

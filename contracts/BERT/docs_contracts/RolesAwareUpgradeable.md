@@ -1,20 +1,7 @@
 # RolesAwareUpgradeable
 
-**Summary**
-Abstract base that provides role-based access modifiers for all DAO contracts.
+This reference moved to the organized current-source catalogue.
 
-**Role In System**
-Shared access-control layer that enforces permissions via `RolesRegistryUpgradeable`.
+[Open the current contract reference](V2/extensions/Roles/RolesAwareUpgradeable.md).
 
-**Key Features**
-- Centralizes role checks
-- Provides modifiers for voting, grants, registry, reputation, curator, reviewer, admin
-
-**Access Control**
-- All modifiers read roles from `RolesRegistryUpgradeable`
-
-**Dependencies**
-- `RolesRegistryUpgradeable`
-
-**Upgradeability**
-Upgradeable. Storage gap is included.
+[Browse all BERT contracts](README.md).

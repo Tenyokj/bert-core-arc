@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-03",
+  "scope": "Pre-NatSpec Solidity-token and ABI snapshot; no public deployment claim",
+  "sources": {
+    "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol": {
+      "tokensSha256": "90489982d947867f3c5b727c220044834f224b34f9f3190cd1be89a692f795b5",
+      "abiSha256": {
+        "CommunityHubCreationCode": "8b0731c77641d59b3c71cd13a4341135d4ce6c6e168bed7067fa7718a2cf4c55",
+        "CommunitySnapshotHubDeployer": "74c983afde726b20023e9009fe200ff0285ec8290acb5ef9d2efef33f31acb8f"
+      }
+    },
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshot.sol": {
+      "tokensSha256": "57cafe110f0c4709e323340a3b13ce955983fee197d3cd953660d745858c850a",
+      "abiSha256": {
+        "ICommunityMembershipSnapshot": "57c8aeb96b69b2f9f9bbdb112834df2b1f57a4707f380f69d115b759c34e42cf"
+      }
+    },
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshotProvenance.sol": {
+      "tokensSha256": "80e87bbfb58adbe7e2dcf2f4edb4045a0f3db2c12f28f2a77009d11d8a923b26",
+      "abiSha256": {
+        "ICommunityMembershipSnapshotProvenance": "244f862d027fb3ec29953ed58e7db96124c05b7123ef582b81e0fb87aa364852"
+      }
+    },
+    "contracts/BERT/V3/interfaces/ICommunitySnapshotHubDeployer.sol": {
+      "tokensSha256": "9b12ee638f7c70cdabe3ef7bbfb2dec9890206257c091c7b13bb35e76fa64be8",
+      "abiSha256": {
+        "ICommunitySnapshotHubDeployer": "a6c57d84e56481961de918dc805adbac25b70350bd4da38477f09e716824e52e"
+      }
+    },
+    "contracts/BERT/V3/modules/CommunityMembershipSnapshotModule.sol": {
+      "tokensSha256": "6e75a2b7b256395d5063eafb0878b5dfae01c4c4059632f1327b056ea35c137f",
+      "abiSha256": {
+        "CommunityMembershipSnapshotModule": "35aed1c7856583fb0dde9061e2ecd2512a580674c8196096c4387d185fffb030"
+      }
+    },
+    "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol": {
+      "tokensSha256": "dfc04a74f6a2c289abec99ae0f8e1c19a3c067857ac97f1b957eca7ce41a63ea",
+      "abiSha256": {
+        "CommunityMembershipSnapshotModuleDeployer": "4b54917f0fbd9a9553c60e9ad4ee5c7423a81137748d8b7c32d48e8cfb4cc431"
+      }
+    },
+    "contracts/BERT/V3/utils/CommunityOriginErrors.sol": {
+      "tokensSha256": "04f6f0bf3699649feffcfbbc1aeb149948f1991f940201ff579d0cbfb22de5a9",
+      "abiSha256": {}
+    },
+    "contracts/BERT/V3/utils/CommunitySnapshotErrors.sol": {
+      "tokensSha256": "f3f34133972857a0d5e73c1eb15de9657f6a1cc706c34e9d10693abd41ae9220",
+      "abiSha256": {}
+    },
+    "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol": {
+      "tokensSha256": "05d7c6847bfe4b6712b58905ee09999e786a15d821ba045b8f28291cd1468c03",
+      "abiSha256": {
+        "SponsoredMilestoneEscrow": "758435093c9519308400c43ddb2056650c1e348d0dc67ae61ea18d8f8772dfa1"
+      }
+    },
+    "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol": {
+      "tokensSha256": "2510a395f1558f255b82673b121c9f92edc0cca0c3080d6547540c2563a8092f",
+      "abiSha256": {
+        "SponsoredEscrowDeployer": "8a008dbacfe6e6efffd23ee8f85c1db674a055c0f915023fa5cbf7ed467de645"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ICommunityAdminNonce.sol": {
+      "tokensSha256": "c2494f43c6001735e9829321dbef38cc8af7143060119172326517435e624c32",
+      "abiSha256": {
+        "ICommunityAdminNonce": "bdca02d52411b0c7bdd7fcbb7607ec6bc79f86fd879ba2ce91c474815cb858dd"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityConsent.sol": {
+      "tokensSha256": "a21258965289bc9e6b9900413ffe3f8bbc48af65cfff12e209ec4605dd101cc3",
+      "abiSha256": {
+        "ISponsoredCommunityConsent": "ef9f98452abb7a6bea65d4b3faddace22615b8f6b7261ad70b47c6166dd3cb34"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequest.sol": {
+      "tokensSha256": "814c2768148ca5a447f024f0d7f7e8e202444395f83e886601ab34544c47c1cd",
+      "abiSha256": {
+        "ISponsoredCommunityRequest": "9b48727dfa9aeda23135858c552769543573620567f6be431025111a36614626"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequestRegistry.sol": {
+      "tokensSha256": "277c47e5573a94e0c7040cc0c4ef99cd52dca884382d16458738d58736169214",
+      "abiSha256": {
+        "ISponsoredCommunityRequestRegistry": "81153785b50878683fdfe0f9b3a14499761e5af87cd18a1a4dd25d3f4cc21439"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol": {
+      "tokensSha256": "3eac67f739f5aec51854f64f3f7376978c371a60d67e0d65ee40ad8457df52a5",
+      "abiSha256": {
+        "ISponsoredFeeRouter": "534124c0922f603711cc09434da3039ac1618f1987a1fb3d3b955ced62529753"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol": {
+      "tokensSha256": "4a235c8c3fbce5cb049b07877501d459ec4f576debee1779bf6d61eba13efb58",
+      "abiSha256": {
+        "ISponsoredJuryPolicy": "cd5c1ca316db70b52ee9cca4ba6a72a178ef6971e57973219bae1143cade6da7"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol": {
+      "tokensSha256": "4e5976198187377e4aedce361d65204c7672c759e8460e3bf73654e924fb23ea",
+      "abiSha256": {
+        "ISponsoredMilestoneEscrow": "d02187b3470c02edb695e72526ad38029fa6b1f95dc3cd7a9bd26dfb9f858b92"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol": {
+      "tokensSha256": "f11703a21ac6b5964496a5f789cc4efdce8519619a2094db5c2d208d46a39777",
+      "abiSha256": {
+        "ISponsoredOrderDeployer": "ccc0a1e036e6eee57f382a77d2260ba37b8024b0b1cf1f09b06f315ad35b10c1"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredRequest.sol": {
+      "tokensSha256": "8e0d03e35c41a7e259c2b767bd060d8806cb32be51db282d215700e69ae46779",
+      "abiSha256": {
+        "ISponsoredRequest": "a7da0124c0ed836d7967a00496c80af460927dbbbf5bdb71f21d141c422cc6bc"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol": {
+      "tokensSha256": "a3335e5118e57af3a6e197a954c3b518facfb70bcfe912d60e7f0e13a679947c",
+      "abiSha256": {
+        "ISponsoredRequestRegistry": "a5ad19be391ae9724d72a4f06d5b5bd343e0a6a92e24904524f720f41e75e0c1"
+      }
+    },
+    "contracts/BERT/V4/interfaces/ISponsoredRevenueRequestRegistry.sol": {
+      "tokensSha256": "701d0e4fc995d7e6503c7bb0aeea98b7b8e400aed4608f1db692b76c9e8dff21",
+      "abiSha256": {
+        "ISponsoredRevenueRequestRegistry": "4f7371eec57e50b59afc59669c1988ff520d99472e52f16279633d45acedd1ef"
+      }
+    },
+    "contracts/BERT/V4/libraries/V4Types.sol": {
+      "tokensSha256": "54a464fce462c4fb133d712d03ab840fa9e7f6c3d94f873a051057ae57d09c7a",
+      "abiSha256": {
+        "V4Types": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol": {
+      "tokensSha256": "42770174d1685d09df8428edbbd8e9199e9c0c2e0545ecea9e5cc71b209140d8",
+      "abiSha256": {
+        "SponsoredCommunityConsent": "e82b24be7fb4b4f9b429f7b39dd9b7f2fb1c9877dd87295d9fd2677019f98e70"
+      }
+    },
+    "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol": {
+      "tokensSha256": "22cdf713114d3d62a956cb591f56a9cd5735efafd2df669ccd4c74391d7f2517",
+      "abiSha256": {
+        "SponsoredJuryPolicy": "d64565ac3f1071884ad9acd131d5e665ce735385ec3efe76a56e628d0ff2a898"
+      }
+    },
+    "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol": {
+      "tokensSha256": "5ccb39b228646311b3e0cb8dfd103821bf97c1d7113bf82b37e810d63d17dabe",
+      "abiSha256": {
+        "SponsoredJuryDeployer": "f84a91ab81688b6780717d036fce33b540a433d2bc84d27ba4ddec344f88632e"
+      }
+    },
+    "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol": {
+      "tokensSha256": "e9988616d4eb4dca1eb3af364c925caf5b73bed74c6dad17dddeb7ffcbb280f9",
+      "abiSha256": {
+        "SponsoredCommunityRequest": "68f73803ecf21b2252795017d209cc5b51b5847d6bb689db68c32dc4ee6d6913"
+      }
+    },
+    "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol": {
+      "tokensSha256": "b9110ab39097c26529f41213122e1362748319a1df772aac4b4025856009c78c",
+      "abiSha256": {
+        "SponsoredCommunityRequestRegistry": "a30f7b8a560efa62b2bd386ad9415656e69314a814599ca51d19a02d2dc0863f"
+      }
+    },
+    "contracts/BERT/V4/requests/SponsoredRequest.sol": {
+      "tokensSha256": "33a5cb5ede9b980387a2168d5d2a16a092e5fbdfe4b27dc4317ea8ac83d95e25",
+      "abiSha256": {
+        "SponsoredRequest": "7760c53c6287ade9910f7bf81da300397a47526a76c64174caf8ca280c686b84"
+      }
+    },
+    "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol": {
+      "tokensSha256": "642ecd938ddff100c4048b8b1970b9008ff614a982756b704c5c388bcc076c5f",
+      "abiSha256": {
+        "SponsoredRequestRegistry": "c3bd818b2a9bff24cf25f2ca1daeee061413da5380054b7fa88eff6616c576c9"
+      }
+    },
+    "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol": {
+      "tokensSha256": "4848e0c1a3213cf0e252426c079d2f6c067738733844d2c927f8da5bffc9b65b",
+      "abiSha256": {
+        "SponsoredRevenueRequestRegistry": "e2579847034c33d85b126436364fe594a80dd0f2157e76b53d5f0cd1ead23a71"
+      }
+    },
+    "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol": {
+      "tokensSha256": "569f02dc5efccddc64c6acedd33030688888bf3c2f5a3be4b75d81772d0d0487",
+      "abiSha256": {
+        "SponsoredFeeRouter": "c0ec21a0da04be4cba6f6badf07ccd5d971a99d96ba0f24b9c3ded70bc76e196"
+      }
+    },
+    "contracts/BERT/V4/utils/CommunityConsentErrors.sol": {
+      "tokensSha256": "20dc786a05cc94595b171b89d52aa4834d5f286dc0af81bf4ef88c4ef516f5e8",
+      "abiSha256": {}
+    },
+    "contracts/BERT/V4/utils/CommunityPolicyErrors.sol": {
+      "tokensSha256": "4b411b576b14747778432ea742bee364db82757b28767b217d40d87d52aaf212",
+      "abiSha256": {}
+    },
+    "contracts/BERT/V4/utils/EscrowEnums.sol": {
+      "tokensSha256": "c801e2acd3026e09b5293911d5a267ef36bc433a0cce37779c3b14cdb340b73c",
+      "abiSha256": {}
+    },
+    "contracts/BERT/V4/utils/RequestEnums.sol": {
+      "tokensSha256": "e113e1fe1793546511c4c6823b21fa6ca6dd986c0dc8c819a20d0a503ba50882",
+      "abiSha256": {}
+    },
+    "contracts/BERT/V4/utils/RevenueErrors.sol": {
+      "tokensSha256": "6efd051a47c7542a574203a00732277ccb065753b4e946716eaf6641ca65c347",
+      "abiSha256": {}
+    },
+    "contracts/BERT/V4/utils/V4Errors.sol": {
+      "tokensSha256": "bfd98511a005995bb64b60969e6d663deaa173d9091420b3a3c5954a8d5bffc8",
+      "abiSha256": {}
+    }
+  }
+}

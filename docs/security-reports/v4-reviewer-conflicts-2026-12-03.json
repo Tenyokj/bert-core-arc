@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-03",
+  "status": "local-owner-approved-reviewer-conflicts-fixed-final-contract-acceptance-pending",
+  "decision": "Exclude every positive-share ultimate fixed Treasury payee from canonical Jury and Community Member review. Executor self-review was already excluded.",
+  "scope": {
+    "snapshot": "Complete 1-16 unique positive payees/shares, total10000, copied once by router; no setter",
+    "jury": "Reject conflicted configuration before draft creation; same roster for contest and delivery",
+    "community": "Exclude ballots and historical denominator once; non-members never subtract; exact roster hash binds Admin consent",
+    "unchanged": "V2 FundingPool/Treasury and public deployments/settings; V4 fee rate/financial transfer functions; Organizer trust mode",
+    "limits": "Address-level only, not detection of related wallets or owners behind a beneficiary contract. Payees may sponsor/work/give Admin consent but cannot independently review. Exact immutable reviewed Treasury/root identity remains a rollout prerequisite."
+  },
+  "tests": {
+    "core": {
+      "command": "npx hardhat test mocha",
+      "passed": 441,
+      "failed": 0,
+      "log": "/tmp/bert-v4-reviewer-core.log",
+      "logSha256": "ea93d3f0ae8bc577926b3afe281e75916501c351ecc952484728f8c927cfcb8d"
+    },
+    "addedRegressionCases": 12,
+    "revenueConflictCases": 8,
+    "communityConflictCases": 4,
+    "coverage": [
+      "one-bps beneficiary and every Jury position",
+      "complete actual Treasury payee/share hash and list bounds",
+      "beneficiary executor cannot select or review own work",
+      "Organizer mode remains explicit organizer trust",
+      "sixteen-payee bound and seventeen-juror rejection",
+      "empty generic-root roster does not certify revenue policy",
+      "malformed/missing source getters fail closed",
+      "mutable counterfeit getter cannot rewrite the copied snapshot",
+      "all payees excluded from Community selection and delivery",
+      "sponsor/applicant/withdrawn/non-member overlap deduplicated",
+      "less-than-three initial independent Members rejected",
+      "later applicant exclusions never reduce minimum quorum or auto-pay"
+    ],
+    "typescript": {
+      "command": "npx tsc --noEmit --target es2022 --module nodenext --moduleResolution nodenext --esModuleInterop --skipLibCheck test/V4/RevenueConflicts.fully.ts test/V4/CommunityRequest.fully.ts test/V4/SponsoredRevenue.fully.ts",
+      "exitCode": 0
+    },
+    "documentationUnitTests": 10,
+    "highGateUnitTests": 11
+  },
+  "documentation": {
+    "files": 38,
+    "declarations": {
+      "ContractDefinition": 31,
+      "FunctionDefinition": 237,
+      "VariableDeclaration": 182,
+      "EventDefinition": 45,
+      "ErrorDefinition": 46,
+      "StructDefinition": 5,
+      "EnumDefinition": 5
+    },
+    "errors": [],
+    "baseline": "docs/security-reports/v4-reviewer-conflicts-code-baseline-2026-12-03.json",
+    "baselineSha256": "0df842d1ea1a26c0fafd06ad1557b35566f50871c38a8435c3fe703ac24a5cff",
+    "transition": "Intentional logic/API change; old documentation-only baseline/evidence preserved. Explicit --baseline selects this reviewed program.",
+    "codeDelta": {
+      "addedFiles": [
+        "contracts/BERT/V4/interfaces/IRevenueBeneficiarySource.sol"
+      ],
+      "changedTokens": [
+        "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol",
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol",
+        "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol",
+        "contracts/BERT/V4/utils/RevenueErrors.sol"
+      ],
+      "changedAbis": [
+        "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol",
+        "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol",
+        "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol",
+        "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol",
+        "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol"
+      ]
+    }
+  },
+  "slither": {
+    "version": "0.11.6",
+    "report": "/var/folders/xq/30h4jqv52kn_4l240v64nz1c0000gn/T/bert-slither-high-2yGLsi/slither.json",
+    "reportSha256": "6995708f857c36de1aa05ee55d240564440259ab1a979bc4acb984b23fdc11e9",
+    "freshCommand": "SLITHER_BIN=/Users/daniilvolkova/.local/bin/slither npm run security:slither",
+    "total": 268,
+    "High": 33,
+    "Medium": 23,
+    "Low": 100,
+    "Informational": 112,
+    "Critical": 0,
+    "previousNormalizedFindingsRetained": 263,
+    "newFindings": {
+      "LowCallsLoop": 4,
+      "InformationalCostlyLoop": 1,
+      "review": "Fixed readonly targets, loops bounded16 before iteration, malformed snapshots rejected. Constructor failure before funds, deduplicated historical counts. Results remain visible; arbitrary malicious Treasury/source not authenticated."
+    },
+    "highIdentitiesRelocated": 9,
+    "highIdentitiesUnchanged": 24,
+    "reviewedGroups": 17,
+    "pinnedFiles": 140,
+    "gateInitialResult": "Blocked stale source pins and nine relocated High findings",
+    "postReviewGate": {
+      "command": "node scripts/security/check-slither-high.mjs --report /var/folders/xq/30h4jqv52kn_4l240v64nz1c0000gn/T/bert-slither-high-2yGLsi/slither.json",
+      "errors": [],
+      "reviewedHigh": 33,
+      "freshScanRepeatedByReportMode": false
+    },
+    "independentAudit": false
+  },
+  "sizes": {
+    "SponsoredFeeRouter": {
+      "creationBytes": 11763,
+      "runtimeBytes": 8006
+    },
+    "SponsoredRevenueRequestRegistry": {
+      "creationBytes": 79696,
+      "runtimeBytes": 26625
+    },
+    "SponsoredCommunityRequest": {
+      "creationBytes": 33112,
+      "runtimeBytes": 20685
+    },
+    "SponsoredCommunityRequestRegistry": {
+      "creationBytes": 34990,
+      "runtimeBytes": 34458
+    }
+  },
+  "remaining": [
+    "Final comprehensive contract cross-layer/security acceptance",
+    "Client/Graph/Console implementation and acceptance",
+    "Deployment identity/tooling/recovery and public testnet pilot"
+  ],
+  "publicTransactions": 0,
+  "gitCommitPushReleasePerformed": false
+}

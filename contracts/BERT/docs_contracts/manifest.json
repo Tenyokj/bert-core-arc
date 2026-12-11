@@ -1,0 +1,460 @@
+{
+  "scope": "contracts/BERT/",
+  "files": [
+    {
+      "source": "contracts/BERT/DAO/FundingPoolUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/DAO/FundingPoolUpgradeable.md",
+      "sha256": "ac608c985799ec380ddb1a7953c2c745bc0faff24f376da94d8cfb183390ada1"
+    },
+    {
+      "source": "contracts/BERT/DAO/GrantManagerUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/DAO/GrantManagerUpgradeable.md",
+      "sha256": "587876c805dd3628fb40128dbe8e270488f9004ad1bc3a1997f05310de46d384"
+    },
+    {
+      "source": "contracts/BERT/DAO/IdeaRegistryUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/DAO/IdeaRegistryUpgradeable.md",
+      "sha256": "94bd06d107120e1d0f56b9d63f106defc7144469e5b5135679b54d997d82d198"
+    },
+    {
+      "source": "contracts/BERT/DAO/ProtocolRevenueTreasury.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/DAO/ProtocolRevenueTreasury.md",
+      "sha256": "83189e9e1d7a060a0760705d0026659a5fff6a7715fdff114aea8992d4bd2807"
+    },
+    {
+      "source": "contracts/BERT/DAO/VotingSystemUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/DAO/VotingSystemUpgradeable.md",
+      "sha256": "c41caa740014dcf34932bdb6063a4ae414dc3ae3244a78cda41ddcd5a7b6afed"
+    },
+    {
+      "source": "contracts/BERT/V3/community/CommunityFactory.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/community/CommunityFactory.md",
+      "sha256": "fc821f7cb1317bf8821a0700c90eb771219132aa9b9386dc1dda2239c3c754e7"
+    },
+    {
+      "source": "contracts/BERT/V3/community/CommunityHub.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/community/CommunityHub.md",
+      "sha256": "706923097b7f1524aedbb0db17c2340c046fb3175a5a32c99ae847846d690b64"
+    },
+    {
+      "source": "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/community/CommunitySnapshotHubDeployer.md",
+      "sha256": "0752eef1c1ac2a28e430f52ebe188a136d458e03d8d2e363c7c362aad1bd1135"
+    },
+    {
+      "source": "contracts/BERT/V3/community/CommunityTreasury.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/community/CommunityTreasury.md",
+      "sha256": "24f7abbe4b3564f75a57d900c842237e2af51ca8a928b13aa80134f62208eff7"
+    },
+    {
+      "source": "contracts/BERT/V3/community/CommunityTreasuryDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/community/CommunityTreasuryDeployer.md",
+      "sha256": "4752c4d699d1bad67f4455c12ed142c45e3eac90ece817a8f87ec4e85e301946"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityFactory.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityFactory.md",
+      "sha256": "b23815cca4401576bdb743a4beee27b2259847f13d1b7a940c80b32a8a9b7417"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityHub.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityHub.md",
+      "sha256": "ebad7273e3a8e812139b0647523791ebc507b856f53e787eb854a30f82a1c448"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityHubV31.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityHubV31.md",
+      "sha256": "b0253358a77d2d546192286bc69324d963db0b404b9952ba230162e9f5c4e326"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityMembershipModule.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMembershipModule.md",
+      "sha256": "a577637e911cf0397bd6a40ad4932f87e1f0d09eab8c8ad0117c0fe973d00f46"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshot.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMembershipSnapshot.md",
+      "sha256": "9545b5ad1817cbc22a78b0fcc58fc715ad97d929704a2f33418dd457acd17405"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshotProvenance.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMembershipSnapshotProvenance.md",
+      "sha256": "edbd4edd3161722deb685ea81debf6b632f1b517930e3c12480e56e76be85e89"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityMilestoneManager.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMilestoneManager.md",
+      "sha256": "413c905b21720368ddd5048ebb85302c7f3d5bf21d0959300b587208f6740d1c"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityMilestoneTreasury.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMilestoneTreasury.md",
+      "sha256": "c3f7ab5be06f0c867f7b8f3e69a48ea934cc184493b043f33555ec93f8d252d6"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityMilestoneVoting.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityMilestoneVoting.md",
+      "sha256": "d414c7cc35304c2721023dd891ac33e66ac4ae0c5fb6b01037423673d3ad0317"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityProposalModule.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityProposalModule.md",
+      "sha256": "416a98848d66a4c74071736a93f58a9b3402926f65da92e9e9d5543c9c83eba5"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunitySnapshotHubDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunitySnapshotHubDeployer.md",
+      "sha256": "dca930223afcf29324046474ad08a332c3c68800a889a664fe729b768c5915fb"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityTrancheGovernance.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityTrancheGovernance.md",
+      "sha256": "337766867001c4d0ff0669abd2986eb90ee97ce0ca3ce885263052b36377fc8a"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityTreasury.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityTreasury.md",
+      "sha256": "09134527768c0838135c833226ef0378ae38350f1794ff12ee66ed0d64ac4437"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityTreasuryDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityTreasuryDeployer.md",
+      "sha256": "421f94e165883edf3575147d12fa8a6b5be6063fc8294540ba2a1970214054d5"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityVotingModule.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityVotingModule.md",
+      "sha256": "8e8e31116046874675a888fa71af22527c716a9d7d998fec436827b1c06da542"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/ICommunityWinnerSnapshot.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/ICommunityWinnerSnapshot.md",
+      "sha256": "66b1e28483873fe15e116cd23e2261654e4be0fd29491d838faf106a733859ae"
+    },
+    {
+      "source": "contracts/BERT/V3/interfaces/IGlobalBertReserve.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/interfaces/IGlobalBertReserve.md",
+      "sha256": "b85d19487fb75a72acb1fac7c060efe734e7a466d3b2ce71f2759860e5a16e6c"
+    },
+    {
+      "source": "contracts/BERT/V3/libraries/CommunityAdminActions.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/libraries/CommunityAdminActions.md",
+      "sha256": "50c423238f4b552fbbbb829e02983a07d73ca550813626dd0ea93c67e3b6e5eb"
+    },
+    {
+      "source": "contracts/BERT/V3/libraries/CommunityTypes.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/libraries/CommunityTypes.md",
+      "sha256": "ac40b0fa54a3eaea612edd8d727ecb18a753ff582d42387963c605f5a1b6e1f7"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/CommunityMembershipModule.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/CommunityMembershipModule.md",
+      "sha256": "9f380725b0202724c269d1c5552ec11b6d65c3a2871a1b06a4ce586852290cdd"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/CommunityMembershipSnapshotModule.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/CommunityMembershipSnapshotModule.md",
+      "sha256": "ca33bfef212883148bc16a21aa074f7b440a1680e84581b79c8cff197f626abe"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/CommunityMilestoneManager.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/CommunityMilestoneManager.md",
+      "sha256": "7b7ac57aea99ec674b76af8a7a292c88060bd66ab535b82693601174ab4af3d2"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/CommunityProposalModule.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/CommunityProposalModule.md",
+      "sha256": "3a69327b8bb41b065569c3c2bdbf45441a9cd4b4cb51d8358f8143ab1ea328e2"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/CommunityVotingModule.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/CommunityVotingModule.md",
+      "sha256": "a34373a4fe6fec0093dc51474962f002a21d09d96615361bc22573cbeb657f1b"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/CommunityWinnerSnapshot.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/CommunityWinnerSnapshot.md",
+      "sha256": "b194921a1dc6ff78479bc1f1a7966f2407685152f8d48b66c0cbc95e284ddc77"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/deployers/CommunityMembershipModuleDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityMembershipModuleDeployer.md",
+      "sha256": "7fd21fdebeea9c48bfbc25b77bef0485cbdb5f62140d7084ae74462fefe4089f"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.md",
+      "sha256": "cfb21b1bbc58a252bec417b5fd37ea7b92b302f6f4e73fa89b853397d77e9afb"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/deployers/CommunityMilestoneModuleDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityMilestoneModuleDeployer.md",
+      "sha256": "94941de3509d4372f070adc1bf88fd46257d004b6eaa9db785a9685828f53f91"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/deployers/CommunityProposalModuleDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityProposalModuleDeployer.md",
+      "sha256": "c6c75ab8b0d868a7262685fb6df102a03d06c05dab6c4e731aaa05e8e7d51bf8"
+    },
+    {
+      "source": "contracts/BERT/V3/modules/deployers/CommunityVotingModuleDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/modules/deployers/CommunityVotingModuleDeployer.md",
+      "sha256": "d667222d99bff8faf541b60326b6c2ecead32f6f2e80513a641eb31d6152f578"
+    },
+    {
+      "source": "contracts/BERT/V3/utils/CommunityErrors.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/utils/CommunityErrors.md",
+      "sha256": "1bf09fe8bb1cf46675061fc01ed4b8d06f7e841e25250105f004840a5dfb3909"
+    },
+    {
+      "source": "contracts/BERT/V3/utils/CommunityOriginErrors.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/utils/CommunityOriginErrors.md",
+      "sha256": "fe46c2f796936909c494befc7c7d398fa2507083273669e6d6defe5a5c9115b4"
+    },
+    {
+      "source": "contracts/BERT/V3/utils/CommunitySnapshotErrors.sol",
+      "reference": "contracts/BERT/docs_contracts/V3/utils/CommunitySnapshotErrors.md",
+      "sha256": "5ea3aa0168277664bf3ae247ea11fcf119a121708ea70791656f36324e06b022"
+    },
+    {
+      "source": "contracts/BERT/V4/escrow/SponsoredMilestoneEscrow.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/escrow/SponsoredMilestoneEscrow.md",
+      "sha256": "52a7067665cb648b8b0502f01b0d439316566a614c4b14bfc86dc0af6dae8606"
+    },
+    {
+      "source": "contracts/BERT/V4/escrow/deployers/SponsoredEscrowDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/escrow/deployers/SponsoredEscrowDeployer.md",
+      "sha256": "96fc2c9ae648278094344fcad50ef1c4c5f024c0b70083007b2daf5853474d63"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ICommunityAdminNonce.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ICommunityAdminNonce.md",
+      "sha256": "c2700505c353b193de5936069c1155ed75e4f5379f9b195f954c6b1e353a560a"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/IRevenueBeneficiarySource.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/IRevenueBeneficiarySource.md",
+      "sha256": "62e27902df5ea1a03c101005a54498bbe9794bf90422ebcb8afedb62eabdd204"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredCommunityConsent.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredCommunityConsent.md",
+      "sha256": "dee8e4332a8f13ebe93c49f704ff61b11b05d5a58ad10ee5703b5d6d3adcf22f"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredCommunityRequest.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredCommunityRequest.md",
+      "sha256": "0d9eebba2123b1a450a5c931711e44eb2ae809bb51349a4bca39909835e16a9a"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredCommunityRequestRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredCommunityRequestRegistry.md",
+      "sha256": "6233b67de00ad1e44982d29fa5a741271c3e0fb55cf78db6bc9490c9d4553239"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredFeeRouter.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredFeeRouter.md",
+      "sha256": "cb04761a71e921e6294e8991d3c3bc5733a4ad68fe15a01a534f4d4a375d48f6"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredJuryPolicy.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredJuryPolicy.md",
+      "sha256": "42d41f388d53f7c387c188b60606bb1d5806d05dd86730206846fde8c2bdc7ec"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredMilestoneEscrow.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredMilestoneEscrow.md",
+      "sha256": "096a5c3327b903d0e5719f9529bc17dd657df0e6b3105b4d68615345affa6e7c"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredOrderDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredOrderDeployer.md",
+      "sha256": "0034954f250efada23eedac1c7b13c864c85eb46be019fa605714022fad78fda"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredRequest.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredRequest.md",
+      "sha256": "ddbca3f49bfe41203158979a8f4bf346ff4613671cee81e049ae9b38972eba09"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredRequestRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredRequestRegistry.md",
+      "sha256": "4fe0b9384c28ba764c25cc7539cfa3480fdaa070f0e2d8906a321add4c424d5b"
+    },
+    {
+      "source": "contracts/BERT/V4/interfaces/ISponsoredRevenueRequestRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/interfaces/ISponsoredRevenueRequestRegistry.md",
+      "sha256": "d854867ddcee7f3543975872cf68b467c68f2e578bc3f2890ac9cb272d6abbe7"
+    },
+    {
+      "source": "contracts/BERT/V4/libraries/V4Types.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/libraries/V4Types.md",
+      "sha256": "f9e9e348dfc68b91bec373b3c0cd6da8f54127e4f9f2d108c2b3a096b35805ec"
+    },
+    {
+      "source": "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/policies/SponsoredCommunityConsent.md",
+      "sha256": "d3879539f865c4b8936a157c1827846257f4135aa69e5650dbc1693966195b6c"
+    },
+    {
+      "source": "contracts/BERT/V4/policies/SponsoredJuryPolicy.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/policies/SponsoredJuryPolicy.md",
+      "sha256": "aa1f9d7284284d2fa090668293a65db70bf41c69bb5304a3b6fedaf812f073f5"
+    },
+    {
+      "source": "contracts/BERT/V4/policies/deployers/SponsoredJuryDeployer.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/policies/deployers/SponsoredJuryDeployer.md",
+      "sha256": "ea5301bd9db712f9d1e3eb98c28a8c9235de97bab807ad4cf1b7d8fc795a2d2e"
+    },
+    {
+      "source": "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/requests/SponsoredCommunityRequest.md",
+      "sha256": "cb97446c4cb481b49f223f5f3a335e47bed1ba41fbc1d03ea2448d945aa593df"
+    },
+    {
+      "source": "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/requests/SponsoredCommunityRequestRegistry.md",
+      "sha256": "4ae1284c917f7bebf979095c780a54cac6947af8e0b1c205014adb3d7a798530"
+    },
+    {
+      "source": "contracts/BERT/V4/requests/SponsoredRequest.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/requests/SponsoredRequest.md",
+      "sha256": "724d2cf79079c70d89296ad26f5765e915999cf212a49badc5c0c2b3b326dfe0"
+    },
+    {
+      "source": "contracts/BERT/V4/requests/SponsoredRequestRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/requests/SponsoredRequestRegistry.md",
+      "sha256": "c858ec6542abe50aca007b32c225505659e095a4c0a37130e5b8edb5b1c1580d"
+    },
+    {
+      "source": "contracts/BERT/V4/requests/SponsoredRevenueRequestRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/requests/SponsoredRevenueRequestRegistry.md",
+      "sha256": "b956955b5ce3ef09b2c791bc2d4ee73ba1cf1b6c7fc14e9d939ec1c1e35bf69c"
+    },
+    {
+      "source": "contracts/BERT/V4/revenue/SponsoredFeeRouter.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/revenue/SponsoredFeeRouter.md",
+      "sha256": "1e2e2482e4335dc4fa9bd82ac683757dec700dfc10eebf68679b1b9ae1814586"
+    },
+    {
+      "source": "contracts/BERT/V4/utils/CommunityConsentErrors.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/utils/CommunityConsentErrors.md",
+      "sha256": "5016dbdcf2e8fae5dffaacd7ab938bc86624b6ef51371fdd5fdea12d2c95f373"
+    },
+    {
+      "source": "contracts/BERT/V4/utils/CommunityPolicyErrors.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/utils/CommunityPolicyErrors.md",
+      "sha256": "3a7ba1d41397a6ae0e048303b80f0b358d649fe2b2d54df8222fde61ded91f4f"
+    },
+    {
+      "source": "contracts/BERT/V4/utils/EscrowEnums.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/utils/EscrowEnums.md",
+      "sha256": "e0311a5e6ab4f2396e72d02e0d6931490668e9af447b99135f68d3f38e3c5265"
+    },
+    {
+      "source": "contracts/BERT/V4/utils/RequestEnums.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/utils/RequestEnums.md",
+      "sha256": "0663be2b0aac0c7e50c92082e7c944c71faf356564111255d9f0441483b3c8f7"
+    },
+    {
+      "source": "contracts/BERT/V4/utils/RevenueErrors.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/utils/RevenueErrors.md",
+      "sha256": "23036fb1e23e93e5f6f9ca82c8a684ef698a6232ac65c20e82a8f96374a072f3"
+    },
+    {
+      "source": "contracts/BERT/V4/utils/V4Errors.sol",
+      "reference": "contracts/BERT/docs_contracts/V4/utils/V4Errors.md",
+      "sha256": "363da1c55823d21173470f9d60653ee4f355cac5f75e588d9928cabaf38eeda3"
+    },
+    {
+      "source": "contracts/BERT/extensions/PoPVerifierUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/extensions/PoPVerifierUpgradeable.md",
+      "sha256": "2a7801a5f59ba5b2db09e81f6e4804d5385717f1ccfbf0c012251d4081b86423"
+    },
+    {
+      "source": "contracts/BERT/extensions/ReputationSystemUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/extensions/ReputationSystemUpgradeable.md",
+      "sha256": "a7b36f5609a7dcedd9fc1444238cd7b52c4d89c633b4b337c01aa4572460c27d"
+    },
+    {
+      "source": "contracts/BERT/extensions/Roles/RolesAwareUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/extensions/Roles/RolesAwareUpgradeable.md",
+      "sha256": "7f62673f042f6e7e3d98783d519b44beb994c23646a02dab38b585472c896b51"
+    },
+    {
+      "source": "contracts/BERT/extensions/Roles/RolesRegistryUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/extensions/Roles/RolesRegistryUpgradeable.md",
+      "sha256": "bff052099af09b6a12e9da7275342d7c9ad90f6eda41b4be1c81af5e5135b2db"
+    },
+    {
+      "source": "contracts/BERT/extensions/VoterProgressionUpgradeable.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/extensions/VoterProgressionUpgradeable.md",
+      "sha256": "a0e50af619c1bbc26ae9b105fbdd7d5d5b9c7113cd8909850c6d26ccd29129aa"
+    },
+    {
+      "source": "contracts/BERT/interfaces/ICommunityFactoryRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/ICommunityFactoryRegistry.md",
+      "sha256": "fe613735546d94bded60dcde337db92ee007c37057a00218e788530ce1d509f0"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IFundingPool.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IFundingPool.md",
+      "sha256": "3e0767bbc907780d5bef72516df136e2bb8a87bb431e21fe918a05000f42082c"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IGrantManager.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IGrantManager.md",
+      "sha256": "efb7129c96d1acfbf62d4273706594b8052d0b8c89cc3c5872685188def667b9"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IHumanVerifier.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IHumanVerifier.md",
+      "sha256": "319719f7297bd2c0cf9a3230bc1b9bdaa4bd2061e8f7d6df3998a88c8a016604"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IIdeaRegistry.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IIdeaRegistry.md",
+      "sha256": "c3462d0758f5684f1ad5934b23d2266dfad31707114cde9a46412326bb242814"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IProtocolRevenuePool.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IProtocolRevenuePool.md",
+      "sha256": "32057c269344da2bd71bcd294cd56327715f023bd3097724aa1af6111288046f"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IProtocolRevenueTreasury.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IProtocolRevenueTreasury.md",
+      "sha256": "5ef0099c79e2bc0942ebff323014641571aba5e90d4519e99e2cbe72c8bf15a0"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IReputationSystem.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IReputationSystem.md",
+      "sha256": "e42d52fd989b5e1a10db3670bdecda6035c29834ebc199a70339609a799c5893"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IRoles.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IRoles.md",
+      "sha256": "4406be310febd2ead5ec43db425d04f3282d66c8073befeddb16b0dbc671c2a1"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IVoterProgression.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IVoterProgression.md",
+      "sha256": "b1a9b8474334b83217c0071b1106ab3c3a44bd32a2f12a9a9c2cac0ba8efe931"
+    },
+    {
+      "source": "contracts/BERT/interfaces/IVotingSystem.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/interfaces/IVotingSystem.md",
+      "sha256": "f155eb4912052cac6b2911ea5377947809c8305169ff68a22736336295558661"
+    },
+    {
+      "source": "contracts/BERT/utils/Errors.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/utils/Errors.md",
+      "sha256": "84d1cc2e65300363a872b4940a2c641088d56dd59dac860dd854047d2a7dab5d"
+    },
+    {
+      "source": "contracts/BERT/utils/IdeaStatus.sol",
+      "reference": "contracts/BERT/docs_contracts/V2/utils/IdeaStatus.md",
+      "sha256": "9cf402567c7e8d7986b30511cc3cd08ddd90eed8cbe7e166221430a02a1f3514"
+    }
+  ]
+}

@@ -1,12 +1,7 @@
 # Errors
 
-**Summary**
-Centralized error definitions for the DAO system.
+This reference moved to the organized current-source catalogue.
 
-**Role In System**
-Standardized revert reasons shared across all contracts for consistent debugging.
+[Open the current contract reference](V2/utils/Errors.md).
 
-**Key Features**
-- Validation errors (zero address, invalid id)
-- Role and permission errors
-- State errors (already distributed, not ended, etc.)
+[Browse all BERT contracts](README.md).

@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "status": "local-integrated-community-policy-not-publicly-deployed",
+  "scope": "Fixed-origin Hub creation, actual Admin consent, complete historical conflict-adjusted Member selection/milestone review, and organizer-only economic refunds around the existing request/kernel.",
+  "publicActions": {
+    "deployments": false,
+    "transactions": false,
+    "settingsChanges": false,
+    "commitPushRelease": false
+  },
+  "checks": {
+    "fullCore": {
+      "command": "npx hardhat test mocha",
+      "passing": 410,
+      "failing": 0,
+      "log": "/tmp/bert-v4-community-accepted-tests.log"
+    },
+    "communityFlow": {
+      "file": "test/V4/CommunityRequest.fully.ts",
+      "passing": 23,
+      "includes": "Real Factory/Hub/snapshot/consent, 66 applications, three complete delivery stages, correction, timeouts, conflicts, pause, relayed refunds, donations and adverse tokens/callbacks."
+    },
+    "adminNonceRegression": {
+      "file": "test/V4/CommunityConsent.fully.ts",
+      "behavior": "Old approval invalid after Admin removal/readdition; current incarnation must explicitly approve again."
+    },
+    "typecheck": {
+      "command": "npx tsc --noEmit --target es2022 --module nodenext --moduleResolution nodenext --esModuleInterop --skipLibCheck test/V4/CommunityRequest.fully.ts test/V4/CommunityConsent.fully.ts",
+      "exitCode": 0,
+      "scope": "New and changed regression files plus imports, not unrestricted repository-wide TypeScript."
+    },
+    "gateUnitTests": {
+      "command": "npm run test:slither-gate",
+      "passing": 11,
+      "failing": 0
+    },
+    "slither": {
+      "version": "0.11.6",
+      "freshCommand": "npm run security:slither",
+      "cleanCompile": true,
+      "report": "/var/folders/xq/30h4jqv52kn_4l240v64nz1c0000gn/T/bert-slither-high-yy36sJ/slither.json",
+      "reportSha256": "db2ec15aa38cb2146593b8df8144f2f0d302ab2ccca0d80863dea29eab265fe3",
+      "counts": {
+        "High": 31,
+        "Medium": 23,
+        "Low": 96,
+        "Informational": 111
+      },
+      "total": 261,
+      "newHigh": 7,
+      "newHighFunctionGroups": 2,
+      "priorHighFingerprintsUnchanged": 24,
+      "gateBehavior": "Fresh scan failed on seven new High and two changed pins. After explicit scoped review, supplied-report gate passes on 31 reviewed High and 124 current pins. No suppression or auto-refresh.",
+      "limits": "Medium/Low/Informational not cleared. Temporary log/report paths may be cleaned. Not independent audit."
+    }
+  },
+  "artifactSizes": {
+    "CommunitySnapshotHubDeployer": {
+      "creationBytes": 42581,
+      "runtimeBytes": 4021
+    },
+    "SponsoredCommunityRequest": {
+      "creationBytes": 20107,
+      "runtimeBytes": 13096
+    },
+    "SponsoredCommunityRequestRegistry": {
+      "creationBytes": 21494,
+      "runtimeBytes": 21236
+    }
+  },
+  "reviewGroups": [
+    {
+      "id": "B09",
+      "function": "SponsoredCommunityRequest.fund",
+      "check": "reentrancy-balance",
+      "expectedResults": 5,
+      "status": "reviewed-with-assumptions",
+      "rationale": "All mutating entry points are nonReentrant. funded is set before consent/token calls and rolls back atomically on failure. Consent is the constructed fixed child, request belongs to the reviewed fixed registry; organizer alone supplies funds. Before/after balances enforce exact transfer and zero new residue/allowance, never determine vote weight or a changing external entitlement. Trusted exact-transfer USDC and reviewed canonical roots remain assumptions.",
+      "evidence": [
+        "test/V4/CommunityRequest.fully.ts#requires exact Admin quorum before funding, binds canonical terms, and gives no EOA selection override",
+        "test/V4/CommunityRequest.fully.ts#rolls back consent and funded state on taxed/surcharged input, rather than consuming approval",
+        "test/V4/CommunityRequest.fully.ts#blocks a token callback during funding with the real reentrancy guard"
+      ]
+    },
+    {
+      "id": "B10",
+      "function": "SponsoredCommunityRequest.withdrawOrganizerRefund",
+      "check": "reentrancy-balance",
+      "expectedResults": 2,
+      "status": "reviewed-with-assumptions",
+      "rationale": "Refund entitlement derives only from funded original budget, actual selected child budget and terminal unapproved remainder. refundedToOrganizer advances before external interactions; every mutating entry point is guarded and failures roll back. Relays cannot change the fixed human organizer payee, double claim a prior relay or sweep donated surplus. Before/after balances assert exact transfer, not a balance-derived entitlement. Trusted USDC and canonical underlying registry/kernel remain assumptions.",
+      "evidence": [
+        "test/V4/CommunityRequest.fully.ts#keeps donations outside refund entitlement and blocks taxed/blocked refunds atomically",
+        "test/V4/CommunityRequest.fully.ts#blocks reentry during a refund without changing the fixed payee",
+        "test/V4/CommunityRequest.fully.ts#isolates correction ballots, denies self-review, and preserves earned credits on later timeout"
+      ]
+    }
+  ],
+  "scopedRawFindings": [
+    {
+      "id": "166b150a81222c48e244076e3ef00fa1bb58346df12bbc13b34db04a167d0f6f",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequest.fund(address[]) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#141-173):\n\tExternal call allowing reentrancy:\n\t- usdc.safeTransferFrom(msg.sender,address(this),budget) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#157)\n\tBalance read before the call:\n\t- beforeOrganizer = usdc.balanceOf(organizer) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#156)\n\tPossible stale balance used after the call in a condition:\n\t- usdc.balanceOf(address(this)) != beforeBalance + budget || usdc.balanceOf(organizer) + budget != beforeOrganizer (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#160-161)\n\t\t- stale variable `beforeOrganizer`\n"
+    },
+    {
+      "id": "2d86f078b60762f4cc604f3b0f55b2d56b077ff94beba54bdfacd9ea277715eb",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequest.fund(address[]) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#141-173):\n\tExternal call allowing reentrancy:\n\t- request.fund() (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#167)\n\tBalance read before the call:\n\t- beforeBalance = usdc.balanceOf(address(this)) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#155)\n\tPossible stale balance used after the call in a condition:\n\t- usdc.balanceOf(address(this)) != beforeBalance (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#170)\n\t\t- stale variable `beforeBalance`\n"
+    },
+    {
+      "id": "8f8f52c11aea74db571a5c70cbbaeaa48e4d1949ff03bfd5946d1b099f01f8bc",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequest.withdrawOrganizerRefund() (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#315-356):\n\tExternal call allowing reentrancy:\n\t- usdc.safeTransfer(organizer,amount) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#346)\n\tBalance read before the call:\n\t- beforeOrganizer = usdc.balanceOf(organizer) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#340)\n\tPossible stale balance used after the call in a condition:\n\t- usdc.balanceOf(address(this)) + amount != beforeBalance || usdc.balanceOf(organizer) != beforeOrganizer + amount (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#349-350)\n\t\t- stale variable `beforeOrganizer`\n"
+    },
+    {
+      "id": "9df4e843a96bb8ec8f98556d43674b8a38946ad560b4904d96819f9766f9e068",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequest.fund(address[]) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#141-173):\n\tExternal call allowing reentrancy:\n\t- usdc.forceApprove(address(request),0) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#168)\n\tBalance read before the call:\n\t- beforeBalance = usdc.balanceOf(address(this)) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#155)\n\tPossible stale balance used after the call in a condition:\n\t- usdc.balanceOf(address(this)) != beforeBalance (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#170)\n\t\t- stale variable `beforeBalance`\n"
+    },
+    {
+      "id": "a7ec9a5e1b9df430d02704d3613a0b2f06bfb9a5dc70c38c2acce5481770e67b",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequest.fund(address[]) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#141-173):\n\tExternal call allowing reentrancy:\n\t- usdc.forceApprove(address(request),budget) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#166)\n\tBalance read before the call:\n\t- beforeBalance = usdc.balanceOf(address(this)) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#155)\n\tPossible stale balance used after the call in a condition:\n\t- usdc.balanceOf(address(this)) != beforeBalance (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#170)\n\t\t- stale variable `beforeBalance`\n"
+    },
+    {
+      "id": "afc865c286ca44e28d4323935da92179c96c3ce69b61e2db9bfb59b42f5d137c",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequest.withdrawOrganizerRefund() (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#315-356):\n\tExternal call allowing reentrancy:\n\t- usdc.safeTransfer(organizer,amount) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#346)\n\tBalance read before the call:\n\t- beforeBalance = usdc.balanceOf(address(this)) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#339)\n\tPossible stale balance used after the call in a condition:\n\t- usdc.balanceOf(address(this)) + amount != beforeBalance || usdc.balanceOf(organizer) != beforeOrganizer + amount (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#349-350)\n\t\t- stale variable `beforeBalance`\n"
+    },
+    {
+      "id": "ccc508dfa83d81c07edff6eb32afddd72381967c92d1c1aa6d49c1e68ef79ea8",
+      "check": "reentrancy-balance",
+      "impact": "High",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequest.fund(address[]) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#141-173):\n\tExternal call allowing reentrancy:\n\t- usdc.safeTransferFrom(msg.sender,address(this),budget) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#157)\n\tBalance read before the call:\n\t- beforeBalance = usdc.balanceOf(address(this)) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#155)\n\tPossible stale balance used after the call in a condition:\n\t- usdc.balanceOf(address(this)) != beforeBalance + budget || usdc.balanceOf(organizer) + budget != beforeOrganizer (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#160-161)\n\t\t- stale variable `beforeBalance`\n\t- usdc.balanceOf(address(this)) != beforeBalance (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#170)\n\t\t- stale variable `beforeBalance`\n"
+    },
+    {
+      "id": "10942b937bc276d41641c21831de7da305ea266be70623dbfac87c21a5457397",
+      "check": "calls-loop",
+      "impact": "Low",
+      "confidence": "Medium",
+      "description": "SponsoredCommunityRequest._exclude(address) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#383-391) has external calls inside a loop: membership.getPastEligibleMember(account,snapshotBlock) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#387)\n\tCalls stack containing the loop:\n\t\tSponsoredCommunityRequest.processApplications(uint256)\n"
+    },
+    {
+      "id": "4bf0ae6505896b7894b8d38a1d3c6a882126845f9531b87db6548aba61a4cc16",
+      "check": "calls-loop",
+      "impact": "Low",
+      "confidence": "Medium",
+      "description": "SponsoredCommunityRequest.processApplications(uint256) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#178-215) has external calls inside a loop: _exclude(request.getApplication(i + 1).executor) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#201)\n"
+    },
+    {
+      "id": "99e3cf8f1a029d4147c1a0a2c580c023573df2effac1264b1b617fbbfb5207e9",
+      "check": "reentrancy-benign",
+      "impact": "Low",
+      "confidence": "Medium",
+      "description": "Reentrancy in SponsoredCommunityRequestRegistry.createRequest(address,uint256,uint256,V4Types.RequestTerms) (contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol#34-47):\n\tExternal calls:\n\t- policy = address(new SponsoredCommunityRequest(msg.sender,requestsRegistry,origin,community,snapshotBlock,consentExpiresAt,terms)) (contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol#40-42)\n\tState variables written after the call(s):\n\t- requests[++ requestCount] = policy (contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol#44)\n\t- requests[++ requestCount] = policy (contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol#44)\n"
+    },
+    {
+      "id": "5d37de37498f5bc0e1ed853bd4324e3cdabb8f75bc44e447cb873f9e9e17945c",
+      "check": "timestamp",
+      "impact": "Low",
+      "confidence": "Medium",
+      "description": "SponsoredCommunityRequest._checkSelection() (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#405-420) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < applicationDeadline (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#412)\n\t- block.timestamp >= selectionDeadline (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#415)\n"
+    },
+    {
+      "id": "b35e392ea0cfff1c8118069609bbbc508763e89435175d95ee7be7d9e159d2a8",
+      "check": "timestamp",
+      "impact": "Low",
+      "confidence": "Medium",
+      "description": "SponsoredCommunityRequest.processApplications(uint256) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#178-215) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < applicationDeadline (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#182)\n"
+    },
+    {
+      "id": "caeda69845fd90ac96a0a92ae3a5da1d1a67ff8988a48f65d934c7a6f36c87ad",
+      "check": "timestamp",
+      "impact": "Low",
+      "confidence": "Medium",
+      "description": "SponsoredCommunityRequest.fund(address[]) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#141-173) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp >= applicationDeadline (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#148)\n"
+    },
+    {
+      "id": "dbe8cb64362ae5ac05be7c2a1476a57158be727216ede686fd6f6eeea9022533",
+      "check": "timestamp",
+      "impact": "Low",
+      "confidence": "Medium",
+      "description": "SponsoredCommunityRequest._checkReview(uint256,uint256) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#432-449) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp >= escrow.reviewDeadline() (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#444)\n"
+    },
+    {
+      "id": "11c79176ad5193fe2c9203ca2a046aa2161949dfa327f546110f21082e97008d",
+      "check": "assembly",
+      "impact": "Informational",
+      "confidence": "High",
+      "description": "CommunitySnapshotHubDeployer.deployHub(uint256,CommunityTypes.CommunityConfig) (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#73-119) uses assembly\n\t- INLINE ASM (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#91-93)\n\t- INLINE ASM (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#101-103)\n"
+    },
+    {
+      "id": "78fd5fd013cc0df0797f186c660462e952d412169485932659c8feca6f033b33",
+      "check": "assembly",
+      "impact": "Informational",
+      "confidence": "High",
+      "description": "CommunityHubCreationCode.constructor(bytes) (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#20-26) uses assembly\n\t- INLINE ASM (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#23-25)\n"
+    },
+    {
+      "id": "4b7e29d5312bab1bccfdbef897c7fda5d8a2569b17e3fb25b7b9353a2ec1f1b2",
+      "check": "costly-loop",
+      "impact": "Informational",
+      "confidence": "Medium",
+      "description": "SponsoredCommunityRequest._exclude(address) (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#383-391) has costly operations inside a loop:\n\t- excludedPopulation ++ (contracts/BERT/V4/requests/SponsoredCommunityRequest.sol#388)\n\tCalls stack containing the loop:\n\t\tSponsoredCommunityRequest.processApplications(uint256)\n"
+    },
+    {
+      "id": "d8d03e3f22f6a1982ecd186095720e6a0674d07f669549ec4fc5d3fa2e2b5a2d",
+      "check": "too-many-digits",
+      "impact": "Informational",
+      "confidence": "Medium",
+      "description": "CommunitySnapshotHubDeployer.constructor(CommunityFactory) (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#48-70) uses literals with too many digits:\n\t- code = type()(CommunityHub).creationCode (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#59)\n"
+    },
+    {
+      "id": "f45d103b9ce858841a27c7cc0881e8ae69fde99c3beb7f5cc583db612582aee0",
+      "check": "too-many-digits",
+      "impact": "Informational",
+      "confidence": "Medium",
+      "description": "CommunitySnapshotHubDeployer.constructor(CommunityFactory) (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#48-70) uses literals with too many digits:\n\t- revert CommunitySnapshotDeployerMismatch(bytes32,bytes32)(helper.codehash,keccak256(bytes)(type()(CommunityMembershipSnapshotModuleDeployer).runtimeCode)) (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#56)\n"
+    },
+    {
+      "id": "f71de957396274e0f8e5aba6ad17dc4cb4230f627b86a20ec70d6e3221588689",
+      "check": "too-many-digits",
+      "impact": "Informational",
+      "confidence": "Medium",
+      "description": "CommunitySnapshotHubDeployer.constructor(CommunityFactory) (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#48-70) uses literals with too many digits:\n\t- helper.codehash != keccak256(bytes)(type()(CommunityMembershipSnapshotModuleDeployer).runtimeCode) (contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol#55)\n"
+    }
+  ],
+  "sourceSha256": {
+    "contracts/BERT/V3/community/CommunitySnapshotHubDeployer.sol": "c22fc6f051e90a26f1587b87299b87b9a6753f97c1f05e4d06b27f9f58362578",
+    "contracts/BERT/V3/community/CommunityTreasury.sol": "24f7abbe4b3564f75a57d900c842237e2af51ca8a928b13aa80134f62208eff7",
+    "contracts/BERT/V3/interfaces/ICommunitySnapshotHubDeployer.sol": "33ab08874656052c4b6500dcf38c8e3e0a950a09ab74b5585ad05e408a9c33dc",
+    "contracts/BERT/V3/interfaces/IGlobalBertReserve.sol": "b85d19487fb75a72acb1fac7c060efe734e7a466d3b2ce71f2759860e5a16e6c",
+    "contracts/BERT/V3/utils/CommunityOriginErrors.sol": "b171f90bf06261d84d12b8b9c2720c524b51e6f9df70f850229c851fe5c4dedf",
+    "contracts/BERT/V4/interfaces/ICommunityAdminNonce.sol": "86be6f2c630e1b0e01a04c4b907d34c1e25eae769d2439060c2b7ac7b43f93ee",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequest.sol": "5793c495d8bc17f4fa132319d8f7bf2e77d3311d6db2f30caa40b2037d9c8c6a",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityRequestRegistry.sol": "341fdd295b2006dd62b01acb6b6a60f8e889298a9a03cd3a0d1562524e77d92a",
+    "contracts/BERT/V4/requests/SponsoredCommunityRequest.sol": "192076a6d17fb0c9b2afb693bd4b9f10d1f92fefcf02bc95a898045499e609c8",
+    "contracts/BERT/V4/requests/SponsoredCommunityRequestRegistry.sol": "a35d3eed0b875cb99152ace3806e03c42e4caeb8398184bbf74896af17b58cc0",
+    "contracts/BERT/V4/utils/CommunityPolicyErrors.sol": "96397146407b03d12d4269fa52d235e97eeefb2bd70b75d2a85bb540691681c8",
+    "test/V4/CommunityRequest.fully.ts": "1e52b243d4c92091d4d02583ec4d17644aeaba9e759f21690556a73674a0c8ef",
+    "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol": "6bb996ebfaa71e9b8cd9318651a9fd2adfb8cd6790ee14afb4dea3fd93828794",
+    "test/V4/CommunityConsent.fully.ts": "a1f3c9947f3201de2a0eb7c86023c0de286a9cb859e83aca7835fda94d2d1ae6"
+  },
+  "previousPinChanges": [
+    {
+      "path": "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol",
+      "old": "4b69ec67851cda0480e99a8e5b2c92ab47ea634178f3b3455a92ee231e447123",
+      "next": "6bb996ebfaa71e9b8cd9318651a9fd2adfb8cd6790ee14afb4dea3fd93828794"
+    },
+    {
+      "path": "test/V4/CommunityConsent.fully.ts",
+      "old": "3d2b6c62e75943343907fcfd2b752c80a356dedf838464172331c407795d9a8f",
+      "next": "a1f3c9947f3201de2a0eb7c86023c0de286a9cb859e83aca7835fda94d2d1ae6"
+    }
+  ],
+  "trustRoots": [
+    "Canonical Community registry chooses immutable, specifically reviewed origin and underlying request registry addresses; runtime/getters of an arbitrary lookalike do not certify its initial storage.",
+    "Origin constructs only its pinned compiled Hub code, uses the reserved creator/config/Treasury and a snapshot helper with exact runtime. Actual activation is required. Factory governance, module/helper configuration, verifier and linked AdminActions library remain rollout-review roots.",
+    "No new public canonical origin/registry exists and no old Community is retrofitted.",
+    "Trusted exact-transfer USDC assumption; unsupported behavior fails closed, a malicious balance-lying token is outside this assumption."
+  ],
+  "composition": {
+    "externalMode": "Community via SponsoredCommunityRequestRegistry",
+    "underlyingMode": "Organizer with the ownerless Community policy contract, NOT the human sponsor, as organizer/decision authority",
+    "indexerRequirement": "Recognize canonical parent/request relationship; do not relabel arbitrary Organizer contracts.",
+    "funding": "External original organizer only. No CommunityTreasury, V2 bonds/pledges or V2.4 revenue custody spent.",
+    "arbitration": false
+  },
+  "remaining": [
+    "Approve V4 economics and fee routing; local 300 bps fixture is not protocol economic policy.",
+    "Full NatSpec and final cross-layer contract acceptance/security review.",
+    "Verified public root deployment configuration, native/public/browser acceptance, indexers/UI/Console and public rollout."
+  ],
+  "notes": [
+    "Initial mixed incremental artifacts triggered exact helper hash mismatch; clean compile resolved it without removing the guard.",
+    "One test run raced a clean-building scanner and could not read deleted artifacts; final full run was separate and passed.",
+    "Concrete unchanged CommunityTreasury and reserve interface now source-pinned, closing prior coverage omission.",
+    "Source-hash changes to the earlier standalone consent evidence are historical; that JSON was not overwritten."
+  ]
+}

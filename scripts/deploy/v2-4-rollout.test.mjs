@@ -61,6 +61,20 @@ test("confirmed transaction is verified again without a second broadcast", async
   assert.equal(f.args.evidence.operations.test.status, "confirmed");
 });
 
+test("fixed deployment nonce is checked inside the journal before any send and on recovery", async () => {
+  const raced = journalFixture();
+  raced.args.provider.getTransactionCount = async () => 8;
+  await assert.rejects(journalTransaction({ ...raced.args, expectedNonce: 7 }), /Nonce changed after deployment planning/);
+  assert.equal(raced.sends(), 0);
+  assert.deepEqual(raced.args.evidence.operations, {});
+  const f = journalFixture();
+  await journalTransaction({ ...f.args, expectedNonce: 7 });
+  await assert.rejects(journalTransaction({ ...f.args, expectedNonce: 8 }), /Journal nonce differs/);
+  f.args.evidence.chainId = 1;
+  await assert.rejects(journalTransaction({ ...f.args, expectedNonce: 7 }), /Journal chain differs/);
+  assert.equal(f.sends(), 1);
+});
+
 test("ambiguous send never automatically resends; exact hash recovery works", async () => {
   const f = journalFixture();
   f.args.signer.sendTransaction = async () => { throw new Error("already known"); };

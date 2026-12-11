@@ -6,15 +6,19 @@
     "test": "hardhat test",
     "te": "hardhat test",
     "compile": "hardhat compile",
+    "docs:contracts": "node scripts/docs/generate-contract-reference.mjs",
+    "docs:contracts:check": "node scripts/docs/generate-contract-reference.mjs --check",
+    "security:slither": "node scripts/security/check-slither-high.mjs",
+    "test:slither-gate": "node --test scripts/security/slither-high.test.mjs",
     "mint:local-v3-usdc": "hardhat run scripts/local/mint-v3-test-usdc.ts --network localhost"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-ethers": "4.2.1",
     "@nomicfoundation/hardhat-ethers-chai-matchers": "3.0.13",
     "@nomicfoundation/hardhat-ignition": "3.1.9",
-    "@nomicfoundation/hardhat-mocha": "3.1.0",
+    "@nomicfoundation/hardhat-mocha": "4.0.2",
     "@nomicfoundation/hardhat-network-helpers": "3.0.12",
-    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "3.0.7",
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",
     "@nomicfoundation/hardhat-typechain": "3.1.3",
     "@nomicfoundation/hardhat-verify": "3.1.4",
     "@types/chai": "4.3.20",
@@ -26,18 +30,27 @@
     "ethers": "6.17.0",
     "forge-std": "github:foundry-rs/forge-std#v1.9.4",
     "hardhat": "3.21.0",
-    "mocha": "11.8.0",
+    "mocha": "12.0.3",
     "ts-node": "^10.9.2",
     "typescript": "~5.8.0"
   },
   "engines": {
     "node": ">=22.13.0"
   },
+  "overrides": {
+    "serialize-javascript@>=7.0.0 <7.1.3": "7.1.3",
+    "hardhat": {
+      "ws": "8.23.1"
+    },
+    "cross-spawn@>=7.0.0 <7.1.1": "7.1.1",
+    "ws@>=8.0.0 <8.23.1": "8.23.1",
+    "viem@>=2.0.0 <3.0.0": "$viem"
+  },
   "dependencies": {
     "@nomicfoundation/hardhat-ignition-ethers": "3.1.6",
     "@openzeppelin/contracts": "5.0.2",
     "@openzeppelin/contracts-upgradeable": "5.0.2",
-    "viem": "2.57.11",
+    "viem": "2.58.11",
     "wagmi": "3.1.3"
   }
 }

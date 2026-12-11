@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-05",
+  "status": "bounded-local-client-qa-accepted-public-rollout-open",
+  "publicTransactionsSent": false,
+  "core": {
+    "ordinaryTests": 459,
+    "coverageTests": 459,
+    "coveragePercent": {
+      "lines": 92.19,
+      "statements": 89.65
+    },
+    "deploymentGuards": 11,
+    "slitherGateTests": 11
+  },
+  "client": {
+    "frontendTests": 301,
+    "graphGeneratorTests": 8,
+    "consoleTests": 27,
+    "modes": [
+      "Organizer",
+      "Jury",
+      "Community"
+    ],
+    "communityUiReceipts": 42,
+    "browserErrors": [],
+    "unconfiguredWrites": [],
+    "productionFixtureMode": true
+  },
+  "graph": {
+    "events": 63,
+    "fixtureMode": "browser settlement",
+    "deployments": {
+      "primary": "QmQk1dEKW38iRrzpuGTkXdhpW4fZb94qcMwxcJQNN7Vz9p",
+      "replay": "QmfCnS4nXYaFY6d5iQbV3xwsZm2R2VGxZTbG7YjdRuNeHZ"
+    },
+    "checks": [
+      "Actual Graph deployment, same-block child/consent/escrow discovery, both applications, correction, Member review and final credit/refund/fee state agree with RPC",
+      "All 63 emitted V4 logs reconcile by chain/transaction/log ID; no duplicate constructor/template events",
+      "Actual snapshot/revert/replacement blocks remove orphan request/event and restore observed counters",
+      "Independent clean replay equals reorg-corrected entity and event state",
+      "Actual Console block-pinned reader verifies Graph identity/hash and each displayed request against RPC"
+    ]
+  },
+  "slither": {
+    "counts": {
+      "High": 33,
+      "Medium": 23,
+      "Low": 100,
+      "Informational": 113
+    },
+    "reviewedHigh": 33,
+    "gateErrors": [],
+    "scannedReportSha256": "4f103fa1fd6e1636ec7417c2b331b692b89e7435d988ab5f8fc73c8294b31010",
+    "configPinReviewedAfterInitialGateStop": true,
+    "limitation": "Reviewed High trust boundaries retained, not zero findings or an independent audit. Medium/Low/Informational are not cleared by the High gate."
+  },
+  "evidenceSha256": {
+    "v4-client/native-creation-report.json": "30cacdd168442931f2374b64536594a507906d76d1a1067ea198b0067359b2c8",
+    "v4-client/native-funding-applications-report.json": "72866461f5f763ebc524060c8ef314fe819273c2bdbfe5293e47af532f9f81e9",
+    "v4-client/native-contest-report.json": "820c7edbb85b9b2b9da01e33d95f018ad4692caf875e57686f055414338cfe03",
+    "v4-client/native-delivery-report.json": "3e829f4a06aeb0cf68588d84708781391a188f3e23f3e67e10f522a534af88e9",
+    "v4-client/native-organizer-delivery-report.json": "b0fc69dbe98577c34114a4fc9a3cb97e8ea5e7454bdaf798ec384fea136de7e6",
+    "v4-community/native-community-setup-report.json": "f266b4d1c523fd37c8cefe78086957e5748defdc70586614e730445289829b51",
+    "graph-acceptance.json": "1801ef349ba0c2d46979311993139490fa676a196b6ac58ce78b8db609884e3b",
+    "v4-client/report.json": "29bc0483d8ad051a3dcf2d04740386277f2ecd3c750df7720471c3df691a6f0e",
+    "bert-v4-slither-qa.log": "30d2ad22d109f30464dec7746cbbfdceec9f21b42954ac90bd204272cb4c539b",
+    "bert-v4-slither-gate-final-qa.log": "f7ffc3d2b622cda5d2cb5e853208bea21019066f888b9effa328022eb5e5e125",
+    "coverage-log": "72a5da89d8546d4eb0d2369ea1961d4eb8e8a38c407aa45b08e5bd46d97e968e",
+    "core-test-log": "cd1c56ce90d7535d8aa8c3fbf63c0c35741f02502d29e334557615aca1fe68fa",
+    "coverage-test-log": "72a5da89d8546d4eb0d2369ea1961d4eb8e8a38c407aa45b08e5bd46d97e968e",
+    "deploy-unit-test-log": "3e807955284d721f2766281f17124a5544d896f7f4d3bc73816e20491363be02",
+    "slither-gate-test-log": "15716914c20a7ef79fcf72d5b5611d7c6428157adc694299da0b15e4141d6b9b",
+    "frontend-test-log": "51aaea78571abef6e825162cdba2a94aaa4f36b9629a2257a5e7f8c55d94400d",
+    "generator-test-log": "ca671c3bfc16eb9a38f4204142afe328b6db05386e9bc5a84fcf440d9d58184d",
+    "console-test-log": "59eea1ff57547a45883ccb0c221165ba7d402a2d7cfc12ab00a132f66685358d"
+  },
+  "sourceSha256": {
+    "core/release-config/arc-testnet-v4.candidate.json": "b40228182bf3b1b72b79b32838b7473c7915a62334bfd5d44e9d83f6df1d7d31",
+    "core/scripts/deploy/lib/v4-rollout.mjs": "db67fecfe235a4ec2f40e8598e3bd7859433f6cf10213b82f405d342a11add5a",
+    "core/scripts/deploy/rollout-v4.mjs": "d0234a4342391406e1b65171d66d4c6e0a660334ed74363aaf033f80baf7b0cf",
+    "core/scripts/deploy/rollout-v4.ts": "592ae69d50887390436289e754f79d21f85db30d9af62902b4a937cbcbceb569",
+    "core/test/V4/Rollout.fully.ts": "ee17c1a05fafada0623ab7af2d8b439da97584ad674a7d969dc94315dfce7b0d",
+    "core/test/deployment-artifacts.ts": "eb4e1be4c2fe97e7af6e19347737783ebea77db8d1e10d2ce7de9171ec746072",
+    "core/docs/security-reports/slither-high-baseline-2026-12-02.json": "d74d5352d06f5b96552dbfb38bee9c41531d4ad85a41f5a2cc97d090cb40ee13",
+    "frontend/scripts/e2e/next-fixture.mjs": "22ff9490fdc52ea86f90dc9877c92bb69821e7a8a52a3964e5df2281adbd73db",
+    "frontend/scripts/e2e/v4-create-local.mjs": "1923da13067c630e29baffab48ca3f2dd6ee976a33da84d71b38e12a6384affe",
+    "frontend/scripts/e2e/v4-community-local.mjs": "35b9dac58d209646f306670853379b9cda1896f301d8f9a25662982a2d0d7d6b",
+    "frontend/subgraph-v4/scripts/accept-local.mjs": "4b64856c2aabb23c230e2d157e92eb0a9bf54e9a1809803e670a04886c967d8c",
+    "frontend/tsconfig.json": "6aa84bf934aac20598d3d0d781716e0f9e0267b3ecf2fe7d5b6edec8f1195a6d",
+    "console/src/lib/v4-indexer.ts": "605463a8829decf8443e4974fbf87f0c7bf53d03dca6bd879ff5c4bb17f4eba5"
+  },
+  "limits": [
+    "Owned local chain31337; MockUSDC, mock legacy dependencies and injected TEST wallet, not MetaMask/native Arc USDC.",
+    "Additional positive Organizer setup creation/funding/application are fixture calls; its selection, acceptance, proof, review and settlement are browser actions.",
+    "This is bounded regression coverage, not every possible wallet/RPC/timeout/spam/load/deep-reorg branch or mainnet safety proof.",
+    "Earlier dev/HMR parse error was not reproduced in production runs; its root cause is not declared universally fixed.",
+    "No public deployment, release manifest/Arc write activation, origin-Community setup UI, Studio deployment, explorer verification or public pilot completed.",
+    "No built-in arbitration/objective-quality guarantee, APY or equity shares."
+  ]
+}

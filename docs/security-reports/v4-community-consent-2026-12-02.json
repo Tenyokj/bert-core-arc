@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "status": "local-standalone-consent-and-birth-provenance-not-complete-community-policy",
+  "branch": "feat/v4-sponsored-requests",
+  "scope": "Current-Admin consent to an opaque immutable request commitment and append-only optional snapshot constructor records. No Member ballots, authenticated request adapter or spending authorization.",
+  "publicActions": {
+    "transactions": false,
+    "deployments": false,
+    "configurationChanges": false,
+    "commitPushRelease": false
+  },
+  "checks": {
+    "focused": {
+      "command": "npx hardhat test mocha test/V3/CommunitySnapshotProvenance.fully.ts test/V4/CommunityConsent.fully.ts test/V4/CommunityConsentIntegration.fully.ts",
+      "passing": 22,
+      "failing": 0,
+      "log": "/tmp/bert-community-consent-focused-final.log"
+    },
+    "fullCore": {
+      "command": "npx hardhat test mocha",
+      "passing": 386,
+      "failing": 0,
+      "log": "/tmp/bert-community-consent-accepted-core.log"
+    },
+    "typecheck": {
+      "command": "npx tsc --noEmit --target es2022 --module nodenext --moduleResolution nodenext --esModuleInterop --skipLibCheck test/V3/CommunitySnapshotProvenance.fully.ts test/V4/CommunityConsent.fully.ts test/V4/CommunityConsentIntegration.fully.ts",
+      "exitCode": 0,
+      "scope": "The three new regression files and their imported types; not an unrestricted repository-wide TypeScript check."
+    },
+    "gateTests": {
+      "command": "npm run test:slither-gate",
+      "passing": 11,
+      "failing": 0
+    },
+    "slither": {
+      "version": "0.11.6",
+      "freshCommand": "npm run security:slither",
+      "cleanCompile": true,
+      "report": "/var/folders/xq/30h4jqv52kn_4l240v64nz1c0000gn/T/bert-slither-high-EtTaEr/slither.json",
+      "reportSha256": "744085d6f920c64591d4121426bf306e0548b92081a55ab420b3a6a0d6deb603",
+      "counts": { "High": 24, "Medium": 23, "Low": 89, "Informational": 105 },
+      "total": 241,
+      "newHigh": 0,
+      "previousHighFingerprintsUnchanged": 24,
+      "sourcePinning": "Previous 104 hashes unchanged; eight reviewed additive source/test files pinned. Supplied-report gate rerun after manual amendment passes with 112 pinned files.",
+      "limits": "High-only gate, not security clearance of other results or an independent audit. Temporary raw report/log paths may not survive machine cleanup."
+    }
+  },
+  "newSourceFindings": [
+    {
+      "id": "30aeaec40e79a1e765975880f64c4acd51e7c1ff70dfe801682cfecfb19d2df4",
+      "check": "calls-loop",
+      "impact": "Low",
+      "function": "SponsoredCommunityConsent.consume",
+      "review": "View role checks inside a witness capped at 64 distinct approved addresses. Full-size mock-Hub consumption tested below 1000000 gas. Arbitrary malicious Hub gas/revert behavior is not excluded; genuine Hub authentication remains an integration gate."
+    },
+    {
+      "id": "a64a5b15734168c4e8acc5bda47f2713ab6f5cc0224ea080184b11fc0f5159f4",
+      "check": "timestamp",
+      "impact": "Low",
+      "function": "SponsoredCommunityConsent.constructor",
+      "review": "Intentional future expiry and maximum 90-day wall-clock validity. Not randomness. Chain timestamp assumptions remain."
+    },
+    {
+      "id": "accd18e1cebc94562316fdbefbe9f56dccd70f05f620d9c766232904bd418ce8",
+      "check": "timestamp",
+      "impact": "Low",
+      "function": "SponsoredCommunityConsent._checkAvailable",
+      "review": "Intentional expiry at timestamp >= expiresAt; no automatic use/payment. Pause does not extend wall-clock consent validity."
+    }
+  ],
+  "initialFindingRemoved": {
+    "check": "uninitialized-local",
+    "impact": "Medium",
+    "change": "Explicit address(0) initialization of sorted-witness sentinel, identical to Solidity's previous default. No suppression or claimed exploit fix."
+  },
+  "artifactSizes": {
+    "SponsoredCommunityConsent": { "creationBytes": 3542, "runtimeBytes": 2501 },
+    "CommunityMembershipSnapshotModuleDeployer": { "creationBytes": 12677, "runtimeBytes": 12649 }
+  },
+  "sourceSha256": {
+    "contracts/BERT/V3/interfaces/ICommunityMembershipSnapshotProvenance.sol": "05000a7a6df9ba028c97f54883a7a53354c137818fe4f96343e0e10df593b076",
+    "contracts/BERT/V3/modules/deployers/CommunityMembershipSnapshotModuleDeployer.sol": "3562b8564b3006c6d97f42481012fca1b1117c6032b6bc278ede0472cc97684e",
+    "contracts/BERT/V4/policies/SponsoredCommunityConsent.sol": "4b69ec67851cda0480e99a8e5b2c92ab47ea634178f3b3455a92ee231e447123",
+    "contracts/BERT/V4/interfaces/ISponsoredCommunityConsent.sol": "63012ed06ae5fdcedd460b3ef0459786c7c4173c28bde9ddf90ee612116f7a6f",
+    "contracts/BERT/V4/utils/CommunityConsentErrors.sol": "45baca59e3fcda45e63b0579601f56d0f31ef5146481ed86b99cb08134bff60b",
+    "test/V3/CommunitySnapshotProvenance.fully.ts": "1dd4f89cb3bd66035284ad36b1ac202005d270da92f17440c67f51bc2ff62f11",
+    "test/V4/CommunityConsent.fully.ts": "3d2b6c62e75943343907fcfd2b752c80a356dedf838464172331c407795d9a8f",
+    "test/V4/CommunityConsentIntegration.fully.ts": "503e2862a789dbc9db5ca712a93db741fed70f95d12f53de067a19afec80cd46"
+  },
+  "remaining": [
+    "Authenticate genuine Hub/modules; getter/schema/Factory checks and module births alone are insufficient.",
+    "Compute exact complete request commitment in the adapter and bind actual request consumer before intake.",
+    "Implement approved conflict-adjusted historical Member electorate, majority/minimum-three ballots and request/escrow integration.",
+    "Complete V4 revenue/economics, full NatSpec pass and final contract acceptance before public rollout.",
+    "No public/browser acceptance, fresh npm audit or independent audit in this pass."
+  ]
+}

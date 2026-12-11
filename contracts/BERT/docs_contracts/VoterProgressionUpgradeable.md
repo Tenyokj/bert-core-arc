@@ -1,22 +1,7 @@
 # VoterProgressionUpgradeable
 
-**Summary**
-Tracks winning votes and grants curator/reviewer roles when thresholds are met.
+This reference moved to the organized current-source catalogue.
 
-**Role In System**
-Progression layer that rewards active voters with higher privileges.
+[Open the current contract reference](V2/extensions/VoterProgressionUpgradeable.md).
 
-**Key Features**
-- Tracks per-user winning votes
-- Grants CURATOR_ROLE and REVIEWER_ROLE at thresholds
-- Exposes progression status helpers
-
-**Access Control**
-- Only VotingSystem can register winning votes
-- Uses `RolesAwareUpgradeable` modifiers
-
-**Dependencies**
-- `RolesRegistryUpgradeable` for role grants
-
-**Upgradeability**
-Upgradeable. Storage gap is included.
+[Browse all BERT contracts](README.md).

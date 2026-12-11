@@ -11,7 +11,7 @@ Recorded public Arc Testnet layers are **V2.4** (with retained V2.3 grant rules)
 [local contract acceptance](V4-CONTRACT-ACCEPTANCE.md) and
 [bounded local client/indexer QA](V4-CLIENT-QA.md), not public deployment.
 See [current releases](CURRENT-RELEASE.md) and the
-[complete ecosystem diagram in README](../README.md#complete-bert-ecosystem-architecture).
+[complete ecosystem map](ECOSYSTEM-MAP.md).
 
 ## Ecosystem Inventory
 
@@ -32,7 +32,9 @@ See [current releases](CURRENT-RELEASE.md) and the
 
 These are component/data/authority maps with explicitly labelled asset paths, not
 sequence diagrams or proof that arbitrary deployments are correctly configured.
-The README contains the combined large map; these views keep each layer readable.
+The [separate ecosystem map](ECOSYSTEM-MAP.md) contains the combined large diagram;
+the [README overview](../README.md#bert-ecosystem-overview) and these layer views
+keep the introduction readable.
 
 ### V2.4: Global Funding And Revenue
 

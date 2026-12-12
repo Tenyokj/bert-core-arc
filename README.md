@@ -14,55 +14,6 @@ BERT is programmable stablecoin-native funding infrastructure for transparent gr
 
 Explore indexed testnet activity in [BERT Console](https://bertdao-console.vercel.app) ([source](https://github.com/Tenyokj/bert-console-arc)). The console is read-only; contract state and transaction receipts remain authoritative.
 
-Arc Testnet rollout: [V2.4 transparent treasury and protocol revenue](docs/V2.4-ARC-TESTNET-RELEASE.md).
-FundingPool 2.0.0 and immutable ProtocolRevenueTreasury 1.0.0 are deployed;
-V2 is active, Graph v0.4.0 and both clients are verified. The 20% eligible-fee
-policy is **active since November 27, 2026, 10:03:38 UTC (block 74359134)**. Receipt, RPC state and
-Graph/client proxies confirm activation. V2.4 is delivered and activated for
-testnet; a public revenue pilot remains recommended follow-up,
-not claimed acceptance. V3.2.1 contracts are unchanged. Current addresses are in
-the deployment manifest; the pre-V2.4 snapshot is retained separately for history.
-The [release configuration/runbook](docs/V2.4-RELEASE-CONFIGURATION.md) records
-owner-selected testnet terms and offline validation; it is not public-write approval.
-
-**V4 contracts, indexer and main client are published on Arc Testnet.**
-[Release record and addresses](docs/V4-ARC-TESTNET-RELEASE.md) describe the exact scope.
-[Current Arc acceptance](docs/V4-ARC-ACCEPTANCE.md) distinguishes the
-public Organizer pilot from automated Jury/Community native-fork checks.
-The immutable [Sponsored Requests layer](docs/V4-SPONSORED-REQUESTS-SPEC.md)
-supports prefunded briefs, competing applications, three decision modes and
-isolated milestone delivery. Its separate Graph and read-only Console are public;
-the owner approved main-site V4 actions on 12 December for Arc Testnet only,
-with reviewed runtime/provenance guards. Mainnet is unsupported.
-
-Organizer order 1 is completed and fully settled: 1 test USDC = 0.776 executor +
-0.024 RevenueTreasury +0.20 organizer refund. Automated Jury/Community checks
-executed 127 transactions on a pinned native Arc fork, including correction,
-settlement and no-quorum refunds. These are not public Jury/Community pilots.
-No additional manual pilot is required under the owner's revised acceptance plan.
-
-The [historical Membership extension](docs/V4-COMMUNITY-SNAPSHOT.md) and
-[fixed-origin Community policy](docs/V4-COMMUNITY-POLICY.md) use a new snapshot
-Factory; existing Communities and their histories are not upgraded or imported.
-The [fee router](docs/V4-PROTOCOL-REVENUE.md) withholds 3% of accepted gross and
-routes all of that earned fee to the existing Treasury. V2.4 economics, old
-Factories and the FundingPool allowlist were not changed by the V4 rollout.
-
-Earlier [contract acceptance](docs/V4-CONTRACT-ACCEPTANCE.md),
-[client QA](docs/V4-CLIENT-QA.md), [10 December acceptance](docs/V4-FINAL-CANDIDATE.md)
-and [NatSpec review](docs/V4-NATSPEC-REVIEW.md) preserve their original dates and
-test environments. Their test counts are not new test runs on every docs update.
-Coverage and deployment-size checks are [separate mandatory checks](docs/TESTING.md#v4-coverage-and-deployment-size-checks):
-all scenarios run under instrumentation, while actual EVM sizes use uninstrumented
-artifacts. Hub-origin code storage remains bounded and exact-byte verified.
-See the [kernel review](docs/V4-KERNEL-SECURITY-REVIEW.md) and
-[Jury review](docs/V4-JURY-SECURITY-REVIEW.md). The current layout/selection review is
-[here](docs/V4-REQUESTS-SECURITY-REVIEW.md); earlier reports preserve pre-refactor evidence.
-Public V2/V3 deployments and settings are unchanged; no arbitration or mainnet release is promised.
-The [cross-layer High review](docs/SLITHER-HIGH-REVIEW-2026-12-02.md) explains all
-reviewed raw High results, explicit authority assumptions and the reproducible
-`npm run security:slither` local gate. Passing it is not an independent audit.
-
 The protocol keeps proposal intake, voting rounds, treasury accounting, and staged grant distribution onchain. Economic flows are USDC-native: proposal deposits, vote commitments, treasury balances, reserve accounting, and grant payouts all settle in USDC-compatible units.
 
 The V2/V3 voting model can enforce a configured verification-attestation gate through a dedicated verifier contract. V2/V3 funding votes are capital-weighted in USDC, and the configured V2 per-pledge cap applies when enabled. V4 Community decisions instead use one eligible historical Member address per vote, not USDC weight. Current testnet Demo attestations are not proof of personhood; the planned production policy is described below.
@@ -286,8 +237,8 @@ pick a focused task from the [starter issue drafts](docs/STARTER-ISSUES.md).
 
 ### V4 Documentation Map
 
-Start with [current Arc acceptance](docs/V4-ARC-ACCEPTANCE.md) for deployment and
-remaining publication work, [dated candidate acceptance](docs/V4-FINAL-CANDIDATE.md)
+Start with [current Arc acceptance](docs/V4-ARC-ACCEPTANCE.md) for published scope
+and verification limits, [dated candidate acceptance](docs/V4-FINAL-CANDIDATE.md)
 for earlier local checks and [dependency triage](docs/V4-DEPENDENCY-TRIAGE-2026-12-10.md)
 for open npm advisories. Local functional acceptance is not a clean dependency
 audit, public deployment or independent security audit.

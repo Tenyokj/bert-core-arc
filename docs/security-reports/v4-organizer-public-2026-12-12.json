@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "scope": "Completed public Arc Testnet Organizer order 1 happy path only; not Jury/Community acceptance, mainnet approval or audit",
+  "chainId": 5042002,
+  "requestId": "1",
+  "request": "0x790b03c6aE0b35045F5349CF2933D87DE1FfDA45",
+  "escrow": "0xc3FeFf3a0620E5409eFeD47073cdb1930500c1B3",
+  "router": "0x89091ca33e5518dBC894a9A6AA87c6753379Fa32",
+  "treasury": "0xeCF9D2fD1914D1aFa124498931fdAA976D4e143b",
+  "releaseFingerprint": "0x02d87331e7f68fe52aeb5439bf5eff40c743a37a4539d1440c2fb3d19d4d7b1a",
+  "receipts": [
+    {
+      "kind": "approval",
+      "hash": "0xb2030d15c8fa40ae60aad2ba5e1c2851edea945aea4b8cfe5946f21fb632f8ca",
+      "blockNumber": "76924418",
+      "blockHash": "0x848c2901c7fabcbdf2784154ec7c861c84c407d93cd00287649ddfd75a03fcdb",
+      "sender": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+      "target": "0xc3FeFf3a0620E5409eFeD47073cdb1930500c1B3",
+      "status": "success",
+      "call": {
+        "functionName": "decide",
+        "args": [
+          "1",
+          "2",
+          0,
+          "0x1c4116befb94f4f3dafdf8c18c20733b7d0218f744b670808a6da5e65ad8ae56"
+        ]
+      },
+      "transfers": []
+    },
+    {
+      "kind": "executorWithdrawal",
+      "hash": "0x3540b6828d305b56d7039b86c9cdcf2dc5360b3a1e16aea946849f9c6a371d9c",
+      "blockNumber": "76924640",
+      "blockHash": "0xcbaa5bc08f1d9efeb64a50a460228dfcd87258c5e1f1fe5ebc12e621cbdcdc36",
+      "sender": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+      "target": "0xc3FeFf3a0620E5409eFeD47073cdb1930500c1B3",
+      "status": "success",
+      "call": {
+        "functionName": "withdraw",
+        "args": [
+          "0x6eA54179ba3004bc35cfAf6A67ddd9C6e5A1c6cc"
+        ]
+      },
+      "transfers": [
+        {
+          "eventName": "Transfer",
+          "args": {
+            "from": "0xc3FeFf3a0620E5409eFeD47073cdb1930500c1B3",
+            "to": "0x6eA54179ba3004bc35cfAf6A67ddd9C6e5A1c6cc",
+            "value": "485000"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "feeCollection",
+      "hash": "0xee50d3a8300631d49619db08905f5d3fe265d86dd1e0bfdfe116a0c135ec6798",
+      "blockNumber": "76924772",
+      "blockHash": "0x797041e8a1818e969a56cfa014efaa79e918a2432280ff4fc119d57943529c10",
+      "sender": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+      "target": "0x89091ca33e5518dBC894a9A6AA87c6753379Fa32",
+      "status": "success",
+      "call": {
+        "functionName": "collect",
+        "args": [
+          "1"
+        ]
+      },
+      "transfers": [
+        {
+          "eventName": "Transfer",
+          "args": {
+            "from": "0xc3FeFf3a0620E5409eFeD47073cdb1930500c1B3",
+            "to": "0x89091ca33e5518dBC894a9A6AA87c6753379Fa32",
+            "value": "24000"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "treasuryForwarding",
+      "hash": "0xf5075f7bd18e3717fc1a27cc98f6e27a9d9446fdcb2caa3137c64a9d2d975684",
+      "blockNumber": "76924926",
+      "blockHash": "0x3a2206a1bb55e9d09ad4828a84b4c13773640c57d16c06db13082800642d22b7",
+      "sender": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+      "target": "0x89091ca33e5518dBC894a9A6AA87c6753379Fa32",
+      "status": "success",
+      "call": {
+        "functionName": "forward",
+        "args": [
+          "24000"
+        ]
+      },
+      "transfers": [
+        {
+          "eventName": "Transfer",
+          "args": {
+            "from": "0x89091ca33e5518dBC894a9A6AA87c6753379Fa32",
+            "to": "0xeCF9D2fD1914D1aFa124498931fdAA976D4e143b",
+            "value": "24000"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "organizerRefund",
+      "hash": "0x51e71b4c0f28351de956a246057a7c3c92572a5f53c73757fcc0b0035a09ee48",
+      "blockNumber": "76925024",
+      "blockHash": "0x6976b12d310ed0b984c0af5bdcef4f7102251894af456123286c84216753b5b9",
+      "sender": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+      "target": "0x790b03c6aE0b35045F5349CF2933D87DE1FfDA45",
+      "status": "success",
+      "call": {
+        "functionName": "withdrawRefund"
+      },
+      "transfers": [
+        {
+          "eventName": "Transfer",
+          "args": {
+            "from": "0x790b03c6aE0b35045F5349CF2933D87DE1FfDA45",
+            "to": "0xA4B0a01dB1d68D4CDB007F78bAB63Cb4ebd814bF",
+            "value": "200000"
+          }
+        }
+      ]
+    }
+  ],
+  "firstWithdrawal": "0x0e97c041ba5349ce9f33ed86a2e79e990a74e965bfcac4065fb2a3a5d03ff253",
+  "totals": {
+    "funded": "1000000",
+    "executor": "776000",
+    "treasury": "24000",
+    "organizerRefund": "200000"
+  },
+  "final": {
+    "block": "76925409",
+    "blockHash": "0x01fd0a478c3d3bbaee91cebe0c4c2be571dd4692c16f9238133d5b830b2e9fc0",
+    "status": "Completed",
+    "custody": {
+      "request": "0",
+      "escrow": "0",
+      "router": "0"
+    },
+    "executorCredit": "0",
+    "sponsorCredit": "0",
+    "feeCredit": "0",
+    "pendingRevenue": "0",
+    "humanRefund": "0"
+  },
+  "indexCheck": {
+    "checkedAt": "2026-12-12T10:19:53.519Z",
+    "graphEndpoint": "https://api.studio.thegraph.com/query/1742046/bert-v-4-arc-testnet/v4.0.0",
+    "meta": {
+      "block": {
+        "number": 76926017,
+        "hash": "0xc3c33c64fb49d3765985925716fff5d8a54fc03a8222580b3a391bf21e942ccf"
+      },
+      "hasIndexingErrors": false
+    },
+    "indexes": [
+      {
+        "id": "5042002:0xb8fe319064978bf88c008aeaeee28d00d7271102",
+        "observedRequests": "1",
+        "observedCompleted": "1",
+        "observedApprovedGross": "800000",
+        "observedExecutorWithdrawn": "776000",
+        "observedFeesCollected": "24000",
+        "observedFeesForwarded": "24000",
+        "coverage": "OBSERVED_EVENTS_ONLY"
+      }
+    ],
+    "consoleEndpoint": "https://bertdao-console.vercel.app/api/v4",
+    "status": "verified",
+    "observed": {
+      "observedRequests": "1",
+      "observedCompleted": "1",
+      "observedApprovedGross": "800000",
+      "observedExecutorWithdrawn": "776000",
+      "observedFeesCollected": "24000",
+      "observedFeesForwarded": "24000"
+    }
+  },
+  "transactionsSentByAgent": 0
+}

@@ -36,6 +36,11 @@
     See `docs/V4-CONTROLLED-ROLLOUT.md`; public client activation remains separate.
 
 **Local E2E**
+0. `scripts/local/accept-v4-arc-fork.mjs` - automated Jury/Community delivery and
+   no-quorum refunds against installed V4 infrastructure on a pinned native Arc
+   fork. Owns loopback port 19550, chain 31337; no public sends or MockUSDC.
+   See `docs/V4-ARC-ACCEPTANCE.md`; helper tests are in
+   `scripts/local/lib/v4-fork-checks.test.mjs`.
 1. `scripts/local/mint-v3-test-usdc.ts` - mint MockUSDC to local Hardhat test wallets only
 2. `scripts/local/verify-v3-test-wallets.ts` - record local-only PoP attestations for Hardhat test wallets
 3. `scripts/local/advance-time.ts` - advance the local Hardhat clock for deadline tests only

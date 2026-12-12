@@ -1,0 +1,1013 @@
+{
+  "status": "passed",
+  "recordedAt": "2026-12-12T10:55:23.956Z",
+  "scope": "Contract-only Jury and Community acceptance on a disposable native Arc fork; not public transactions, browser/MetaMask or live indexer acceptance",
+  "forkBlock": 76925409,
+  "forkHash": "0x01fd0a478c3d3bbaee91cebe0c4c2be571dd4692c16f9238133d5b830b2e9fc0",
+  "chainId": 31337,
+  "publicTransactionsSent": 0,
+  "fixtureChanges": [
+    "Disposable local development balances",
+    "Local impersonation of the verifier administrator only to install a disposable attestation signer",
+    "Local EIP-712 credentials are not proof of personhood",
+    "Local time jumps do not satisfy public deadlines"
+  ],
+  "receipts": [
+    {
+      "label": "Fork-only Jury happy path",
+      "hash": "0xfbe8b9db4c1a667156543e9069cd6e34c2976870162a7ae6991d124edc3bae12",
+      "blockNumber": 76925410,
+      "blockHash": "0x13fbc35bbe5a26c7967563a92210f09b0f78eb5f4c0fe19b12ada059a9b773ce",
+      "status": 1
+    },
+    {
+      "label": "exact request approval",
+      "hash": "0x39fefc18221b68b554d0054dd83155a39a9b3ad854db6748ed9f4fdb78096102",
+      "blockNumber": 76925411,
+      "blockHash": "0x9a39608ff3311ea685fa1fa998d312d3de4f14eb5b48f7cdf0043c5e92058610",
+      "status": 1
+    },
+    {
+      "label": "prefund request",
+      "hash": "0x44aed19ef0009f7553af7d256bcc41683b83a9ccf12c272a7bf6b53f57918dab",
+      "blockNumber": 76925412,
+      "blockHash": "0x21f41a18b89fd429dd9505372b0cc06d3c86f02dc678777ae8b3b82a6269fbbc",
+      "status": 1
+    },
+    {
+      "label": "submit application",
+      "hash": "0x468e0a74eee15e9685bfa9297746ffa284b8791b30d72d802a8544b5f79b999c",
+      "blockNumber": 76925413,
+      "blockHash": "0x366c39c99b6d338afb69bc2542062a4255974a125b31b1c318653846cc20c10b",
+      "status": 1
+    },
+    {
+      "label": "Jury selection 1/2",
+      "hash": "0xafca339155d12c222da1202006415bc53711c1c2563916cf83c84d1a0753cbed",
+      "blockNumber": 76925415,
+      "blockHash": "0xd52df64fb032a7b688ea5d6bd12d9c4e823acd3f0e077eaec7257f6608370beb",
+      "status": 1
+    },
+    {
+      "label": "Jury selection 2/2",
+      "hash": "0xe651e337c2a945afd02dfd2308aa033ead81811309126b3ab74b7c459ecb7988",
+      "blockNumber": 76925416,
+      "blockHash": "0x0d2a811816f31b3985b25bd1eeb8cc86962b74fca5810a6fe43fdcf0fed1a000",
+      "status": 1
+    },
+    {
+      "label": "Jury quorum awards escrow",
+      "hash": "0x44a7936a292c815dd1c9a57f5a68f4e18f9b57405a4023475b8a4a06dfb341c4",
+      "blockNumber": 76925417,
+      "blockHash": "0xd88b8a1d776763785d48a06ddad403e5caa2a526280fc73836a02450f01349af",
+      "status": 1
+    },
+    {
+      "label": "executor accepts exact configuration",
+      "hash": "0x772ac025b7b64b90ec4571e28a47cc0dc8c337b895207ac417a2c76c7821d564",
+      "blockNumber": 76925418,
+      "blockHash": "0x27562d4b67188bd1def6b8388907dcc0e7b83d2bff0199a3a199a08ce5bb6496",
+      "status": 1
+    },
+    {
+      "label": "submit initial proof",
+      "hash": "0x62de6074c1cbb8411f9e15e2c2ec849d9672b7a9d0fec5e83778b40c52a2ef27",
+      "blockNumber": 76925419,
+      "blockHash": "0x2c60bdd60189f302418a4bee45dc3c2ec3baddaaff579e01dc8eb57db16f1347",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0x604b6b3a69c9c97cf41a3a262ed4efa9775b3203656e89a146bd368cfa314372",
+      "blockNumber": 76925420,
+      "blockHash": "0x0c54d55b569dd18c9165542b2c149df3cf6889a9cbfa77c85aa1a6443d4cfb40",
+      "status": 1
+    },
+    {
+      "label": "review quorum ballot",
+      "hash": "0x6a98f131db5a90ae0231fa2e410a38d7abfae5307f632ae0e7b84967166d5d78",
+      "blockNumber": 76925421,
+      "blockHash": "0xe0fdc29cc807d032820c92ce49244568a2f3c02a7525372c89258e0aeaf82b5d",
+      "status": 1
+    },
+    {
+      "label": "execute exact proof decision",
+      "hash": "0x8d79c533929203e913cec44230b784c95e0735bcec6de0ecc68f19da52159165",
+      "blockNumber": 76925422,
+      "blockHash": "0x7126143c87df984e2b0feeb4970c23ff533d1ae207d5c387ea99b6bfca2b4298",
+      "status": 1
+    },
+    {
+      "label": "submit corrected proof",
+      "hash": "0x6df3823ae0fc97cbfe608933948266bdffd18a3105a6dd1ba2517228d0c7f656",
+      "blockNumber": 76925423,
+      "blockHash": "0x1dfb719ae7e76259e1632df9eb2f5eaa257bc44180c149b12d4b3f22fc803b31",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0x876567697b3f6c02608ae1609bd27ff8a07120a4071b3aa8371850d73719faf9",
+      "blockNumber": 76925424,
+      "blockHash": "0xda42e7aa8ccf8076f4cfc61e1720b16e0c851418ac332a9428f280541363ba14",
+      "status": 1
+    },
+    {
+      "label": "review quorum ballot",
+      "hash": "0x7b31993caf71c5c94c2fac53bfbfad21ef20e4ccfd928b3f801d84b978bb81de",
+      "blockNumber": 76925425,
+      "blockHash": "0xbb17e626f6db237304255b3f37c0f047f7f77fc5ac077427d30670da8eebc95d",
+      "status": 1
+    },
+    {
+      "label": "execute exact proof decision",
+      "hash": "0x58651ba2b65ebbdab0ef604f5435fb9127283f53372e010dd1271788f8b0e85f",
+      "blockNumber": 76925426,
+      "blockHash": "0xe9fb43c4e7feba7b12693841b38785729f6af285bb12717cb0a8711c89bf63c8",
+      "status": 1
+    },
+    {
+      "label": "relay first fixed-executor withdrawal",
+      "hash": "0x1c949d58662c007e9bf5bf7a3d8054c41f6e138ff921c45bae56abba3e5b0d99",
+      "blockNumber": 76925427,
+      "blockHash": "0xd05caaf3b816e2af1ac2ec14528f032644e02b6dc19e5149b99c328717677212",
+      "status": 1
+    },
+    {
+      "label": "executor starts next stage after payment",
+      "hash": "0xb1b7d8ccb539ffab726ab0989bae8849657e5f7985c1fa44537651281e9af483",
+      "blockNumber": 76925428,
+      "blockHash": "0x901f17d2204f80a881c77e8140a5e12e8fdfa805ab8a34fa9a7f5c03c34e8753",
+      "status": 1
+    },
+    {
+      "label": "submit second-stage proof",
+      "hash": "0xf408084d83b94d42714934710813867c11a58ae9c4af4c97f2b184d840bfbbdf",
+      "blockNumber": 76925429,
+      "blockHash": "0x330dd0731d6380997d5dfd93026be9e7c78a1bab1d158d4ead4505d60c921c30",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0x0661983bf641ca5eec6023e1ba75574f2b01231a04bdc818c3ca7e7b39f999ee",
+      "blockNumber": 76925430,
+      "blockHash": "0x901362d35bed79ecf6fe58e1b045527ddd4c7a10a73eff156a2668b334850439",
+      "status": 1
+    },
+    {
+      "label": "review quorum ballot",
+      "hash": "0x7bafa3ebe93244904e1c6d43ffee450a632b621846ac155ddd02dd138b30f711",
+      "blockNumber": 76925431,
+      "blockHash": "0x0d63171405f4b22ad7c9f5cb204ee14b818894e288426eb95a8e0ab59a774070",
+      "status": 1
+    },
+    {
+      "label": "execute exact proof decision",
+      "hash": "0x729219a46d0b6b88bd6ea48e902c61d4244f19323e5e5c3ad63d57b7dee21d99",
+      "blockNumber": 76925432,
+      "blockHash": "0xcb49ad628e7084af910359c98aee4572c2d6a6cff7e999151a9c930116dd4af6",
+      "status": 1
+    },
+    {
+      "label": "relay final fixed-executor withdrawal",
+      "hash": "0xb6ab1a9455b9dfdbabcaf2730db27305e58a5ebf32c61c63b05f6ffbc9d11acc",
+      "blockNumber": 76925433,
+      "blockHash": "0x27342e427a1c7ed92af7880bf4392b593cd3fcdd11a1ea79c43edbd9019b40c7",
+      "status": 1
+    },
+    {
+      "label": "collect only earned fee",
+      "hash": "0xb5e259b05ef2dc032db172bf2da18e4e12891ebabe1650c1cefd99ebebc8cad2",
+      "blockNumber": 76925434,
+      "blockHash": "0xa692a35ca22845730c6ede0cfa3e3920d8e9d39cc8d523ce98a678e0ff287456",
+      "status": 1
+    },
+    {
+      "label": "forward earned fee to immutable Treasury",
+      "hash": "0xd6e547b7b34b8c323a7021ad42bb98dbcdf77ee60591e0c6d28c7586e6cbd5ad",
+      "blockNumber": 76925435,
+      "blockHash": "0xb874727f133c0e7c9d0746e91d3c77d7028d976be68e6ffd819af1925d0b973b",
+      "status": 1
+    },
+    {
+      "label": "refund savings to original human sponsor",
+      "hash": "0x92f25fa27e1b695e696feb568d0261d07ac8d9b76f4d24422fa41ddeaf3b3b2a",
+      "blockNumber": 76925436,
+      "blockHash": "0xe574e76f237d01a6ed2ca9cd148bb52d6bfd63de08bb60bcbdbeccb22fe33402",
+      "status": 1
+    },
+    {
+      "label": "Fork-only silent Jury",
+      "hash": "0xe80fc17577b00124bcde99fc3b24fa5dcae4969c26a69e41c5bc677318f95992",
+      "blockNumber": 76925437,
+      "blockHash": "0xb6d2452b5210b3f6c08bf546f69b33bdd5517b1f3a4034ae4f5847cc5ce6666f",
+      "status": 1
+    },
+    {
+      "label": "exact request approval",
+      "hash": "0x41b47a26b65db397866539af754bf073a32c43ebe1bc1276c11fadcf8c925b1b",
+      "blockNumber": 76925438,
+      "blockHash": "0xec8e7a415d01dae79892a57913cc7e8f5065bc42b798b6d09400ef325d585ebd",
+      "status": 1
+    },
+    {
+      "label": "prefund request",
+      "hash": "0x93034394a063a042d65cfabfbeee1532a1b4ab6e3c46f9fa5aea090cc4f2e5c9",
+      "blockNumber": 76925439,
+      "blockHash": "0x46cd4ba7a674ba09980c0f363a4721d2caeae54a5d3558bf98c1c0de8c538be0",
+      "status": 1
+    },
+    {
+      "label": "submit application",
+      "hash": "0x6b828537a8d8fd6440340da0994fb52d9f13757c077a082ab0ab910b004a91a0",
+      "blockNumber": 76925440,
+      "blockHash": "0x201ad20949a3f5109245ee2578db49b71eb3b61ed7360fe5f7f683b21e7510be",
+      "status": 1
+    },
+    {
+      "label": "one ballot does not form quorum",
+      "hash": "0xd7870b0af5cd64dc50f6a0f1e90128d9dcd0a37c423447d5100a97f3e8da5fcb",
+      "blockNumber": 76925442,
+      "blockHash": "0xa5830396aa0cc67346752a7bd5b94660d9e543d0df0b46122026a092f0466111",
+      "status": 1
+    },
+    {
+      "label": "expire silent Jury selection",
+      "hash": "0x0731c3d3fdd1bb9d6bf683301722d084bbe760fa3dddb50507a2ec3f1ed46ded",
+      "blockNumber": 76925444,
+      "blockHash": "0xd9795bd8c363ef2b568a43b9ff9cfce9d13c53effec38b6e3f432845afc5d14b",
+      "status": 1
+    },
+    {
+      "label": "full silent Jury refund",
+      "hash": "0xb28431acd961481d0c93c718fe09ec919d844320b6b68ba320b455062d1fc04d",
+      "blockNumber": 76925445,
+      "blockHash": "0x74d5ff339a0d7b04b3752e6773f1c9b77555b903d84652adc2f98285332c2e1d",
+      "status": 1
+    },
+    {
+      "label": "LOCAL ONLY disposable attestation signer",
+      "hash": "0xa0fc5a4232730af7dacabf8357665cd8f8a139df170f5df7f2605eee10d2fe8e",
+      "blockNumber": 76925446,
+      "blockHash": "0x0580c1d359cb6c35dd1f32789221874c278c92c927cb74c78095022f33365d33",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x9b92862b1aebe103be69a3bea30fe198a83e916168c659055e12c293041fbbc3",
+      "blockNumber": 76925447,
+      "blockHash": "0xbd6358aceba047df51c6e5b9da217e330ff4a7639560bfd679231df78adbbb28",
+      "status": 1
+    },
+    {
+      "label": "reserve new snapshot Community Treasury",
+      "hash": "0x82c1fbea4172d6246a3c6b2693f1f0ee6b13dcbb0511447d380e29ae55549a27",
+      "blockNumber": 76925448,
+      "blockHash": "0x1ee0221214b005b8eafb29d344bbf5591feeba6be08975f7c08fac0af9ca6f25",
+      "status": 1
+    },
+    {
+      "label": "construct genuine pinned snapshot Hub",
+      "hash": "0xfa6e82c7516fc0a9b0371c203f1418bbb569f48534aa718c96b80096e9841437",
+      "blockNumber": 76925449,
+      "blockHash": "0x20c9815a84d855e27fe23e4473f5303c65661cc2d545b3a09e0fcee4dd98de1f",
+      "status": 1
+    },
+    {
+      "label": "activate exact new Community",
+      "hash": "0x53af2974fdb73d23b97b126ea11ba4983b8a5ac660405d29ceb79e8502fac3b3",
+      "blockNumber": 76925450,
+      "blockHash": "0xd862e6cab5126dea442f3e8962ffbdda71020e641e9e500f3342b404790d1ce0",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x0f16014a38a7b73272e676d24047de1d9af427ea2537c07c6a63c944d3dcdfed",
+      "blockNumber": 76925451,
+      "blockHash": "0xafe7c5cf30a2b0a72d001262de9bb7c28cff777105c00b630bf6c03811faa341",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0x0d934ed9072ceca369a4cdf9c51cc0bb18437d5793c159373de6110fea4f07d6",
+      "blockNumber": 76925452,
+      "blockHash": "0xe736076663e4787b1c6f46785bb58641398b715c2a85d73f437a797c56caf040",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0x9a69b672b3a662486a1eab2126a802d78166f2df055f68aa040315992cbe79d2",
+      "blockNumber": 76925453,
+      "blockHash": "0x4671784633461fb33762e83a10799e2160fe0e34ca42e00babe8a2f0e044f954",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x8ce1fa95bef537aeb1e5c79370a960ff17d29695d12108c7b3351439e404df4f",
+      "blockNumber": 76925454,
+      "blockHash": "0x67584061529672f579f70732d32235ad91bd87dd082a2ad5c587328cdfc9e66b",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0xefeb13a14075af3e555b503eba0b05c70d243507c1c35585fb625024290af439",
+      "blockNumber": 76925455,
+      "blockHash": "0xd5d997a4c153e46127d03610b5202bc8c11f1eb6d9481c235492d09c481387f6",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0xe1236eb7d80e1afa88f929f6a331983efaf24606fb13ee81f785e66a5582f0b3",
+      "blockNumber": 76925456,
+      "blockHash": "0x2dd506b4a567f6c3b3ddb5682c013e64599afb39316fddf9e892fcf59de7f0fb",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x8aed6803399f7b5ba16b5b57c5b749914d2b2d1bf6f1ebeb49f49e87384a0ee3",
+      "blockNumber": 76925457,
+      "blockHash": "0xa8cb4bea2772ddeb1f9702d8452c688b64134fa66fbe66b13b85c6aec974ce8d",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0xaf35f920b2830d32c92d74e70285d60fdc3b645373cfde4eff48ebc1f484c2fb",
+      "blockNumber": 76925458,
+      "blockHash": "0x37f69c5fbe624013903de8c81a6718a427f8bfb6c0ee3391e2af5a71b57ed9d0",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0xae2612d363897a128410cf3d7815237627229d1fa913cf10acda6c75204c9c9d",
+      "blockNumber": 76925459,
+      "blockHash": "0x0cf2afdebf4ff4f9a8d21b10109da14548815b816428ec5004e7e58ec9fffdd5",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x1f0f96a7a2ea2b5c704ced518238c4c344b8e5e8d6b31d08850b3ef95168ad25",
+      "blockNumber": 76925460,
+      "blockHash": "0xcb61bdd285d6518dba24f26cd9370e330aec92d91e33f9cebf216bf02b5a06ab",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0x881fafeb798bf097d1dd32bb31594b49a098aa651bf144c77b1ae75e17eca59e",
+      "blockNumber": 76925461,
+      "blockHash": "0xd2a27b9243ab5f622e3f51a413e0e55b43ea3444facf73d4b097060f87028a9d",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0x7ca6e0bc9003786bccb52dbeb894d0446696c76db5f64e627e2649a52049348a",
+      "blockNumber": 76925462,
+      "blockHash": "0x9f6668484de4e235479cb7a7796d30ed771a2bdb6505cd3ca672201ec7a11fd6",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x9a41492db3ba65d03d3a84d0784150985e4a10a254e6ec8690837c7ce58e62e0",
+      "blockNumber": 76925463,
+      "blockHash": "0x373a35fcf3183aa2dae3c4c76be50406b94f0ad4eb5e4958c81c60ac327718d3",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0xf4589227c2216c5f211c3c0830ebe7e6bb5865d3f5db76a113f2ce88abe28238",
+      "blockNumber": 76925464,
+      "blockHash": "0x9773425f5aef3e41baabdadde8d46d06239247144c0dd2fcc7e12a665b69d2da",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0x25cb679864bb440ba804fcba529b313fa73e4b1e729274441ef5d7d7b6f2c97f",
+      "blockNumber": 76925465,
+      "blockHash": "0x9f3065eb62a9f3b2587fb45fc6f370a256d552850822e385448608bd171fa9be",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0xb1eda1af2ba7b428cb88c9c4db67ce57f311da6cf249619ebb82615d85c844e1",
+      "blockNumber": 76925466,
+      "blockHash": "0x0d3d251a909fe8cd7741fead003b662a819e5aae18c8adbc77592ff49e3a8981",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0x2311429c5d0d7dbb997529347add18f26cee552b39e1f6178df7d9b82e494078",
+      "blockNumber": 76925467,
+      "blockHash": "0x7fe86b02aabb2e99333b8e9dc6c7cb417e69e8271d6ceacdee07e68479be8805",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0x2097e061fc4545f615654300bd4182c66970f9f92b083b7b0c018205293f5ffc",
+      "blockNumber": 76925468,
+      "blockHash": "0x9fe0e264b878f9bf574befeb2db2d81702be20f9c0ce038e7418a4a487b2adf4",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x1ee5742505452c2a46be18aa5d923d62141ebaef98b4218939006dab2851a05b",
+      "blockNumber": 76925469,
+      "blockHash": "0x639f04de20735dec1ebf321489c22b366781371ea8267cb3886efd4aa89dd8a9",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0x18d5dc217d20f6e2f2e5e4e568e7b9ebbd0f500300ca3c2a76244d879563cfca",
+      "blockNumber": 76925470,
+      "blockHash": "0x98a12c6509f402de9bf5af01fdf0cc44e6539fc4796150be47e32077cf2bdfe6",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0xd125fe0693c8c4e8747743d7aa981ac674a44dd910886ddfac75dd3ded54beaa",
+      "blockNumber": 76925471,
+      "blockHash": "0x72cc99d404f7344ac54848c372ab966038b0fd3624fa567edd132e221ae23d47",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0xbc0ed174215b75f07b5aa35ef2acb10cce32936151d8e291887fa3502202156c",
+      "blockNumber": 76925472,
+      "blockHash": "0xc54e5d0691267ae92f3bedc225901ca8392f6b53abdfece94dc2cc08fd8416da",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0xe45c246f8688cf9f488e1e4ce73a0cb6702027d5660f4a787086f264dfac63a1",
+      "blockNumber": 76925473,
+      "blockHash": "0x139f635fd36117a1d7200659fc01b098f91bbd632377ce7e2165238e15fab8f2",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0x91d7317af8b12ace892fd4484c401b4bf037cad92840f1fb11c37c744c302a9a",
+      "blockNumber": 76925474,
+      "blockHash": "0x0fecfdb854ad4713f5a076bc799207c21bd8118598182ece8bf3f2ab11187d57",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x4db0038cc08ed1c64fdbe10d07741e073e95f33ab9d91d2be8cbdeca19c4b142",
+      "blockNumber": 76925475,
+      "blockHash": "0xdec787ca79ec60f03fa774d46414b3961d886ff5a6ac4bdb3f7b8c15224d8903",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0x8aea58ad8ffa38e150c88c3fbf29c936b1b5db02922c6738322a50b57747e64c",
+      "blockNumber": 76925476,
+      "blockHash": "0x0a4f2f0c26b557af5ce6ee1e680a4244bcaeadfa4ce2dea0e0289cae099e42f9",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0xb95f3a4e070e0bf4bd87278ca3e55a3cc3af3fb48bb8ca635dac888153fc2481",
+      "blockNumber": 76925477,
+      "blockHash": "0x68004d08e91c4c81a7ee5f9af05dc3f64561f167fab0662b41fd9b397bcd1036",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0xabe80d2bb9edd60e47c3f8f9f4c3e0a0c267696afc4220db53b1378d3ceeaa86",
+      "blockNumber": 76925478,
+      "blockHash": "0x7f21c677a62bfaf4815d08fd238eb52d76faa08647154b8957ae10e07d0ffc81",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0xbe1054e9de22e2689bd08758bae0b82dbb59ead2218ef87862341e50b4458ecb",
+      "blockNumber": 76925479,
+      "blockHash": "0x23497ee561996e425be4edc3eb26d764c649252ae1fe5bbfe6e3d99b362f467d",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0xce2519cb45bcc7850dbe9e8a7b3784e25868b941fb58dced15c2813c0d4eb70e",
+      "blockNumber": 76925480,
+      "blockHash": "0x9ca86a10d4e5dbd84bdd39cda270d8b61a13ae56b64384db8bc313db80b4fa04",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x62e8a5133a9f178af7cd345d8b883fb994e91b7f2942834bad30b27ff5abab96",
+      "blockNumber": 76925481,
+      "blockHash": "0xf45addd9f18f6dd4846439a372de69b1a443addc2376e2ca7caa8ace9cf2d8c7",
+      "status": 1
+    },
+    {
+      "label": "approve exact membership stake",
+      "hash": "0xd3fdf9c4b0ba544aff040e289e87264e609edeeb43462c740f810f44416b0b6a",
+      "blockNumber": 76925482,
+      "blockHash": "0x85affb497c64c80f84b91605768308f5a218c94afce9aea8fd9d9883ab928175",
+      "status": 1
+    },
+    {
+      "label": "join snapshot cohort",
+      "hash": "0xb566ae47793b93d23efa059aa3f0e3ce751f55571d426fa5332397ad333cac0b",
+      "blockNumber": 76925483,
+      "blockHash": "0xa4cc70948fbf190fdf6b7b202b5b27422bacbb41516e03e50a81ad2431170165",
+      "status": 1
+    },
+    {
+      "label": "local EIP-712 verification",
+      "hash": "0x595a4f323c008a480d4aeeb7a965901263547bafe6bfbe3ee76c88d59d023262",
+      "blockNumber": 76925485,
+      "blockHash": "0x755706f626cdab91bf5df538ab9442c7e975c2d30b3375896f4c550c6f445cb7",
+      "status": 1
+    },
+    {
+      "label": "late Member approval",
+      "hash": "0x17223f1e436b08563bbef72568143eb42eeb9bda6d2ef1efd152ea3b3ec94748",
+      "blockNumber": 76925486,
+      "blockHash": "0xb5475ff2993ebaa125cf9e9e0a6250706d08e702eb2f46ee5db9cac52b543ac7",
+      "status": 1
+    },
+    {
+      "label": "join after historical cutoff",
+      "hash": "0x1a66992c23b046ea7650ce81253a0ed64a114944c256fb2017ef686541551772",
+      "blockNumber": 76925487,
+      "blockHash": "0xbd06593b0e0edaf3f4cb3f96c6f00fc4b9ebf4ec9aab7f51de14e221e4d4b5d8",
+      "status": 1
+    },
+    {
+      "label": "Fork-only Community happy path",
+      "hash": "0xbefe95d535f1a1bc68321c199fc80a9bf63ebb6ab4266c3ef5bb648975f24102",
+      "blockNumber": 76925488,
+      "blockHash": "0xe2fd9a06f6b7cb59428e7d42580ac9c1d6cdc64f9f0697bca1351502c3987854",
+      "status": 1
+    },
+    {
+      "label": "Community exact funding allowance",
+      "hash": "0xf733a7220521aeb3a38f1cf56b8228c61e18e0036c1e325163d312fbf7f6a017",
+      "blockNumber": 76925489,
+      "blockHash": "0xb32d2186d18bc538d6e7d717bb333d4a200268ee5de0d4fbd6a6fbd8a81ac884",
+      "status": 1
+    },
+    {
+      "label": "Community Admin consent 1/2",
+      "hash": "0xf7d0378386554d48062e3768af6276039139fe8de9fddc3a0da30361514d3131",
+      "blockNumber": 76925490,
+      "blockHash": "0x23dfb2be33084d1e0a1b51c57b067ad91bd6be557e915684a86efbb4231677ac",
+      "status": 1
+    },
+    {
+      "label": "Community Admin consent 2/2",
+      "hash": "0xb5f17070feb32fdabc88c4307f77f48b2b997a7e10fad884b5a405c866503d89",
+      "blockNumber": 76925491,
+      "blockHash": "0x1e9eddb5feadcc430829bafe9bb1602e979169ca988f2dad9fe04b82ea702a06",
+      "status": 1
+    },
+    {
+      "label": "fund consented Community order",
+      "hash": "0x967a9b2ef646dedd6ed5de11cd0027afbc390f2ccb38ea2dbb12a0ae4e57fe0d",
+      "blockNumber": 76925492,
+      "blockHash": "0xfb220538ae8cb5f4b48d0946fe98836a20545d535722116c3395728cc5dcef8b",
+      "status": 1
+    },
+    {
+      "label": "submit application",
+      "hash": "0x6affccba79c3cc266eea723082925ab6c51ec5b3824720bb1ccc98f33fb9fb17",
+      "blockNumber": 76925493,
+      "blockHash": "0xc056c2183fa8d97f258a826f68ab5a8d01cad5efc784f1cd4090efd46849de44",
+      "status": 1
+    },
+    {
+      "label": "withdraw application without restoring voting eligibility",
+      "hash": "0x3ffa09ae7235be66952bfac7ad56d8d9c4fccdab2b9c2c8d6e80a6535c22f611",
+      "blockNumber": 76925494,
+      "blockHash": "0x0020c6b50f8008c3a1479a1317f893f133c8363c4baadc3c38c928c5464c21e6",
+      "status": 1
+    },
+    {
+      "label": "submit application",
+      "hash": "0xbbe28d9cd27a199ceb3d3b49f6031e63c37f0442e9f4231095415b08f723b0fb",
+      "blockNumber": 76925495,
+      "blockHash": "0x56810547be46245bd933ac9905174194ca5d191a401519da252445b326a33436",
+      "status": 1
+    },
+    {
+      "label": "process first applicant batch",
+      "hash": "0x475d8c3ce81b29683b8b10f812c1ff8dc52d0616a1b534b4e8613ba63752810d",
+      "blockNumber": 76925497,
+      "blockHash": "0xbf43d4d0e412dca81c4897fb070bf4a7dfdb3eb8df110bdcb88036167d3c497e",
+      "status": 1
+    },
+    {
+      "label": "seal complete applicant exclusions",
+      "hash": "0x944c9f10b4d6b08901b155c8be8f4edc77acb6b590fbd8de48af0a0803764f2d",
+      "blockNumber": 76925498,
+      "blockHash": "0xa25cb4efa2008bf93e6de064d96a8500b0fbf50955523c31da19c856c561943d",
+      "status": 1
+    },
+    {
+      "label": "Community selection below full-roster majority",
+      "hash": "0xa50b877db6543f5916c63762602dd117fc4ddda12b1be7aec83cd407e529054b",
+      "blockNumber": 76925499,
+      "blockHash": "0xb04c9dc27c3782279510af89220849c2357b0dfd0bf59677414dec33db834119",
+      "status": 1
+    },
+    {
+      "label": "Community selection below full-roster majority",
+      "hash": "0xca7f9e2fe78439cb92fa39e7cce78cd3539d571e313ae95f3ac17fabb1d72f88",
+      "blockNumber": 76925500,
+      "blockHash": "0x65cc637ef6cae3524ed256dbf567d2e292bec266b4841360d1e999d580972d37",
+      "status": 1
+    },
+    {
+      "label": "Community selection below full-roster majority",
+      "hash": "0x6ea047192f2ef1b02646bbcaed90414cb271f0a92eb937254c21185ab2232d93",
+      "blockNumber": 76925501,
+      "blockHash": "0x80fba18765152abfe4adf45166f8bc4cfe1c50404ecbbdb3df7b37d9026a9b9c",
+      "status": 1
+    },
+    {
+      "label": "Community fourth selection vote",
+      "hash": "0xc60c55d7a62cafad44f641b07ffa667722deeecd2f8612b106a45d09f4c6ca12",
+      "blockNumber": 76925502,
+      "blockHash": "0x0a02fa0f7c0e3a940bc457183301039049057d9e17dd5a66c9f5547d0358e6fd",
+      "status": 1
+    },
+    {
+      "label": "Community majority awards delivery",
+      "hash": "0x2a94b3f00112fb196e2bb7933e7b0ef424856196f7effc64a946a65df1b21c70",
+      "blockNumber": 76925503,
+      "blockHash": "0x1026c3e01296651ef430584c5244b487f4538e6d9df9c8a87165bf9f3887a378",
+      "status": 1
+    },
+    {
+      "label": "executor accepts exact configuration",
+      "hash": "0x67ed8a7986760c8e408580f3014ac63fa1d5a2cfcb4162d0bcda0429be64c891",
+      "blockNumber": 76925504,
+      "blockHash": "0x732a84d47d7fec15b0cda4519c4fdb02f106922b63e1cb8a2b3d48ebb6ab1f6c",
+      "status": 1
+    },
+    {
+      "label": "submit initial proof",
+      "hash": "0x9a48e212b75b727ba3cd8bdf17154104b6a393bfc153469a23449ac8d1ac387b",
+      "blockNumber": 76925505,
+      "blockHash": "0x64f279f549105888276331ca23c6e3466af60c1cce9a9f52d3227272a347dae7",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0xce24918a2d7d6fad16dd2f3041bd6d59c4aef3a40c56f15ae715b40ec7d30ee3",
+      "blockNumber": 76925506,
+      "blockHash": "0x4a9227acc57eb1fd44b308d0596fe6025e4a2d46d936c789f02996ace57cc324",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0xc4d40fc465b9631011df8b2faaddf9fe7436358e444445062673e9d168bb9400",
+      "blockNumber": 76925507,
+      "blockHash": "0xae9369c876444882676bce0dcc944dc35b69a72739a3fe95ce9661aadee2841e",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0xfaa7d0993975b253a098bf80c163925b627c22ff770440266e9e84aee85e7d8c",
+      "blockNumber": 76925508,
+      "blockHash": "0x761243e17a2ddf06abcfba0db1cc26798bdfb668f609e38dd909d477ca823b37",
+      "status": 1
+    },
+    {
+      "label": "review quorum ballot",
+      "hash": "0xadb2efdf9061d7d7704929c7a37d9a12280a86d1b888d24626cb120a8c08f169",
+      "blockNumber": 76925509,
+      "blockHash": "0xad025d6fe7d585bfff1be97383c5dd4abe710dee5e29d78c9cc24e3fe8be16dd",
+      "status": 1
+    },
+    {
+      "label": "execute exact proof decision",
+      "hash": "0x8a38cadd51d18e6301ddf17ffebe903b38f5559b7af15407b8715fc92e73c07c",
+      "blockNumber": 76925510,
+      "blockHash": "0xa425a3ea1a6f483c3cdebed6c427237b8fe75c978f3111ba43b9ff0ee22eeff3",
+      "status": 1
+    },
+    {
+      "label": "submit corrected proof",
+      "hash": "0x4971b99df5dd402c32b486bc375da25b53ca3245619a74344371eb49e4e9a64e",
+      "blockNumber": 76925511,
+      "blockHash": "0xff26f5aa54dc5a5832d27b24c6af275926ee1390525f4d88f9a892ec635315c3",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0x8c5aeee96fb7d342e1014781610203499e73f456e4d654e0a64d99f8024ee3f4",
+      "blockNumber": 76925512,
+      "blockHash": "0xd3b5c8ad0f7772a6543bc81b0270273ff041c0c14d7a84d84fedcdaa60e754e9",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0x072273f1aa25bbbd278eee24a1562b6c19006d607858368163eb3636e9c0aa91",
+      "blockNumber": 76925513,
+      "blockHash": "0xb992ac77882ba419065b8d45b04ddb967afb0fbd8aa805082da9361d178d91a8",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0xeb83913387f268342fec549c7c63f76bdfd5a4d97690ad1f47fd12138112d6ab",
+      "blockNumber": 76925514,
+      "blockHash": "0x6f577edbf40353374d2d85fcfad185d1eb8f6f3eb02b1128e8b750444e3faae8",
+      "status": 1
+    },
+    {
+      "label": "review quorum ballot",
+      "hash": "0x6e5532594b5a97f2c4be9fc74e0996f63642885ccd69760819da27a17a3b1b04",
+      "blockNumber": 76925515,
+      "blockHash": "0x8939c36bf731e1521c8806f4abf90f1feb514050b9641e83b4856a463357515a",
+      "status": 1
+    },
+    {
+      "label": "execute exact proof decision",
+      "hash": "0x539c62b13bfd95da909f9e9d6df5c68e73af7e2565cd2fede00c02e1886921f2",
+      "blockNumber": 76925516,
+      "blockHash": "0xa697b44d8794829ca7a9c19f07dbaa865b81455ee9d54f1eb676d9ea72ba600d",
+      "status": 1
+    },
+    {
+      "label": "relay first fixed-executor withdrawal",
+      "hash": "0xce6e18cb960c2c038db68da692a04ef452e1663f1ddb59b70f242263c75a93cb",
+      "blockNumber": 76925517,
+      "blockHash": "0xdc2745d6af4d872709de834f08d38f43e228c9956c7743e2451678cd5ccc3479",
+      "status": 1
+    },
+    {
+      "label": "executor starts next stage after payment",
+      "hash": "0x110440c0a105db7da8d8d2582c967ddc7e71e3c6241c481b54aac1a33ec9cf8c",
+      "blockNumber": 76925518,
+      "blockHash": "0xcd5b9e3ed18876da26242dffe92ce867e88b3541a41843c693ece56089b2a73d",
+      "status": 1
+    },
+    {
+      "label": "submit second-stage proof",
+      "hash": "0x76f87a69945daf12fa67cd895ef1c2c45a88cd2b300ba77902343da370a57455",
+      "blockNumber": 76925519,
+      "blockHash": "0xba3e4877d08922875cd1bfeadb602d703cd489eb53ef702b6c794ccdd0d9d754",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0xf3cfbe43f31b1abe779383a791325926f5daad0de852aed12f8afcf16d8280ef",
+      "blockNumber": 76925520,
+      "blockHash": "0x6bd3972ed48db8a860c0cc90d4a3ba7cda8b871d8594d55798aac36d93bb896c",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0xaae4797b95f0d861294361b04e4e50cb5b73a0f4134bd2202f3b168d9eafef4a",
+      "blockNumber": 76925521,
+      "blockHash": "0xaf484cf05e1d2dfc1aae927f6e4a58cc650a0c9a433035657d2c99c4180b40fe",
+      "status": 1
+    },
+    {
+      "label": "review ballot below quorum",
+      "hash": "0x088b51ef4b6752aec5cd16cf97c3383f6b8a95c275052ba4d30172ebc654edcb",
+      "blockNumber": 76925522,
+      "blockHash": "0x8c78a689dc6dd01c553f071b9c6fb944f35c3af310e25a2c437cadf6aef74432",
+      "status": 1
+    },
+    {
+      "label": "review quorum ballot",
+      "hash": "0xb3d37f116d21e8ad17a337d5d4522bea6b9d83d7b1ece08eed127e8a11a2f85a",
+      "blockNumber": 76925523,
+      "blockHash": "0x4c1a508b72e88a5a45fb5a7dc061b56151395e34638314a4c19a1b45e5dcc813",
+      "status": 1
+    },
+    {
+      "label": "execute exact proof decision",
+      "hash": "0x2e627e45915e78cb3c85fe38a9cb61e14f7ff5ddc7698eaa2ebd3733fd0f2335",
+      "blockNumber": 76925524,
+      "blockHash": "0xe3a78e237ab1e76d08a105d753dd87a44cd73d18c1d27cb4f5927706c512efae",
+      "status": 1
+    },
+    {
+      "label": "relay final fixed-executor withdrawal",
+      "hash": "0xddcc5d2b8ce54a087572990c990d3b5eab297ed694dee436c656aa75f5240bf5",
+      "blockNumber": 76925525,
+      "blockHash": "0xc94ed2c1a22b47660a5b8fb671c6d4dba3eee65dc189077d72653f4af8f7f2c1",
+      "status": 1
+    },
+    {
+      "label": "collect only earned fee",
+      "hash": "0xdc4f5ae016262474f4951f0eeded0e6bfc2cf7afa2f872939b6de4938f0bc16a",
+      "blockNumber": 76925526,
+      "blockHash": "0xb0e33ca5d254d680f613bd720727afe94ba1f0d49e94b1b47dd2c196103778c1",
+      "status": 1
+    },
+    {
+      "label": "forward earned fee to immutable Treasury",
+      "hash": "0x9ee2300859b110db574ca9aba535b10bf4fe7789250e30f4b6a9832e55b10af4",
+      "blockNumber": 76925527,
+      "blockHash": "0x11cc303ab72dd1738470e768621d7d05f3beeca2826609c1da65d1a479ebcf57",
+      "status": 1
+    },
+    {
+      "label": "refund savings to original human sponsor",
+      "hash": "0xc413c7732d587a3c5a288208f31596aeac4e61322e50a29a032f876214fb6b85",
+      "blockNumber": 76925528,
+      "blockHash": "0x5abadb20c9915f7b2282c5dca2f40f17e8a4568cc9338a82ed653f4249490323",
+      "status": 1
+    },
+    {
+      "label": "Fork-only silent Community",
+      "hash": "0x857d7d11c57d799eefcbbb5cbb0a533e89732ef3d79ff19e7b3e387784bd72bb",
+      "blockNumber": 76925529,
+      "blockHash": "0x678a957f1c06cd479c2f14851bab44928f45648f9fbebf99e836b1857ba006cf",
+      "status": 1
+    },
+    {
+      "label": "Community exact funding allowance",
+      "hash": "0xfdcd424b123bf1bf26e1a74705b639699edaa6a4722205deb4f7d7a316ab3f27",
+      "blockNumber": 76925530,
+      "blockHash": "0xaf4e052942848a9ef44a7e927e65bca2aed80b36c8d5ed15bf8345f2a7342e45",
+      "status": 1
+    },
+    {
+      "label": "Community Admin consent 1/2",
+      "hash": "0xe42a63e43ad35d04a299ccb68fb4f06a371e862d387e0c7bb2eb5411d13776b9",
+      "blockNumber": 76925531,
+      "blockHash": "0xdd9fa326edc77cc7ec0c4fffe58d8fa79a635fc29ed65cb937ffa0025a06b7d7",
+      "status": 1
+    },
+    {
+      "label": "Community Admin consent 2/2",
+      "hash": "0x9032359e36014318fb5f97ab4907af51d5b6d162a705af53186b147042e63c13",
+      "blockNumber": 76925532,
+      "blockHash": "0x6a98197577e199ddf2686f819313b033dd081e96facca408c0e13a8ff98cea38",
+      "status": 1
+    },
+    {
+      "label": "fund consented Community order",
+      "hash": "0x24d8180eb3d7917ded4ead675e5c88faced926c388d23e1781711ddc4b14a796",
+      "blockNumber": 76925533,
+      "blockHash": "0x269bee58f7a94f59b2325df71b126ddae94a022d460937782e2bd48fe3be8287",
+      "status": 1
+    },
+    {
+      "label": "submit application",
+      "hash": "0xeedd3d0faed4e0260ec909c7b4cab4e27a70baa81d0d5cc728751da97e66520f",
+      "blockNumber": 76925534,
+      "blockHash": "0x2d43ad992f5cee845d1a319cfbe9bd067e833291f1c801397a7398d3dc196636",
+      "status": 1
+    },
+    {
+      "label": "withdraw application without restoring voting eligibility",
+      "hash": "0xc1b56798f64265dbcb62b69674b21d30966afc38c1ae5a46dd21acb5bc0d547b",
+      "blockNumber": 76925535,
+      "blockHash": "0x03f1d420efc8ac0e94f508fbb6c0e505231e57ab227f8544265efd9c53e82ef1",
+      "status": 1
+    },
+    {
+      "label": "submit application",
+      "hash": "0xc1deababa8ddc52b410759cf7170df4fc3c36314723067c361023cc4ca2f2ba6",
+      "blockNumber": 76925536,
+      "blockHash": "0xee724398c7da6db7d52d6f7c2bf1c32c6dde6b91d3471e48ea0597ab4117cec8",
+      "status": 1
+    },
+    {
+      "label": "process first applicant batch",
+      "hash": "0xb48cb04ec180f6c8f858f39ca73f808b8ce279354ce655205e093b109691374a",
+      "blockNumber": 76925538,
+      "blockHash": "0x3ebf35c4cbc16dc19bfbb70f32c64678547e7785100a9191800b77e1a773836e",
+      "status": 1
+    },
+    {
+      "label": "seal complete applicant exclusions",
+      "hash": "0xa80034902d500e87b414ca28803d2a4b0bf6644722a8c023922fb3122ab648bc",
+      "blockNumber": 76925539,
+      "blockHash": "0xa00e68beebc123425d828ee50fee69262952ad960a34f949c5f8dcf91d6dadac",
+      "status": 1
+    },
+    {
+      "label": "expire no-quorum Community selection",
+      "hash": "0xb3e2c5df9d3c054de470885953444cbcdbcab5bb2b2325d254a2a1f5041abbe4",
+      "blockNumber": 76925541,
+      "blockHash": "0xe793552da6fbe7525cafb7277ffc9529934ca239a9450e348a7bce2e348c2c30",
+      "status": 1
+    },
+    {
+      "label": "refund silent Community to original human sponsor",
+      "hash": "0x57df3a48c4b12377b9e4dc0147c5da0be00195f110712e3327d244e67db4d654",
+      "blockNumber": 76925542,
+      "blockHash": "0x3bec77dc7acd1e81884b881bc95446f5268b2cb24ce2f35b21509516072d23e8",
+      "status": 1
+    },
+    {
+      "label": "restore fork verifier signer",
+      "hash": "0xec5fa1cad3b3ffdc4e123ee895591a6cea94e82b2c454b896273da34dc809449",
+      "blockNumber": 76925543,
+      "blockHash": "0x3e67fa6839c499bd4d8b0345743de3a744c09b9976cce851381e80675a4c502d",
+      "status": 1
+    }
+  ],
+  "checks": [
+    "All 14 installed V4 infrastructure runtimes, token and Treasury match the reviewed manifest at the pinned Arc block",
+    "One of three jurors cannot select a winner",
+    "Sponsor cannot bypass the configured review policy",
+    "Sub-quorum milestone ballots cannot approve or reject work",
+    "Stale proof decisions cannot approve a corrected submission",
+    "Sponsor cannot bypass the configured review policy",
+    "Sub-quorum milestone ballots cannot approve or reject work",
+    "Sponsor cannot bypass the configured review policy",
+    "Sub-quorum milestone ballots cannot approve or reject work",
+    "Executor credits cannot be withdrawn twice",
+    "Earned fee cannot be collected twice",
+    "Community cannot be funded without current Admin consent",
+    "Incomplete applicant processing cannot select a winner",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Three votes do not meet the four-of-seven threshold",
+    "Sponsor cannot bypass the configured review policy",
+    "Sub-quorum milestone ballots cannot approve or reject work",
+    "Stale proof decisions cannot approve a corrected submission",
+    "Sponsor cannot bypass the configured review policy",
+    "Sub-quorum milestone ballots cannot approve or reject work",
+    "Sponsor cannot bypass the configured review policy",
+    "Sub-quorum milestone ballots cannot approve or reject work",
+    "Executor credits cannot be withdrawn twice",
+    "Earned fee cannot be collected twice",
+    "Community cannot be funded without current Admin consent",
+    "Incomplete applicant processing cannot select a winner",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Sponsor/applicant/withdrawn applicant/Treasury beneficiary/late Member cannot vote",
+    "Original V2 FundingPool custody and old Factory runtime preserved",
+    "New Community membership stakes remain isolated at 120 raw USDC",
+    "Both completed orders conserved 1,000,000 = 776,000 executor + 24,000 Treasury + 200,000 refund",
+    "Silent orders paid no fees; native mirror logs were not double-counted"
+  ],
+  "scenarios": [
+    {
+      "mode": "Jury",
+      "outcome": "Completed and fully settled after one correction",
+      "requestId": "2",
+      "request": "0xB53d545A4d47b690f06B720eF0e993D42C499A8c",
+      "escrow": "0xb9b945cE6A672961e845a9BbD8494D72Ebb1cbb3",
+      "policy": "0x7974B9777de21f80f4fE0e096C49B29c893D4123",
+      "funded": "1000000",
+      "executor": "776000",
+      "treasury": "24000",
+      "refund": "200000"
+    },
+    {
+      "mode": "Jury",
+      "outcome": "No quorum: no award, full refund, zero fee",
+      "requestId": "3"
+    },
+    {
+      "mode": "Community",
+      "outcome": "Completed and fully settled after one correction",
+      "requestId": "4",
+      "request": "0x667b44995FcBcBEDf4F0c859E7fd9A72dD092b0A",
+      "escrow": "0x72c20a3BB533Bd4f3F70944a7F6AA0E818d20d55",
+      "policy": "0x4B5Cf7f5c7032634D29970C04755F3C6bD58A271",
+      "funded": "1000000",
+      "executor": "776000",
+      "treasury": "24000",
+      "refund": "200000"
+    },
+    {
+      "mode": "Community",
+      "outcome": "No quorum: no award, full human sponsor refund, zero fee",
+      "requestId": "5"
+    }
+  ],
+  "toolchain": {
+    "version": "anvil Version: 1.7.1-dev\nCommit SHA: 3e95efaeaaaca64d6ac9c1ee988968683dbd0d22\nBuild Timestamp: 2026-11-02T15:35:39.580367000Z (1793633739)\nBuild Profile: release",
+    "executableSha256": "f17e66a685a422f0bef6b29051508c736c6bbf67786f65805c5ff275d06f60db"
+  },
+  "manifestFingerprint": "0x02d87331e7f68fe52aeb5439bf5eff40c743a37a4539d1440c2fb3d19d4d7b1a",
+  "manifestSha256": "8e2ffe39bbc7c27ed515d3980f740c1754853abed4ed3f3dd081b73ca48e2e00",
+  "execution": {
+    "network": "arc",
+    "client": "anvil/v1.7.1"
+  },
+  "original": {
+    "poolCustody": "1140000000",
+    "oldFactoryCodeHash": "0xb5863a1718272540e7de9290ab2051724662d3ea2af8985e54255a467af5e670",
+    "oldFactoryCommunityCount": "0",
+    "oldFactoryApproved": true,
+    "snapshotFactoryApproved": false,
+    "collected": "24000",
+    "forwarded": "24000",
+    "treasuryCustody": "24000"
+  },
+  "final": {
+    "treasuryIncrease": "48000",
+    "pendingRevenue": "0",
+    "poolCustody": "1140000000",
+    "communityStakeCustody": "120",
+    "completedOrders": 2,
+    "refundedNoQuorumOrders": 2
+  },
+  "harnessSha256": "820c8912d14390903b6848098291590235906ced2d868b5bcfd61383d0409fcf",
+  "checksSha256": "5778c7234f3c00353c2cd673085d30c89aae176eec310260f39bdff5cf7f4f0b"
+}

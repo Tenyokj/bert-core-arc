@@ -103,3 +103,7 @@ documented, not declared absent. This is not an independent audit or mainnet rel
 [Read the guide](https://bertdao-docs.vercel.app/#v4-overview) ·
 [Console](https://bertdao-console.vercel.app/requests) ·
 [Addresses, evidence and limits](https://github.com/Tenyokj/bert-core-arc/blob/arc-usdc-migration/docs/V4-ARC-TESTNET-RELEASE.md)
+
+**Documentation correction, 12 December:** the attached whitepaper is revision
+**1.5.1**, correcting the introductory three-layer overview and scope. Release
+tag, deployed bytecode, manifests and acceptance evidence are unchanged.

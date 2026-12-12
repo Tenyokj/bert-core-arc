@@ -1,5 +1,11 @@
 # Complete BERT Ecosystem Map
 
+**Publication update, 12 December:** V4 contracts, isolated Graph and main dApp
+are now public on Arc Testnet; see [the release record](V4-ARC-TESTNET-RELEASE.md).
+The detailed diagram below preserves its 5 December design snapshot: violet/local
+and pending-client labels describe that historical stage, not today's deployment.
+Balances and authority boundaries are unchanged by this publication.
+
 **Source map, 5 December 2026, not a fresh live-health check.** V2.4 and V3.2.1
 are the recorded public Arc Testnet releases. V4 contracts and the new historical
 Membership/origin path, V4 UI and indexing are local candidates. Public rollout,

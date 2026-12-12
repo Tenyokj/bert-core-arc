@@ -1,4 +1,4 @@
-![Bert V2.4 rollout and V3.2.1](https://img.shields.io/badge/Bert-V2.4_rollout%20%2B%20V3.2.1-0F766E)
+![BERT V2.4, V3.2.1 and V4](https://img.shields.io/badge/BERT-V2.4%20%2B%20V3.2.1%20%2B%20V4-0F766E)
 ![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-green)
 ![Hardhat](https://img.shields.io/badge/Hardhat-3.x-yellow)
 ![Solidity](https://img.shields.io/badge/Solidity-^0.8.20-orange)
@@ -8,11 +8,11 @@
 
 # BERT
 
-Current Solidity reference: [all contracts, interfaces, libraries and utilities](contracts/BERT/docs_contracts/README.md), organized into V2/shared, V3 and V4. The catalogue is generated from exact current compiler input and checked with `npm run docs:contracts:check`; it is source documentation, not evidence that local V4 is publicly deployed.
+Current Solidity reference: [all contracts, interfaces, libraries and utilities](contracts/BERT/docs_contracts/README.md), organized into V2/shared, V3 and V4. The catalogue is generated from exact current compiler input and checked with `npm run docs:contracts:check`; deployment and acceptance status is recorded separately below.
 
 BERT is programmable stablecoin-native funding infrastructure for transparent grant allocation, treasury coordination, and milestone-based capital release.
 
-Explore indexed testnet activity in [BERT Console V0.1.0 Beta](https://bertdao-console.vercel.app) ([source](https://github.com/Tenyokj/bert-console-arc)). The console is read-only; contract state and transaction receipts remain authoritative.
+Explore indexed testnet activity in [BERT Console](https://bertdao-console.vercel.app) ([source](https://github.com/Tenyokj/bert-console-arc)). The console is read-only; contract state and transaction receipts remain authoritative.
 
 Arc Testnet rollout: [V2.4 transparent treasury and protocol revenue](docs/V2.4-ARC-TESTNET-RELEASE.md).
 FundingPool 2.0.0 and immutable ProtocolRevenueTreasury 1.0.0 are deployed;
@@ -25,41 +25,33 @@ the deployment manifest; the pre-V2.4 snapshot is retained separately for histor
 The [release configuration/runbook](docs/V2.4-RELEASE-CONFIGURATION.md) records
 owner-selected testnet terms and offline validation; it is not public-write approval.
 
-Local development, **not deployed**: [V4 Sponsored Requests](docs/V4-SPONSORED-REQUESTS-SPEC.md)
-targets organizer/jury/community-selected work with milestone payments. An isolated
-delivery kernel, immutable Jury policy and prefunded Organizer/Jury request selection
-exist locally. A separate [historical Membership extension](docs/V4-COMMUNITY-SNAPSHOT.md)
-now records the complete eligible electorate for new Communities; Community
-ballots/quorum are implemented locally through the separate
-[Community-sponsored policy and fixed-origin path](docs/V4-COMMUNITY-POLICY.md).
-The client, separate Graph indexer and read-only Console are implemented and
-tested locally; public infrastructure/client activation are not deployed.
-Existing public Communities are unchanged.
-The [V4 fee policy/router](docs/V4-PROTOCOL-REVENUE.md) is implemented locally:
-owner-approved testnet commission is 3% of accepted gross, all V4 fee to the existing
-Treasury. No public V4 deployment or change to V2.4 economics is implied.
-The [NatSpec pass](docs/V4-NATSPEC-REVIEW.md) covers V4 and its new snapshot/origin
-dependencies, with unchanged-token/ABI checks. The final
-[local contract acceptance](docs/V4-CONTRACT-ACCEPTANCE.md) is complete: 456 ordinary
-and 456 coverage tests passed in that dated contract acceptance. Subsequent client/
-indexer checks are local, not a public rollout. The new
-[controlled rollout tooling](docs/V4-CONTROLLED-ROLLOUT.md) creates isolated
-infrastructure without upgrading old Factories or changing the Pool allowlist.
-The [5 December bounded client QA](docs/V4-CLIENT-QA.md) passes 459 ordinary and
-459 coverage tests, production-browser Organizer/Jury/Community scenarios and
-actual Graph/reorg/replay/Console integration. It is local, not a public release.
-The subsequent [release-guard regression](docs/security-reports/v4-release-guard-2026-12-05.json)
-adds chain-bound Arc intents and a verified manifest exporter, with 309 frontend
-tests and repeated local production-browser flows. Its shipped public manifest
-remains null. The [snapshot Community creation client](docs/V4-SNAPSHOT-CREATION-CLIENT.md)
-now implements three separate setup transactions and exact-hash recovery locally.
-The subsequent Member UI entry/exit rehearsal on 10 December passed with 321
-frontend tests and 3 setup +21 membership receipts; public rollout remains pending.
-Old V3 Factory routes/defaults are unchanged. The separate complete
-order rehearsal retains its 6 December evidence date, not a fresh 10 December run.
-The subsequent owner-approved beneficiary-conflict fix intentionally changes local
-V4 logic/API: fixed Treasury payees cannot review through Jury/Community voting.
-Historical documentation-only evidence is preserved separately from this change.
+**V4 contracts, indexer and main client are published on Arc Testnet.**
+[Release record and addresses](docs/V4-ARC-TESTNET-RELEASE.md) describe the exact scope.
+[Current Arc acceptance](docs/V4-ARC-ACCEPTANCE.md) distinguishes the
+public Organizer pilot from automated Jury/Community native-fork checks.
+The immutable [Sponsored Requests layer](docs/V4-SPONSORED-REQUESTS-SPEC.md)
+supports prefunded briefs, competing applications, three decision modes and
+isolated milestone delivery. Its separate Graph and read-only Console are public;
+the owner approved main-site V4 actions on 12 December for Arc Testnet only,
+with reviewed runtime/provenance guards. Mainnet is unsupported.
+
+Organizer order 1 is completed and fully settled: 1 test USDC = 0.776 executor +
+0.024 RevenueTreasury +0.20 organizer refund. Automated Jury/Community checks
+executed 127 transactions on a pinned native Arc fork, including correction,
+settlement and no-quorum refunds. These are not public Jury/Community pilots.
+No additional manual pilot is required under the owner's revised acceptance plan.
+
+The [historical Membership extension](docs/V4-COMMUNITY-SNAPSHOT.md) and
+[fixed-origin Community policy](docs/V4-COMMUNITY-POLICY.md) use a new snapshot
+Factory; existing Communities and their histories are not upgraded or imported.
+The [fee router](docs/V4-PROTOCOL-REVENUE.md) withholds 3% of accepted gross and
+routes all of that earned fee to the existing Treasury. V2.4 economics, old
+Factories and the FundingPool allowlist were not changed by the V4 rollout.
+
+Earlier [contract acceptance](docs/V4-CONTRACT-ACCEPTANCE.md),
+[client QA](docs/V4-CLIENT-QA.md), [10 December acceptance](docs/V4-FINAL-CANDIDATE.md)
+and [NatSpec review](docs/V4-NATSPEC-REVIEW.md) preserve their original dates and
+test environments. Their test counts are not new test runs on every docs update.
 Coverage and deployment-size checks are [separate mandatory checks](docs/TESTING.md#v4-coverage-and-deployment-size-checks):
 all scenarios run under instrumentation, while actual EVM sizes use uninstrumented
 artifacts. Hub-origin code storage remains bounded and exact-byte verified.
@@ -163,13 +155,13 @@ The V2 model is not a pooled tournament where a voter who backed a losing idea s
 7. `ReputationSystemUpgradeable` tracks outcome-linked reputation; `VoterProgressionUpgradeable` records individually claimed winning participation and can grant V2 curator/reviewer roles. Neither is a Treasury balance or a V3/V4 membership grant.
 8. `ProtocolRevenueTreasury` is the separate immutable, fixed-payee revenue distributor, not an unrestricted withdrawal route from the FundingPool.
 9. [BERT V3 Community Layer](contracts/BERT/V3/README.md) isolates each Community's Hub, membership, proposals, voting, winner snapshots, milestone execution and Treasury. The previous implementation is archived under `legacy/V3_0`.
-10. [BERT V4 Sponsored Requests](contracts/BERT/V4/README.md) is a locally accepted, not publicly deployed layer for prefunded briefs, competing applications, three selection/review modes and isolated milestone delivery.
+10. [BERT V4 Sponsored Requests](contracts/BERT/V4/README.md) provides prefunded briefs, competing applications, three selection/review modes and isolated milestone delivery on Arc Testnet. See [the release record](docs/V4-ARC-TESTNET-RELEASE.md).
 
 ## BERT Ecosystem Overview
 
 BERT has three connected layers, with separate balances and permissions.
-**V2.4 and V3.2.1 are recorded public Arc Testnet releases; V4 is a source
-candidate, not publicly deployed.** This is an introduction, not a live-health
+**V2.4, V3.2.1 and V4 have public Arc Testnet infrastructure and clients.**
+This is an introduction, not a live-health
 check or a map of every contract call.
 
 ```mermaid
@@ -177,21 +169,19 @@ flowchart TB
     app["Website, docs and dApp<br/>Users sign through their wallets"]
     v2["V2 - Global funding<br/>Ideas, rounds and grant milestones"]
     v3["V3 - Communities<br/>Local membership, votes and Treasuries"]
-    v4["V4 - Sponsored work<br/>Briefs, competing solutions and milestones<br/>Not publicly deployed"]
+    v4["V4 - Sponsored work<br/>Briefs, applicants and milestone delivery"]
     reads["The Graph and Console<br/>Indexed views and direct onchain checks"]
     revenue["RevenueTreasury<br/>Earned fees only, fixed beneficiaries"]
     app --> v2
     app --> v3
-    app -.->|candidate| v4
+    app --> v4
     v2 --> reads
     v3 --> reads
-    v4 -.->|local integration| reads
+    v4 -->|public index and Console| reads
     v2 -->|eligible earned fees| revenue
-    v4 -.->|candidate earned-fee route| revenue
+    v4 -->|3% accepted gross| revenue
     classDef publicLayer fill:#122944,stroke:#539bd8,color:#edf6ff
-    classDef candidate fill:#292040,stroke:#ad8ae6,color:#f4eeff,stroke-dasharray:5 5
-    class v2,v3 publicLayer
-    class v4 candidate
+    class v2,v3,v4 publicLayer
 ```
 
 Arrows summarize access, read models and explicitly labelled fee routes; they do
@@ -208,7 +198,7 @@ readable diagrams and trust boundaries.
   V4 request/delivery escrow, the V4 router and RevenueTreasury have different
   liabilities. Linking products never authorizes one to spend another's balance.
 - **V2.4 and V4 revenue are different policies.** V2.4 earmarks 20% of eligible
-  earned round fees for Treasury; the approved V4 testnet candidate withholds 3%
+  earned round fees for Treasury; the deployed V4 testnet policy withholds 3%
   of accepted milestone gross and routes all of that fee to Treasury. Neither
   creates equity, APY or rights to bonds/refunds/direct surplus.
 - **V3 and V4 snapshots answer different questions.** `CommunityWinnerSnapshot`
@@ -220,7 +210,7 @@ readable diagrams and trust boundaries.
   distinct. A V2 curator is not automatically a V3 Admin or a V4 reviewer.
 - **Reads are not receipts.** Subgraphs/Console can lag or show bounded samples;
   balances, permissions and transaction outcomes are determined onchain. V4
-  indexer/UI arrows describe local candidates, not an already available public service.
+  indexer/Console are public; main-site signing remains a separate release decision.
 
 ### V3 Execution Boundary
 
@@ -294,10 +284,11 @@ pick a focused task from the [starter issue drafts](docs/STARTER-ISSUES.md).
 12. [V3.1 Arc Testnet release runbook](docs/V3.1-ARC-TESTNET-RELEASE.md)
 13. [Contributing guide](CONTRIBUTING.md)
 
-### V4 Documentation Map - Local Candidate
+### V4 Documentation Map
 
-Start with the [final candidate acceptance](docs/V4-FINAL-CANDIDATE.md) for the
-current release gates and [dependency triage](docs/V4-DEPENDENCY-TRIAGE-2026-12-10.md)
+Start with [current Arc acceptance](docs/V4-ARC-ACCEPTANCE.md) for deployment and
+remaining publication work, [dated candidate acceptance](docs/V4-FINAL-CANDIDATE.md)
+for earlier local checks and [dependency triage](docs/V4-DEPENDENCY-TRIAGE-2026-12-10.md)
 for open npm advisories. Local functional acceptance is not a clean dependency
 audit, public deployment or independent security audit.
 The [same-day dependency patch](docs/V4-DEPENDENCY-PATCH-2026-12-10.md) removes

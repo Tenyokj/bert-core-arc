@@ -1,4 +1,7 @@
-# BERT V4 Sponsored Requests - local development
+# BERT V4 Sponsored Requests
+
+Published on Arc Testnet: [release, addresses and acceptance scope](../../../docs/V4-ARC-TESTNET-RELEASE.md).
+Mainnet is unsupported; immutable orders have no built-in arbitration.
 
 The owner approved a separate Sponsored Requests Layer with milestone delivery
 and Organizer/Jury/Community decision modes. Built-in arbitration is excluded from
